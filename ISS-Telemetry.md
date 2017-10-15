@@ -13,4 +13,9 @@ The ISS transmits telemetry by pointing a moving antenna dish at a Tracking and 
 
 So in summary, Signal Losses will occur primarily:
      Every time the ISS passes over the Indian Ocean (for up to 15 minutes until the ISS gets into the coverage zone of the TDRS West satellites)
+     Every time the ISS antennas swivel to point at the next satellite group after reaching the end of the previous satellite coverage (this LOS should only last for less than a minute)
+
+Occasionally the signal will be lost for an extended period of time (a few hours) for other reasons. not aliens - promise ;) 
+## Stale Signal
+This event has nothing to do with ISS data transmission. Occasionally something goes wrong with the public data adapters in Mission Control and the data stops updating but is not due to an LOS from the ISS. If the timestamp for the last data value received lags behind the current timestamp by a certain amount (and an LOS status is not received) the data will be marked as stale. The stale data state can last anywhere from a few minutes to a couple of weeks. We have no control over when this happens (luckily it does not happen that often). 
 
