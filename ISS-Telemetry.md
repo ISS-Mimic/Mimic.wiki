@@ -10,7 +10,8 @@ The "Signal Acquired" status indicator means that the program has a live connect
 ## Signal Lost aka LOS (Loss of Signal)
 (insert icon)
 The ISS transmits telemetry by pointing a moving antenna dish at a Tracking and Data Relay Satellite (TDRS - pronounced Tee-Dress) which then relay the data to a ground station which forwards the data to NASA. There are three groups of TDRS satellites, that are in geostationary orbits over the Indian Ocean (TDRS-Z), Pacific Ocean (TDRS-West), and Atlantic Ocean (TDRS-East). 
-![TDRS Coverage Diagram](https://github.com/ISS-Mimic/Mimic/blob/master/TDRS_Coverage.svg)
+![TDRS Coverage Diagram](https://github.com/ISS-Mimic/Mimic/blob/master/tdrs.png) 
+
 The three TDRS groups have overlapping coverage area so there can be continuous data transmission from spacecraft (ideally). However, usually the TDRS-Z group is only utilized during critical operations (spacecraft docking to the ISS or during a spacewalk...), so during normal operations the ISS will always lose signal over the Indian Ocean (known as the Zone of Exclusion (ZOE)). Even with all three TDRS groups operating, the ISS will always lose signal during a "handover". While the ISS travels along it's orbit, it passes under the TDRS satellites which remain stationary over the same point on Earth, so once the ISS is getting close to the end of one TDRS group's coverage, the moving antennas will have to stop pointing at one TDRS satellite and will have to swivel all the way to acquire the next TDRS satellite along the ISS orbit. During these swivels (handovers), the antenna will be between satellites and can't transmit information to the ground. 
 
 So in summary, Signal Losses will occur primarily:
