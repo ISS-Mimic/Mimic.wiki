@@ -9,7 +9,7 @@ Data transmitted from the space station (sensor values, commands, other informat
 The "Signal Acquired" status indicator means that the program has a live connection with the NASA mission control public data adapters transmitting the actual data from the ISS. 
 
 ## Signal Lost aka LOS (Loss of Signal)
-![Signal Acquired Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalRedGray.png)
+![Signal Lost Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalRedGray.png)
 
 The ISS transmits telemetry by pointing a moving antenna dish at a Tracking and Data Relay Satellite (TDRS - pronounced Tee-Dress) which then relay the data to a ground station which forwards the data to NASA. There are three groups of TDRS satellites, that are in geostationary orbits over the Indian Ocean (TDRS-Z), Pacific Ocean (TDRS-West), and Atlantic Ocean (TDRS-East). 
 ![TDRS Coverage Diagram](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/tdrs.png) 
@@ -22,11 +22,11 @@ So in summary, Signal Losses will occur primarily:
 
 Occasionally the signal will be lost for an extended period of time (a few hours) for other reasons. not aliens - promise ;) 
 ## Stale Signal
-![Signal Acquired Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalOrangeGray.png)
+![Stale Signal Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalOrangeGray.png)
 
 This event has nothing to do with ISS data transmission. Occasionally something goes wrong with the public data adapters in Mission Control and the data stops updating but is not due to an LOS from the ISS. If the timestamp for the last data value received lags behind the current timestamp by a certain amount (and an LOS status is not received) the data will be marked as stale. The stale data state can last anywhere from a few minutes to a couple of weeks. We have no control over when this happens (luckily it does not happen that often). 
 
-##Upcoming Loss of Singal
-![Signal Acquired Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalYellowGray.png)
+## Upcoming Loss of Signal
+![Upcoming LOS Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalYellowGray.png)
 
-The program will attempt to predict when a Loss of Signal with the ISS will occur, based on longitude and antenna gimbal angles. 
+The program will attempt to predict when a Loss of Signal with the ISS will occur, based on longitude and antenna gimbal angles. This icon indicates that the signal will be lost momentarily. 
