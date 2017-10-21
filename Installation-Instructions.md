@@ -1,6 +1,22 @@
-After you have the Raspberry Pi 3 and have a clean Raspbian image installed on the SD boot up the pi by plugging in the power. Once the pi is running, follow these instructions to install the ISS mimic program.
+# How to setup the project from scratch
+## Hardware Required
+Starting off, the following hardware is required for this project (other hardware may be used but only the following hardware is supported and tested):
+* Raspberry Pi 3 Model B
+* 8GB or larger Class 10 MicroSD Card
+* Raspberry Pi Official 7" Touchscreen
+* Peripherals (Keyboard, Mouse, MicroUSB cables for power)
 
-1.) Expand Filesize (Note this may not be an option on some.) and Reboot
+(optional)
+* Touchscreen Case
+* USB Battery Pack with at least 2A output (for portable setups)
+
+## Operating System Installation
+Download Raspbian Image from [here](https://downloads.raspberrypi.org/raspbian_latest)
+
+Then follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/installation/installing-images/)
+
+## Setting up the Pi for the Mimic project
+### 1.) Expand Filesize (Note this may not be an option on some.) and Reboot
 ```bash
     sudo raspi-config
 ```
@@ -13,37 +29,37 @@ After you have the Raspberry Pi 3 and have a clean Raspbian image installed on t
 ```bash
     sudo reboot
 ```
-2.) Enable I2C
+### 2.) Enable I2C
 ```bash
     sudo raspi-config
 ```
 Select ```Interfacing Options``` and change ```I2C Enabled``` to ```Yes```
-3.) Install Vim
+### 3.) Install Vim
 ```bash
     sudo apt-get install vim
 ```
-4.) Install Node JS
+### 4.) Install Node JS
 ```bash
     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 ```
 ```bash
     sudo apt-get install -y nodejs
 ```
-5.) Install git and clone repo.
+### 5.) Install git and clone repo.
 ```bash
     sudo apt-get install git-all
 ```
 ```bash
     git clone https://github.com/ISS-Mimic/Mimic.git
 ```
-6.) Install Lightstreamer and dependencies in home directory.
+### 6.) Install Lightstreamer and dependencies in home directory.
 ```bash
     cd
 ```
 ```bash
     sudo npm install lightstreamer-client
 ```
-7.) Install sqlite3
+### 7.) Install sqlite3
 ```bash
     sudo npm install sqlite3
 ```
@@ -51,7 +67,7 @@ If the previous command doesn't work try:
 ```bash
     sudo npm install --unsafe-perm sqlite3
 ``` 
-8.) Install kivy
+### 8.) Install kivy
 Instructions below copied from [Kivy](https://kivy.org/docs/installation/installation-rpi.html)
 
 Install the dependencies:
@@ -100,23 +116,42 @@ mouse = mouse
 mtdev_%(name)s = probesysfs,provider=mtdev
 hid_%(name)s = probesysfs,provider=hidinput
 ```
-9.) Install python naked.toolshed.shell
+### 9.) Install python naked.toolshed.shell
 ```bash
     sudo pip install Naked
 ```
-10.) Install BeautifulSoup
+### 10.) Install BeautifulSoup
 ```bash
     sudo apt-get install python-bs4
 ```
-11.) Install tweepy
+### 11.) Install tweepy
 ```bash
     sudo apt-get install python-tweepy
 ```
-12.) Update the video memory split split
+### 12.) Update the video memory split split
 ```bash
     sudo vim /boot/config.txt
 ```
 Add this line to the end of the file (or change the line if it exists)
 ```bash
     gpu_mem=256
+```
+## Run the Program!
+Before running the program you should make sure you have the latest version of the code
+```bash
+    cd /home/pi/Mimic/Pi/
+```
+```bash
+    git pull
+```
+### Launch ISS_Telemetry.js
+The Mimic program required a javascript program to be launched first:
+```bash
+    node ISS_Telemetry.js
+```
+This program interfaces with the server that receives the actual ISS telemetry. Whenever a telemetry value is updated, ISS_Telemetry.js updates the SQLite database (iss_telemetry.db) with the new value. The Python GUI.py app retrieves these values from the database and displays them to the user.
+### Launch GUI.py
+Now is finally the time to launch the main program! 
+```bash
+    python GUI.py
 ```
