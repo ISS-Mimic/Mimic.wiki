@@ -4,12 +4,12 @@ Data transmitted from the space station (sensor values, commands, other informat
 
 # Telemetry Signal Status
 ## Signal Acquired aka AOS (Acquisition of Signal)
-![Signal Acquired Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalGreen3Gray.png)
+![Signal Acquired Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/pulse-transparent00.png)
 
 The "Signal Acquired" status indicator means that the program has a live connection with the NASA mission control public data adapters transmitting the actual data from the ISS. 
 
 ## Signal Lost aka LOS (Loss of Signal)
-![Signal Lost Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalRedGray.png)
+![Signal Lost Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/SignalRed3Gray.png)
 
 The ISS transmits telemetry by pointing a moving antenna dish at a Tracking and Data Relay Satellite (TDRS - pronounced Tee-Dress) which then relay the data to a ground station which forwards the data to NASA. There are three groups of TDRS satellites, that are in geostationary orbits over the Indian Ocean (TDRS-Z), Pacific Ocean (TDRS-West), and Atlantic Ocean (TDRS-East). 
 ![TDRS Coverage Diagram](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/tdrs.png) 
