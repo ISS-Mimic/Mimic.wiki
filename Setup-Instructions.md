@@ -16,10 +16,16 @@ Download Raspbian Image from [here](https://downloads.raspberrypi.org/raspbian_l
 Then follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/installation/installing-images/)
 
 ## Setting up the Pi for the Mimic project
-### 1.) Expand Filesize (Note this may not be an option on some.) and Reboot
+
+These commands are all done from a terminal, if your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (menu -> accessories -> terminal) or Alt + F2 then type "lxterminal"
+ 
+### 1.) Expand Filesize (Note this may not be an option on some Pi setups) and Reboot
 ```bash
     sudo raspi-config
 ```
+Select ```Expand Filesize``` click ```Ok``` Select ```Finish``` 
+The system will ask if you want to reboot, select ```Yes```
+Once the Pi is back running, open a terminal window and enter these commands:
 ```bash
     sudo apt-get update
 ```
