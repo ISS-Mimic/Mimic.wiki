@@ -4,6 +4,7 @@ Data transmitted from the space station (sensor values, commands, other informat
 
 # Telemetry Signal Status
 ## Signal Acquired aka AOS (Acquisition of Signal)
+
 ![Signal Acquired Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/pulse-transparent00.png)
 
 The "Signal Acquired" status indicator means that the program has a live connection with the NASA mission control public data adapters transmitting the actual data from the ISS. 
