@@ -130,11 +130,13 @@ hid_%(name)s = probesysfs,provider=hidinput
 ```bash
     sudo apt-get install python-bs4
 ```
-### 11.) Install tweepy
+### 11.) Install tweepy (version 3.5 or greater)
 ```bash
-    sudo apt-get install python-tweepy
+    git clone git://github.com/tweepy/tweepy.git
+    cd tweepy
+    sudo python setup.py install
 ```
-### 12.) Update the video memory split split
+### 12.) Update the video memory split setting.
 ```bash
     sudo vim /boot/config.txt
 ```
