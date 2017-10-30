@@ -58,10 +58,6 @@ Select ```Interfacing Options``` and change ```I2C Enabled``` to ```Yes```
 ```bash
     git clone https://github.com/ISS-Mimic/Mimic.git
 ```
-### 5a) Change sqlite3 journal mode (protects against locked database errors)
-```bash
-    sqlite3 iss_telemetry.db "pragma journal_mode=wal;"
-```
 ### 6.) Install Lightstreamer and dependencies in home directory.
 ```bash
     cd
@@ -77,6 +73,10 @@ If the previous command doesn't work try:
 ```bash
     sudo npm install --unsafe-perm sqlite3
 ``` 
+### 7a) Change sqlite3 journal mode (protects against locked database errors)
+```bash
+    sqlite3 iss_telemetry.db "pragma journal_mode=wal;"
+```
 ### 8.) Install kivy
 Instructions below copied from [Kivy](https://kivy.org/docs/installation/installation-rpi.html)
 
