@@ -58,6 +58,10 @@ Select ```Interfacing Options``` and change ```I2C Enabled``` to ```Yes```
 ```bash
     git clone https://github.com/ISS-Mimic/Mimic.git
 ```
+### 5a) Change sqlite3 journal mode (protects against locked database errors)
+```bash
+    sqlite3 iss_telemetry.db "pragma journal_mode=wal;"
+```
 ### 6.) Install Lightstreamer and dependencies in home directory.
 ```bash
     cd
@@ -144,7 +148,7 @@ Add this line to the end of the file (or change the line if it exists)
 ```bash
     gpu_mem=256
 ```
-### 13.) Twitter Developer Account Setup
+### 13.) Twitter Developer Account Setup (this is required to see tweets inside the program, needed for spacewalk data)
 * Create a twitter account if you don't already have one.
 * Go to apps.twitter.com and create app
 * Retrieve credentials both consumer keys and access tokens (might need to generate)
