@@ -17,7 +17,7 @@ Then follow these instructions [from the Raspberry Pi Foundation](https://www.ra
 
 ## Setting up the Pi for the Mimic project
 
-These commands are all done from a terminal, if your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (menu -> accessories -> terminal) or Alt + F2 then type "lxterminal"
+These commands are all done from a terminal, if your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (menu -> accessories -> terminal) or Crtl-Alt-T
  
 ### 1.) Expand Filesize (Note this may not be an option on some Pi setups) and Reboot
 ```bash
