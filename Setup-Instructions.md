@@ -19,7 +19,7 @@ Then follow these instructions [from the Raspberry Pi Foundation](https://www.ra
 
 These commands are all done from a terminal, if your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (menu -> accessories -> terminal) or Crtl-Alt-T
  
-### 1.) Expand Filesize (Note this may not be an option on some Pi setups) and Reboot
+### 1.) Expand Filesize (might be under #7 Advanced Options on the config menu, Select A1 Expand Filesystem) (Note this may not be an option on some Pi setups). Press right arrow key to get to Finish key and select. The Pi should ask if you want to reboot. Click yes.
 ```bash
     sudo raspi-config
 ```
@@ -32,6 +32,7 @@ Once the Pi is back running, open a terminal window and enter these commands:
 ```bash
     sudo apt-get -y upgrade
 ```
+(might not fetch all the archives, this is probably fine)
 ```bash
     sudo reboot
 ```
@@ -40,10 +41,15 @@ Once the Pi is back running, open a terminal window and enter these commands:
     sudo raspi-config
 ```
 Select ```Interfacing Options``` and change ```I2C Enabled``` to ```Yes```
+It will say the I2C Interface is enabled. 
+You might need to change the keyboard layout if the pipe (|) key does not work. If so:
+Select ```Localization Options``` and select ```Chance Keyboard Layout``` to ```Generic 104-Key PC``` then Select ```Other``` then select ```English (US)``` and then at the top of the list ```English (US)``` again and then ```the default key...``` and then ```No compose...```. Select ```Yes``` when it asks if you want to setup that combo to terminate the X-server. 
+Then use right arrow to select Finish.
 ### 3.) Install Vim
 ```bash
     sudo apt-get install vim
 ```
+It will ask if you want to continue, select Y (yes). 
 ### 4.) Install Node JS
 ```bash
     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
@@ -55,8 +61,9 @@ Select ```Interfacing Options``` and change ```I2C Enabled``` to ```Yes```
 ```bash
     sudo apt-get install git-all
 ```
+Select Y (yes) when it asks if you want to continue.
 ```bash
-    git clone https://github.com/ISS-Mimic/Mimic.git
+    git clone https://github.com/ISS-Mimic/Mimic.git/
 ```
 ### 6.) Install Lightstreamer and dependencies in home directory.
 ```bash
@@ -69,7 +76,7 @@ Select ```Interfacing Options``` and change ```I2C Enabled``` to ```Yes```
 ```bash
     sudo npm install sqlite3
 ```
-If the previous command doesn't work try: 
+If the previous command doesn't work try (just loops over and over without ending, Ctrl-C to kill it): 
 ```bash
     sudo npm install --unsafe-perm sqlite3
 ``` 
