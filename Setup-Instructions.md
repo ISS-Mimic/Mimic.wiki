@@ -158,7 +158,7 @@ Add this line to the end of the file (or change the line if it exists)
 ```
 ### 13.) Twitter Developer Account Setup (this is required to see tweets inside the program, needed for spacewalk data)
 * Create a twitter account if you don't already have one.
-* Go to apps.twitter.com and create app
+* Go to apps.twitter.com and create new app (the name, description, and website don't really matter)
 * Retrieve credentials both consumer keys and access tokens (might need to generate)
 * copy TwitterKeys.xml.template to TwitterKeys.xml. Git's ignore file is preventing TwitterKeys.xml from getting committed.
 * Copy your keys into the proper nodes in TwitterKeys.xml
