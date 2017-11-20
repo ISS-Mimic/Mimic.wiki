@@ -103,6 +103,8 @@ sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf
    gstreamer1.0-{omx,alsa} python-dev libmtdev-dev \
    xclip
 ```
+Press ```Y``` ```Enter``` when prompted if you want to continue.
+
 Install a new enough version of Cython:
 ```bash
 sudo pip install -U Cython==0.25.2
