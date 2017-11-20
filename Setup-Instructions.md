@@ -141,6 +141,7 @@ hid_%(name)s = probesysfs,provider=hidinput
 ```
 ### 9.) Install python naked.toolshed.shell
 ```bash
+    cd
     sudo pip install Naked
 ```
 ### 10.) Install BeautifulSoup
