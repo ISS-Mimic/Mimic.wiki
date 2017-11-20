@@ -107,7 +107,7 @@ Press ```Y``` ```Enter``` when prompted if you want to continue.
 
 Install a new enough version of Cython:
 ```bash
-sudo pip install -U Cython==0.25.2
+sudo pip install -U Cython==0.27.3
 ```
 Install Kivy globally on your system:
 ```bash
