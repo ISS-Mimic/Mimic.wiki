@@ -140,6 +140,8 @@ hid_%(name)s = probesysfs,provider=hidinput
 ```bash
     sudo apt-get install python-bs4
 ```
+Press ```Y``` ```Enter``` when prompted if you want to continue.
+
 ### 11.) Install tweepy (version 3.5 or greater)
 ```bash
     git clone git://github.com/tweepy/tweepy.git
