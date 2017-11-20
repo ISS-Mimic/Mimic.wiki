@@ -19,11 +19,14 @@ Then follow these instructions [from the Raspberry Pi Foundation](https://www.ra
 
 These commands are all done from a terminal, if your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (menu -> accessories -> terminal) or Crtl-Alt-T
  
-### 1.) Expand Filesize (might be under #7 Advanced Options on the config menu, Select A1 Expand Filesystem) (Note this may not be an option on some Pi setups). Press right arrow key to get to Finish key and select. The Pi should ask if you want to reboot. Click yes.
+### 1.) Expand Filesize 
+
 ```bash
     sudo raspi-config
 ```
-Select ```Expand Filesize``` click ```Ok``` Select ```Finish``` 
+(Note this may not be an option on some Pi setups).
+
+Using arrow keys -> Select ```Expand Filesize``` click ```Ok``` Select ```Finish``` 
 The system will ask if you want to reboot, select ```Yes```
 Once the Pi is back running, open a terminal window and enter these commands:
 ```bash
