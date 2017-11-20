@@ -162,7 +162,7 @@ Add this line to the end of the file (or change the line if it exists)
 * Retrieve credentials both consumer keys and access tokens (might need to generate)
 * copy TwitterKeys.xml.template to TwitterKeys.xml. Git's ignore file is preventing TwitterKeys.xml from getting committed.
 * Copy your keys into the proper nodes in TwitterKeys.xml
-* Use TwitterAPI_SetupTest.py in teststuff/ to test the keys. It should post a message to your twitter account.
+
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
 ```bash
