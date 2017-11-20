@@ -89,7 +89,7 @@ If the previous command doesn't work try (just loops over and over without endin
     sqlite3 iss_telemetry.db "pragma journal_mode=wal;"
 ```
 ### 8.) Install kivy
-Instructions below copied from [Kivy](https://kivy.org/docs/installation/installation-rpi.html)
+Instructions below copied from [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html) <- Double check these steps, they might have changed since I copied them. The kivy website steps take precedence over my copied lines. 
 
 Install the dependencies:
 ```bash
