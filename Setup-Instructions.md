@@ -169,12 +169,8 @@ Before running the program you should make sure you have the latest version of t
 ```bash
     git pull
 ```
-### Launch ISS_Telemetry.js
-The Mimic program required a javascript program to be launched first:
-```bash
-    node ISS_Telemetry.js
-```
-This program interfaces with the server that receives the actual ISS telemetry. Whenever a telemetry value is updated, ISS_Telemetry.js updates the SQLite database (iss_telemetry.db) with the new value. The Python GUI.py app retrieves these values from the database and displays them to the user.
+The Mimic program interfaces with the server that receives the actual ISS telemetry. Whenever a telemetry value is updated, ISS_Telemetry.js updates the SQLite database (iss_telemetry.db) with the new value. The Python GUI.py app retrieves these values from the database and displays them to the user.
+
 ### Launch GUI.py
 Now is finally the time to launch the main program! 
 ```bash
