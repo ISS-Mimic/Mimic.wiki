@@ -116,17 +116,9 @@ sudo pip install git+https://github.com/kivy/kivy.git@master
 Or build and use kivy inplace (best for development):
 ```bash
 git clone https://github.com/kivy/kivy
-```
-```bash
 cd kivy
-```
-```bash
 make
-```
-```bash
 echo "export PYTHONPATH=$(pwd):\$PYTHONPATH" >> ~/.profile
-```
-```bash
 source ~/.profile
 ```
 Configure the touchscreen input
