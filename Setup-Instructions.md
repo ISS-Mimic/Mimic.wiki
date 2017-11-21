@@ -162,9 +162,13 @@ Add this line to the end of the file (or change the line if it exists)
 * Retrieve credentials both consumer keys and access tokens (might need to generate)
 * copy TwitterKeys.xml.template to TwitterKeys.xml. Git's ignore file is preventing TwitterKeys.xml from getting committed.
 ```bash
+   cd ~/Mimic/Pi/
    cp TwitterKeys.xml.template TwitterKeys.xml
 ```
 * Copy your keys into their respective places in TwitterKeys.xml
+```bash
+   vim TwitterKeys.xml
+```
 
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
