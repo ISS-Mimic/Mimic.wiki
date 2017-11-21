@@ -161,7 +161,10 @@ Add this line to the end of the file (or change the line if it exists)
 * Go to apps.twitter.com and create new app (the name, description, and website don't really matter)
 * Retrieve credentials both consumer keys and access tokens (might need to generate)
 * copy TwitterKeys.xml.template to TwitterKeys.xml. Git's ignore file is preventing TwitterKeys.xml from getting committed.
-* Copy your keys into the proper nodes in TwitterKeys.xml
+```bash
+   cp TwitterKeys.xml.template TwitterKeys.xml
+```
+* Copy your keys into their respective places in TwitterKeys.xml
 
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
