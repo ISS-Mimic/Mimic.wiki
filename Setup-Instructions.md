@@ -136,11 +136,6 @@ hid_%(name)s = probesysfs,provider=hidinput
     cd
     sudo pip install Naked
 ```
-### 9a.) Install geopy
-```bash
-    cd
-    sudo pip install geopy
-```
 ### 10.) Install BeautifulSoup
 ```bash
     sudo apt-get install python-bs4
