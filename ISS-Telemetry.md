@@ -19,14 +19,13 @@ The ISS transmits telemetry by pointing a moving antenna dish (called  the Space
 The three TDRS groups have overlapping coverage area so there can be continuous data transmission from spacecraft (ideally). However, usually the TDRS-Z group is only utilized during critical operations (spacecraft docking to the ISS or during a spacewalk...), so during normal operations the ISS will always lose signal over the Indian Ocean (known as the Zone of Exclusion (ZOE)). Even with all three TDRS groups operating, the ISS will always lose signal during a "handover". While the ISS travels along it's orbit, it passes under the TDRS satellites which remain stationary over the same point on Earth, so once the ISS is getting close to the end of one TDRS group's coverage, the moving antennas will have to stop pointing at one TDRS satellite and will have to swivel all the way to acquire the next TDRS satellite along the ISS orbit. During these swivels (handovers), the antenna will be between satellites and can't transmit information to the ground. 
 
 So in summary, Signal Losses will occur primarily:
-     Every time the ISS passes over the Indian Ocean (for up to 15 minutes until the ISS gets into the coverage zone of the TDRS West satellites)
-     Every time the ISS antennas swivel to point at the next satellite group after reaching the end of the previous satellite coverage (this LOS should only last for less than a minute)
+     Every time the ISS passes over the Indian Ocean (for up to 15 minutes until the ISS gets into the coverage zone of the TDRS West satellites), or every time the ISS antennas swivel to point at the next satellite group after reaching the end of the previous satellite coverage (this LOS should only last for no longer than a few minutes).
 
 Occasionally the signal will be lost for an extended period of time (a few hours) for other reasons. not aliens - promise ;) 
 ## Stale Signal
 ![Stale Signal Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/signal/SignalOrangeGray.png)
 
-This event has nothing to do with ISS data transmission. Occasionally something goes wrong with the public data adapters in Mission Control and the data stops updating but is not due to an LOS from the ISS. If the timestamp for the last data value received lags behind the current timestamp by a certain amount (and an LOS status is not received) the data will be marked as stale. The stale data state can last anywhere from a few minutes to a couple of weeks. We have no control over when this happens (luckily it does not happen that often). 
+This event has nothing to do with ISS data transmission. Occasionally something goes wrong with the public data adapters in Mission Control and the data stops updating but is not due to an LOS from the ISS (this only affects the public telemetry output, Mission Control is still receiving data from the ISS). If the timestamp for the last data value received lags behind the current timestamp by a certain amount (and an LOS status is not received) the data will be marked as stale. The stale data state can last anywhere from a few minutes to a couple of weeks. We have no control over when this happens (luckily it does not happen that often).
 
 ## Upcoming Loss of Signal
 ![Upcoming LOS Icon](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/imgs/signal/SignalYellowGray.png)
