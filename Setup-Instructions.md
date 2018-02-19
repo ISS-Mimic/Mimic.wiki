@@ -75,6 +75,10 @@ Select Y (yes) when it asks if you want to continue.
 ```bash
     sudo npm install lightstreamer-client
 ```
+### 6a.) Install Async Node Module.
+```bash
+    sudo npm install async
+```
 ### 7.) Install nodeJS sqlite3 module
 ```bash
     sudo npm install sqlite3
