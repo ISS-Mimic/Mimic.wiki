@@ -70,9 +70,6 @@ Select Y (yes) when it asks if you want to continue.
 ```
 ### 6.) Install Lightstreamer and dependencies in home directory.
 ```bash
-    cd
-```
-```bash
     sudo npm install lightstreamer-client
 ```
 ### 7.) Install nodeJS sqlite3 module
@@ -83,11 +80,6 @@ If the previous command doesn't work try (just loops over and over without endin
 ```bash
     sudo npm install --unsafe-perm sqlite3
 ``` 
-### 7a) Install sqlite3 and Change sqlite3 journal mode (protects against locked database errors)
-```bash
-    sudo apt-get install sqlite3
-    sqlite3 iss_telemetry.db "pragma journal_mode=wal;"
-```
 ### 8.) Install kivy
 Instructions below copied from [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html) <- Double check these steps, they might have changed since I copied them. The kivy website steps take precedence over my copied lines. 
 
