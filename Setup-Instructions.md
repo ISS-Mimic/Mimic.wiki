@@ -10,6 +10,11 @@ Starting off, the following hardware is required for this project (other hardwar
 * Touchscreen Case
 * USB Battery Pack with at least 2A output (for portable setups)
 
+## Some Basics
+If you are new to unix-like operating systems it might be useful to familiarize yourself with basic [unix commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html)
+
+Also you can use any text editor but this tutorial assumes vim, here is a basic VIM tutorial [VIM tutorial](https://linuxconfig.org/vim-tutorial)
+
 ## Operating System Installation
 Download Raspbian Image from [here](https://downloads.raspberrypi.org/raspbian_latest)
 
