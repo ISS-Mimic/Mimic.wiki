@@ -85,6 +85,14 @@ If the previous command doesn't work try (just loops over and over without endin
     sudo npm install --unsafe-perm sqlite3
 ``` 
 
+If it still doesn't work, you can change to a superuser and try it again
+
+```bash
+    sudo su
+    sudo npm install sqlite3
+```
+If that works, exit super user by press Control D
+
 ### 8.) Install kivy
 Instructions below copied from [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html) <- Double check these steps, they might have changed since I copied them. The kivy website steps take precedence over my copied lines. 
 
