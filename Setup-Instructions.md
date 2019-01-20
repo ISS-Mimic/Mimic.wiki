@@ -44,16 +44,7 @@ Once the Pi is back running, open a terminal window and enter these commands:
 ```bash
     sudo reboot
 ```
-### 2.) Enable I2C
-```bash
-    sudo raspi-config
-```
-Select ```Interfacing Options``` and change ```I2C Enabled``` to ```Yes```
-It will say the I2C Interface is enabled. 
-You might need to change the keyboard layout if the pipe (|) key does not work. If so:
-Select ```Localization Options``` and select ```Chance Keyboard Layout``` to ```Generic 104-Key PC``` then Select ```Other``` then select ```English (US)``` and then at the top of the list ```English (US)``` again and then ```the default key...``` and then ```No compose...```. Select ```Yes``` when it asks if you want to setup that combo to terminate the X-server. 
-Then use right arrow to select Finish.
-### 3.) Install Vim
+### 3.) Install Vim (or use whatever other inferior editor you want)
 ```bash
     sudo apt-get install vim
 ```
@@ -78,6 +69,9 @@ Select Y (yes) when it asks if you want to continue.
     sudo npm install lightstreamer-client
 ```
 ### 7.) Install nodeJS sqlite3 module
+
+So this was the most infuriating step of the whole process as for some reason this step just does not like to cooperate. 
+
 ```bash
     sudo npm install sqlite3
 ```
@@ -85,6 +79,7 @@ If the previous command doesn't work try (just loops over and over without endin
 ```bash
     sudo npm install --unsafe-perm sqlite3
 ``` 
+
 ### 8.) Install kivy
 Instructions below copied from [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html) <- Double check these steps, they might have changed since I copied them. The kivy website steps take precedence over my copied lines. 
 
@@ -128,23 +123,14 @@ mouse = mouse
 mtdev_%(name)s = probesysfs,provider=mtdev
 hid_%(name)s = probesysfs,provider=hidinput
 ```
-### 9.) Install python naked.toolshed.shell
+### 10.) Install Python dependencies
 ```bash
-    cd
-    sudo pip install Naked
-```
-### 10.) Install BeautifulSoup
-```bash
-    sudo apt-get install python-bs4
+    pip3 install bs4
+    pip3 install ephem
+    pip3 install pytz
 ```
 Press ```Y``` ```Enter``` when prompted if you want to continue.
 
-### 11.) Install tweepy (version 3.5 or greater)
-```bash
-    git clone git://github.com/tweepy/tweepy.git
-    cd tweepy
-    sudo python setup.py install
-```
 ### 12.) Update the video memory split setting.
 ```bash
     sudo vim /boot/config.txt
@@ -152,19 +138,6 @@ Press ```Y``` ```Enter``` when prompted if you want to continue.
 Add this line to the end of the file (or change the line if it exists)
 ```bash
     gpu_mem=256
-```
-### 13.) Twitter Developer Account Setup (this is required to see tweets inside the program, needed for spacewalk data)
-* Create a twitter account if you don't already have one.
-* Go to apps.twitter.com and create new app (the name, description, and website don't really matter)
-* Retrieve credentials both consumer keys and access tokens (might need to generate)
-* copy TwitterKeys.xml.template to TwitterKeys.xml. Git's ignore file is preventing TwitterKeys.xml from getting committed.
-```bash
-   cd ~/Mimic/Pi/
-   cp TwitterKeys.xml.template TwitterKeys.xml
-```
-* Copy your keys into their respective places in TwitterKeys.xml
-```bash
-   vim TwitterKeys.xml
 ```
 
 ## Run the Program!
