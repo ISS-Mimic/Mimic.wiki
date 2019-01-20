@@ -11,9 +11,9 @@ Starting off, the following hardware is required for this project (other hardwar
 * USB Battery Pack with at least 2A output (for portable setups)
 
 ## Software Required (this tutorial should cover installing all of this)
-Python 3
-Node JS
-Kivy (Python graphical library)
+* Python 3
+* Node JS
+* Kivy (Python graphical library)
 
 ## Some Basics
 If you are new to unix-like operating systems it might be useful to familiarize yourself with basic [unix commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html)
