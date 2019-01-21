@@ -11,17 +11,19 @@ Starting off, the following hardware is required for this project (other hardwar
 * USB Battery Pack with at least 2A output (for portable setups)
 
 ## Software Required (this tutorial should cover installing all of this)
-* Python 3
+* Python 3 (probably already installed)
 * Node JS
 * Kivy (Python graphical library)
 
 ## Some Basics
+It's really best to try these steps on a fresh raspbian install
+
 If you are new to unix-like operating systems it might be useful to familiarize yourself with basic [unix commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html)
 
-Also you can use any text editor but this tutorial assumes vim, here is a basic VIM tutorial [VIM tutorial](https://linuxconfig.org/vim-tutorial)
+Also you can use any text editor but this tutorial assumes vim, here is a basic [VIM tutorial](https://linuxconfig.org/vim-tutorial)
 
 ## Operating System Installation
-Download Raspbian Image from [here](https://downloads.raspberrypi.org/raspbian_latest)
+Download Raspbian Image from [here](https://downloads.raspberrypi.org/raspbian_latest) (you need the raspbian with desktop version)
 
 Then follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/installation/installing-images/)
 
@@ -54,6 +56,14 @@ Once the Pi is back running, open a terminal window and enter these commands:
     sudo apt-get install vim
 ```
 It will ask if you want to continue, select Y (yes). 
+### 4.) Check if Python3 is installed
+```bash
+    python3 --version
+```
+If not:
+```bash
+    sudo apt-get install python3
+```
 ### 4.) Install Node JS
 ```bash
     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
@@ -106,17 +116,17 @@ sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf
    python-setuptools libgstreamer1.0-dev git-core \
    gstreamer1.0-plugins-{bad,base,good,ugly} \
    gstreamer1.0-{omx,alsa} python-dev libmtdev-dev \
-   xclip
+   xclip xsel
 ```
 Press ```Y``` ```Enter``` when prompted if you want to continue.
 
 Install a new enough version of Cython:
 ```bash
-sudo pip install -U Cython==0.27.3
+sudo pip3 install -U Cython==0.28.2
 ```
 Install Kivy globally on your system:
 ```bash
-sudo pip install git+https://github.com/kivy/kivy.git@master
+sudo pip3 install git+https://github.com/kivy/kivy.git@master
 ```
 Or build and use kivy inplace (best for development):
 ```bash
