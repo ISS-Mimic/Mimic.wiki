@@ -51,12 +51,12 @@ Once the Pi is back running, open a terminal window and enter these commands:
 ```bash
     sudo reboot
 ```
-### 3.) Install Vim (or use whatever other inferior editor you want)
+### 2.) Install Vim (or use whatever other inferior editor you want)
 ```bash
     sudo apt-get install vim
 ```
 It will ask if you want to continue, select Y (yes). 
-### 4.) Check if Python3 is installed
+### 3.) Check if Python3 is installed
 ```bash
     python3 --version
 ```
@@ -146,7 +146,7 @@ mouse = mouse
 mtdev_%(name)s = probesysfs,provider=mtdev
 hid_%(name)s = probesysfs,provider=hidinput
 ```
-### 10.) Install Python dependencies
+### 9.) Install Python dependencies
 ```bash
     pip3 install bs4
     pip3 install ephem
@@ -154,7 +154,7 @@ hid_%(name)s = probesysfs,provider=hidinput
 ```
 Press ```Y``` ```Enter``` when prompted if you want to continue.
 
-### 12.) Update the video memory split setting.
+### 10.) Update the video memory split setting.
 ```bash
     sudo vim /boot/config.txt
 ```
@@ -176,5 +176,5 @@ The Mimic program interfaces with the server that receives the actual ISS teleme
 ### Launch GUI.py
 Now is finally the time to launch the main program! 
 ```bash
-    python GUI.py
+    python3 GUI.py
 ```
