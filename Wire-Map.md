@@ -1,4 +1,4 @@
-### 4B Blue Label (really 2B?)
+### 2B Blue Label
 
 M4 inner => Ethernet #6 => Light Blue => PCB 1 (motor power)
 
@@ -11,7 +11,7 @@ n/c => Ethernet #1 => White => (unused)
 
 n/c => Ethernet #3 => Brown => (unused)
 
-### 2B Orange Label (really 4B?)
+### 4B Orange Label
 
 M3 inner => Ethernet #1 => Dark Blue => PCB 1 (motor power)
 
@@ -25,7 +25,7 @@ D8 => Ethernet #7 => Grey => PCB 5 (encoder 1)
 
 D7 => Ethernet #6 => Salmon => PCB 6 (encoder 2)
 
-### 4A  (really 2A?)
+### 2A
 
 M2 inner => Ethernet #4 => Light Blue => PCB 1 (motor power)
 
@@ -39,7 +39,7 @@ D3 => Ethernet #7 => Orange => PCB 5 (encoder 1)
 
 D2 => Ethernet #8 => Brown => PCB 6 (encoder 2)
 
-### 2A  (really 4A?)
+### 4A
 
 M1 inner => Ethernet #4 => Dark Blue => PCB 1 (motor power)
 
