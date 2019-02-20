@@ -35,9 +35,9 @@ M2 outer => Ethernet #5 => Yellow => PCB 2 (motor power)
 
 GND => Ethernet #2 => Black => PCB 4 (encoder/neopixel - power) {shared power with 4B PCB}
 
-D3 => Ethernet #7 => Orange => PCB 5 (encoder 1)
+D3 => Ethernet #7 => Brown => PCB 5 (encoder 1)
 
-D2 => Ethernet #8 => Brown => PCB 6 (encoder 2)
+D2 => Ethernet #8 => Orange => PCB 6 (encoder 2)
 
 ### 4A
 
