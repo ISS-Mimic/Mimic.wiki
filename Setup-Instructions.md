@@ -83,13 +83,14 @@ Select Y (yes) when it asks if you want to continue.
 ```bash
     sudo npm install lightstreamer-client
 ```
-### 7.) Install nodeJS sqlite3 module
+### 7.) Install nodeJS sqlite3 module and sqlite software
 
 So this was the most infuriating step of the whole process as for some reason this step just does not like to cooperate. 
 
 ```bash
     sudo npm install sqlite3
 ```
+
 If the previous command doesn't work try (just loops over and over without ending, Ctrl-C to kill it): 
 ```bash
     sudo npm install --unsafe-perm sqlite3
@@ -102,6 +103,11 @@ If it still doesn't work, you can change to a superuser and try it again
     sudo npm install sqlite3
 ```
 If that works, exit super user by press Control D
+
+Now install general sqlite3
+```bash
+    sudo apt-get install sqlite3
+```
 
 ### 8.) Install kivy
 Instructions below copied from [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html) <- Double check these steps, they might have changed since I copied them. The kivy website steps take precedence over my copied lines. 
