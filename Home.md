@@ -17,4 +17,5 @@ The Photovoltaic (PV) Radiators (PVR), shown in green, are rigidly fixed to the 
 ### Solar Arrays (Yellow)
 The ISS has eight Solar Array Wings (SAWs), shown in yellow, which generate electrical power for the station. Each SAW individually rotates about an attachment point on the outboard truss, known as a Beta Gimbal Assembly (BGA). The BGAs are identified by the name of their associated power channel.
 
+The Radiator 0 is wrong! Actually shown is 90 degrees
 ![ISS Joints](http://www.topcoder.com/contest/problem/ISS/operations.png)
