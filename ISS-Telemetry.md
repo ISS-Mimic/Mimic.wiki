@@ -1,6 +1,6 @@
 # Telemetry
 
-Data transmitted from the space station (sensor values, commands, other information...) and received on the ground is called telemetry. The purpose of the Mimic program is receiving the publicly accessible telemetry from the ISS and presenting it in an informative manner and transmitting some of it to an arduino to run motors and match the physical orientation of the moving ISS joints. 
+Data transmitted from the space station (sensor values, commands, other information...) and received on the ground is called telemetry. The purpose of the Mimic program is to retrieve the publicly accessible telemetry from the ISS and display it in an informative manner and also to utilize some of it to transmit to arduinos to run motors and match the physical orientation of the moving ISS joints. 
 
 # Telemetry Signal Status
 ## Signal Acquired aka AOS (Acquisition of Signal)
