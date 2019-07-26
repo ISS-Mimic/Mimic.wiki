@@ -14,6 +14,4 @@ The project is still in-work; however, we have made some significant accomplishm
 
 On the software side, we have fully completed the code that obtains the telemetry from the ISS and transmits it to the Arduino microcontrollers. The Arduino code that receives this data and controls each of the 12 motors has also been functionally completed. The only work left to be done on the software side is additional code to display the telemetry is a meaningful and educational manner to the users.
 
-The project has been featured at the FIRST Robotics Championship and also at Comicpalooza (both in Houston, TX).
-
 In the meantime, the NASA server that shares the data with the public has been shut down due to funding issues. We are also engaged in an effort to restore that service so we can continue to utilize the live public telemetry.
