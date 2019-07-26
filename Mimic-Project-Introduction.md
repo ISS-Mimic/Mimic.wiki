@@ -1,17 +1,19 @@
-# The Mimic Project:
-The purpose of the ISS Mimic project is to create a 1% scale 3D-printed model of the International Space Station that uses commonly-available hobbyist electronic equipment to rotate all of the moving joints on the ISS using actual data transmitted from the ISS in real time. Our goal is to enable anyone in the world to watch exactly what the ISS is doing at any time in order to spread public spaceflight awareness and further STEM engagement.
+# The ISS Mimic Project
 
-All of the Computer-Aided Design (CAD) models, 3D-printing files, and software is all completely open source, and anyone who wants to modify/improve our original project is free to do so. Our intended audience is anyone in world, but especially libraries, museums, classrooms, or anywhere that could benefit from increased awareness of the work being done in space to improve life on Earth.
+The purpose of the ISS Mimic project is to create a 1% scale 3d-printed model of the International Space Station that utilizes hobbyist electronic equipment to rotate all of the moving joints on the ISS using actual data transmitted from the ISS in real time. The project goals are to enable anyone in the world to visualize exactly what the ISS is doing at any time in order to spread public spaceflight awareness and further STEM engagement. 
 
-The model itself is 3D-printed as much as possible, with small motors embedded in every section that needs to rotate. The ISS has 12 rotating interfaces, most of which are constantly moving to allow the solar arrays to point at the Sun and maximize power production. Popular STEM-friendly Arduino microcontrollers are used to control the motors and a Raspberry Pi computer is used to retrieve the ISS data (telemetry) and provide it to the Arduinos and also display that information in an informative way to the users. The information is designed to be easily understandable by people new to spaceflight but also interesting to existing space enthusiasts.
+All of the Computer Aided Design (CAD) models, 3D printing files, and software is all completely open source, and anyone who wants to modify/improve our original project is free to do so. Our intended audience is anyone in world, but mostly libraries, museums, classrooms, anywhere that could benefit from increased awareness of the work being done in space to improve life on Earth. 
 
-The ISS Mimic project is a 100% volunteer effort from space enthusiasts who just want to share our interest in human space exploration with the world.
+The model itself is 3D-printed as much as possible, with small motors embedded in every section that needs to rotate. The ISS has 12 rotating interfaces, specifically to accomplish positioning of the solar arrays and radiators. The popular STEM-friendly Arduino microcontrollers are used to control the motors and a Raspberry Pi computer is used to retrieve the ISS data (telemetry) and provide it to the Arduinos and also display that information in an informative way to the users. The information is designed to be easily understandable by people new to spaceflight but also interesting to hard-core space enthusiasts.
 
-## The ISS Physical Model
-A main goal of this project is developing open, publicly available, CAD files in order to 3D print a 1/100 scale ISS model. The CAD files will be optimized for printing and structural integrity and altered for adding motors, lights, and sensors inside the model. The motors will be used to rotate the components that actually rotate on the real ISS. The lights are mostly just for show and cool info features that interface with the mimic program. The goal is to construct the ISS 3D printed model, install the motors, and develop instructions that will allow anyone with a suitable 3D printer to replicate the process.
+The ISS Mimic project is a 100% volunteer effort from space enthusiasts who just want to share our interest in human space exploration.  
 
-## Arduino System
-The Arduino system will receive telemetry passed over USB by the Raspberry Pi. The Arduino then provides the necessary control logic to drive the physical model motors and match the model ISS joint angles with the real ISS joint angles.
+## Status:
 
-## Raspberry Pi
-The Raspberry Pi contains the javascript code (ISS_Telemetry.js) to subscribe to the ISS telemetry server and store that data in an SQLite database (iss_telemetry.db). The Pi also runs the python program (GUI.py) that reads the data from the SQLite database and transmits it to the Arduino, while also displaying the telemetry in a condensed, informative manner to the user. GUI.py also presents a lot of general ISS information concerning current operations and hardware. 
+The project is still in-work; however, we have made some significant accomplishments. We currently have a completed, fully-functional model that has all 12 joints rotating successfully. Despite having all 12 joints functional, we do not consider the physical model to be complete. We intend to improve the printability of each module and take steps to lower to total cost of the project. Once the actual physical design is complete, the CAD models used to print will be added to the public project files. 
+
+On the software side, we have fully completed the code that obtains the telemetry from the ISS and transmits it to the Arduino microcontrollers. The Arduino code that receives this data and controls each of the 12 motors has also been functionally completed. The only work left to be done on the software side is additional code to display the telemetry is a meaningful and educational manner to the users.
+
+The project has been featured at the FIRST Robotics Championship and also at Comicpalooza (both in Houston, TX).
+
+In the meantime, the NASA server that shares the data with the public has been shut down due to funding issues. We are also engaged in an effort to restore that service so we can continue to utilize the live public telemetry.
