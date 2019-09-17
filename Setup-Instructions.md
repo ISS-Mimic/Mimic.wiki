@@ -64,12 +64,13 @@ If not:
 ```bash
     sudo apt-get install python3
 ```
-### 4.) Install Node JS
+### 4.) Install Node JS and NPM
 ```bash
     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 ```
 ```bash
     sudo apt-get install -y nodejs
+    sudo apt-get install npm
 ```
 ### 5.) Install git and clone repo.
 ```bash
