@@ -1,7 +1,7 @@
 # How to setup the project from scratch
 ## Hardware Required
 Starting off, the following hardware is required for this project (other hardware may be used but only the following hardware is supported and tested):
-* Raspberry Pi 3 Model B
+* Raspberry Pi 4
 * 8GB or larger Class 10 MicroSD Card
 * Raspberry Pi Official 7" Touchscreen
 * Peripherals (Keyboard, Mouse, MicroUSB cables for power)
@@ -56,7 +56,7 @@ Once the Pi is back running, open a terminal window and enter these commands:
     sudo apt-get install vim
 ```
 It will ask if you want to continue, select Y (yes). 
-### 3.) Check if Python3 is installed
+### 3.) Check if Python3 is installed (probably is)
 ```bash
     python3 --version
 ```
@@ -66,17 +66,13 @@ If not:
 ```
 ### 4.) Install Node JS and NPM
 ```bash
-    curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+    curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
 ```
 ```bash
     sudo apt-get install -y nodejs
     sudo apt-get install npm
 ```
-### 5.) Install git and clone repo.
-```bash
-    sudo apt-get install git-all
-```
-Select Y (yes) when it asks if you want to continue.
+### 5.) Clone our git repository.
 ```bash
     git clone https://github.com/ISS-Mimic/Mimic.git/
 ```
@@ -86,28 +82,16 @@ Select Y (yes) when it asks if you want to continue.
 ```
 ### 7.) Install nodeJS sqlite3 module and sqlite software
 
-So this was the most infuriating step of the whole process as for some reason this step just does not like to cooperate. 
+You'll have a folder in /home/pi called node_modules. In order to install the sqlite3 package you need to change the permissions on that folder like so:
 
 ```bash
-    sudo npm install sqlite3
-```
-
-If the previous command doesn't work try (just loops over and over without ending, Ctrl-C to kill it): 
-```bash
-    sudo npm install --unsafe-perm sqlite3
+    sudo chown -R pi /home/pi/node_modules
 ``` 
 
-If it still doesn't work, you can change to a superuser and try it again
+If your username is something other than pi, use that in place of pi in the previous command. Now this next command should work (may take a few minutes):
 
 ```bash
-    sudo su
-    sudo npm install sqlite3
-```
-If that works, exit super user by press Control D
-
-Now install general sqlite3
-```bash
-    sudo apt-get install sqlite3
+    npm install sqlite3
 ```
 
 ### 8.) Install kivy
