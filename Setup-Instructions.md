@@ -98,7 +98,7 @@ If your username is something other than pi, use that in place of pi in the prev
 Follow the steps listed here: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
 Pay special attention to the part about replacing all "python" commands with "python3"
 
-Once kivy is installed, you need to edit the kivy config file to make it look nice on the Pi Touchscreen. From my experience, kivy needs to run first before the file/directory are created. So fire up a kivy example or Mimic (python3 GUI.py from the Mimic/Pi folder). Replace the kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes) 
+Once kivy is installed, you need to edit the kivy config file to make it look nice on the Pi Touchscreen. From my experience, kivy needs to run first before the file/directory are created. So fire up a kivy example or Mimic (python3 GUI.py from the Mimic/Pi folder). Replace the kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini)
 
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
