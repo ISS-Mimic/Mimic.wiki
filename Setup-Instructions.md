@@ -1,7 +1,7 @@
 # How to setup the project from scratch
 ## Hardware Required
 Starting off, the following hardware is required for this project (other hardware may be used but only the following hardware is supported and tested):
-* Raspberry Pi 4
+* Raspberry Pi 4 (we use the 4gb option, but probably not required)
 * 8GB or larger Class 10 MicroSD Card
 * Raspberry Pi Official 7" Touchscreen
 * Peripherals (Keyboard, Mouse, MicroUSB cables for power)
@@ -95,64 +95,10 @@ If your username is something other than pi, use that in place of pi in the prev
 ```
 
 ### 8.) Install kivy
-Instructions below copied from [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html) <- Double check these steps, they might have changed since I copied them. The kivy website steps take precedence over my copied lines. 
+Follow the steps listed here: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
+Pay special attention to the part about replacing all "python" commands with "python3"
 
-Install the dependencies:
-```bash
-sudo apt-get update
-```
-```bash
-sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev \
-   pkg-config libgl1-mesa-dev libgles2-mesa-dev \
-   python-setuptools libgstreamer1.0-dev git-core \
-   gstreamer1.0-plugins-{bad,base,good,ugly} \
-   gstreamer1.0-{omx,alsa} python-dev libmtdev-dev \
-   xclip xsel
-```
-Press ```Y``` ```Enter``` when prompted if you want to continue.
-
-Install a new enough version of Cython:
-```bash
-sudo pip3 install -U Cython==0.28.2
-```
-Install Kivy globally on your system:
-```bash
-sudo pip3 install git+https://github.com/kivy/kivy.git@master
-```
-Or build and use kivy inplace (best for development):
-```bash
-git clone https://github.com/kivy/kivy
-cd kivy
-make
-echo "export PYTHONPATH=$(pwd):\$PYTHONPATH" >> ~/.profile
-source ~/.profile
-```
-Configure the touchscreen input
-```bash
-    vim ~/.kivy/config.ini
-```
-Delete all the lines in the ```[input]``` section and replace with these:
-```bash
-mouse = mouse
-mtdev_%(name)s = probesysfs,provider=mtdev
-hid_%(name)s = probesysfs,provider=hidinput
-```
-### 9.) Install Python dependencies
-```bash
-    pip3 install bs4
-    pip3 install ephem
-    pip3 install pytz
-```
-Press ```Y``` ```Enter``` when prompted if you want to continue.
-
-### 10.) Update the video memory split setting.
-```bash
-    sudo vim /boot/config.txt
-```
-Add this line to the end of the file (or change the line if it exists)
-```bash
-    gpu_mem=256
-```
+Once kivy is installed, you need to edit the kivy config file to make it look nice on the Pi Touchscreen. From my experience, kivy needs to run first before the file/directory are created. So fire up a kivy example or Mimic (python3 GUI.py from the Mimic/Pi folder). Replace the kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes) 
 
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
