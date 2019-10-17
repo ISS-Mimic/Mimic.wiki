@@ -13,9 +13,9 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - stainless steel supports for stack
 
 ### Arduino set-up/Controllers/Motors
-- need an expanded breakdown here and its own page
+- need an expanded breakdown here and its own page (Sam and Bryan)
 
-### Install motors in components
+### Install motors in components (Sam and Bryan)
 - mount motor in truss print (screw and don't jam magnet)
 - include wiring notes/sequences (especially for use inclusion of PCBs)
 
@@ -24,7 +24,7 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - map of where all modules go
 
 ### Wiring (may to be incorporated in above step)
-- need helpful points here about base wiring for power/arduinos and on support structure)
+- need helpful points here about base wiring for power/arduinos and on support structure (Sam ans Bryan)
 
 ### Build Articulating implements (solar arrays, radiators)
 - masts
