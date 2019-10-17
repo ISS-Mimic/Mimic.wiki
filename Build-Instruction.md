@@ -30,7 +30,7 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - masts
 - solar arrays
 - radiators
-- TRRJ radiators
+- radiators on TRRJ
 
 ### Install articulating implements - Solar Arrays
 - install metal cores in mast can
