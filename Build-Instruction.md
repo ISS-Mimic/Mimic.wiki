@@ -12,8 +12,8 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - metal 20/20 frame and parts
 - stainless steel supports for stack
 
-### Arduino set-up/Controllers/Motors
-- need an expanded breakdown here and its own page _(Sam and Bryan)_
+### Arduino set-up/Controllers/Motors _(Sam and Bryan)_
+- need an expanded breakdown here and its own page 
 
 ### Install motors in components _(Sam and Bryan)_
 - mount motor in truss print (screw and don't jam magnet)
