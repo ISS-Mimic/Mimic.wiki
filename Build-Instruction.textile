@@ -1,4 +1,4 @@
-Groupings of Build Instruction - this is in work
+Groupings of Build Instruction - this is in work.  Each one of these will be a tab with detailed instruction on that tab.
 
 3D Print Components
 Pi Setup
