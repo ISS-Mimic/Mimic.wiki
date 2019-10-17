@@ -23,8 +23,9 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - sequence of assembly (support structure, truss, modules stack)
 - map of where all modules go
 
-### Wiring (may to be incorporated in above step)
-- need helpful points here about base wiring for power/arduinos and on support structure _(Sam and Bryan)_
+### Wiring _(Sam and Bryan)_
+- (may to be incorporated in above step)
+- need helpful points here about base wiring for power/arduinos and on support structure 
 
 ### Build Articulating implements (solar arrays, radiators)
 - masts
