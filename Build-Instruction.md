@@ -41,3 +41,6 @@ Install articulating implements - radiators
 - install radiators on truss
 - install HRCS on servo motor
 
+Embellishments for Realism
+- decals
+- wraps
