@@ -16,7 +16,8 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - need an expanded breakdown here and its own page
 
 ### Install motors in components
-- need an expanded breakdown here and its own page
+- mount motor in truss print (screw and don't jam magnet)
+- include wiring notes/sequences (especially for use inclusion of PCBs)
 
 ### Assembly (putting truss together, assembling modules)
 - sequence of assembly (support structure, truss, modules stack)
