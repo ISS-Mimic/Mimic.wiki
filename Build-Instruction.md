@@ -2,6 +2,7 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 
 3D Print Components
 - list all components that need to be printed (and explain where on GitHub stl files are)
+- any print specifics like black and white for Soyuz and Progress or specify other colors
 - finishing instruction for magnet insertion
 
 Pi Setup
