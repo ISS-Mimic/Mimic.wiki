@@ -1,6 +1,6 @@
 Groupings of Build Instruction - this is in work.  Each one of these will be a tab with detailed instruction on that tab.  But still trying to figure out the best way to organize.
 
-3D Print Components
+# 3D Print Components
 - list all components that need to be printed (and explain where on GitHub stl files are)
 - any print specifics like black and white for Soyuz and Progress or specify other colors
 - finishing instruction for magnet insertion
