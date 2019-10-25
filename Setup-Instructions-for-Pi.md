@@ -64,13 +64,14 @@ If not:
 ```bash
     sudo apt-get install python3
 ```
-### 4.) Install Node JS and NPM
+### 4.) Install Node JS and NPM and Sqlite3
 ```bash
     curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
 ```
 ```bash
     sudo apt-get install -y nodejs
     sudo apt-get install npm
+    sudo apt-get install sqlite3
 ```
 ### 5.) Clone our git repository.
 ```bash
@@ -94,7 +95,13 @@ If your username is something other than pi, use that in place of pi in the prev
     npm install sqlite3
 ```
 
-### 8.) Install kivy
+### 8.) Install python libraries.
+```bash
+    pip3 install pyephem
+    pip3 install pytx
+```
+
+### 9.) Install kivy
 Follow the steps listed here: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
 Pay special attention to the part about replacing all "python" commands with "python3"
 
