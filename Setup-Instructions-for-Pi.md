@@ -97,8 +97,8 @@ If your username is something other than pi, use that in place of pi in the prev
 
 ### 8.) Install python libraries.
 ```bash
-    pip3 install pyephem
-    pip3 install pytx
+    sudo pip3 install ephem
+    sudo pip3 install pytx
 ```
 
 ### 9.) Install kivy
