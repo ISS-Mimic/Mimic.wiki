@@ -1,10 +1,10 @@
 Work in progress...
 
-### Common parts
+### Essential Parts
 
-|  **Part** | **Quantity** | **Cost** | **URL** | **Notes** |
-| --- | --: | --: | --- | --- |
-| Micro SD card | 1 | $13.99 | [Amazon](https://amzn.to/2Us6bOv) | 64GB |
+|  **Part** | **Quantity** | **Cost** | **Total Cost** | **URL** | **Notes** |
+| --- | :--: | :--: | :--: | --- | --- |
+| 175 RPM Micro Gear Motor w/Encoder | 10 | $19.99 | $199.99 | [Servocity](https://www.servocity.com/175-rpm-micro-gearmotor-w-encoder) | Motor for SARJs + BGAs |
 
 ### Assembly Hardware
 
