@@ -21,6 +21,8 @@ Control allows you to manually control each rotary joint on the ISS model.
 
 Mimic (once unlocked by completing calibration) takes you to a screen that displays the live ISS telemetry (if available) and provides the buttons to control sending the data to the ISS model. If the send data button has been clicked, but no live data is available, the fake telemetry propagation subroutine will take over until live data resumes. 
 
-![EPS Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201622_800x480_scrot.png)
+![Mimic Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201622_800x480_scrot.png)
+
+![EPS Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201643_800x480_scrot.png)
 
 ![Orbit Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201627_800x480_scrot.png)
