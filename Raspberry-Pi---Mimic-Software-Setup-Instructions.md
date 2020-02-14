@@ -1,4 +1,4 @@
-# Easiest method to install the Mimic program is to simply copy our pre-configured Raspberry Pi Image from [here.](https://sourceforge.net/projects/iss-mimic/files/).
+# Easiest method to install the Mimic program is to simply copy our pre-configured Raspberry Pi Image from [here](https://sourceforge.net/projects/iss-mimic/files/).
 
 The image was created on a 4GB Raspberry Pi 4. The Image should be installed on a 16GB or larger Class 10 MicroSD Card.
 
