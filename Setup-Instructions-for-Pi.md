@@ -97,8 +97,12 @@ If your username is something other than pi, use that in place of pi in the prev
 
 ### 8.) Install python libraries.
 ```bash
-    sudo pip3 install ephem
-    sudo pip3 install pytx
+    sudo pip3 install ephem 
+    sudo pip3 install pytz
+    sudo pip3 install matplotlib
+    sudo apt-get -y install python3-mpltoolkits.basemap --fix-missing
+    sudo pip3 install autobahn
+    sudo pip3 install twisted
 ```
 
 ### 9.) Install kivy
