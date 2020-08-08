@@ -24,8 +24,7 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - map of where all modules go
 
 ### Wiring _(Sam and Bryan)_
-- (may to be incorporated in above step)
-- need helpful points here about base wiring for power/arduinos and on support structure 
+- Refer to the [wire map](https://github.com/ISS-Mimic/Mimic/wiki/Wire-Map)
 
 ### Build Articulating implements (solar arrays, radiators)
 - masts
