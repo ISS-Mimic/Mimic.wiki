@@ -226,4 +226,5 @@ Ground       => Stbd BGA Controller Ground
 Now for the neopixel data:
 
 Neopixel 1   => Port BGA Controller Neopixel Input Pin (if using our shield, otherwise Pin 7 on the IEA PCB)
+
 Neopixel 2   => Stbd BGA Controller Neopixel Input Pin (if using our shield, otherwise Pin 7 on the IEA PCB)
