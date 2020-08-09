@@ -4,7 +4,7 @@
 
 The image was created on a 4GB Raspberry Pi 4. The Image should be installed on a 16GB or larger Class 10 MicroSD Card.
 
-Using an SD card etching program [like this one](https://www.balena.io/etcher/) you will select our image and the SD card to install it on and then plug it into the Pi and everything should be all setup!
+Using an SD card etching program [the raspberry pi imager is great](https://www.raspberrypi.org/downloads/) you will select our image and the SD card to install it on and then plug it into the Pi and everything should be all setup!
 
 # Option 2 - Setup the project from scratch
 ## Hardware Required
