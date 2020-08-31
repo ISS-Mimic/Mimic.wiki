@@ -137,39 +137,39 @@ LED Data     => 3A IEA PCB Pin 7 [neopixel data] (grey)
 
 ### Outboard Slip Ring
 
-### 1B (was previously labeled 3B)
+### 1B (previously labeled 3B)
 
-M4 pwr inner => 3B IEA PCB Pin 1 [motor power] (dark blue)
+M4 pwr inner => 1B IEA PCB Pin 1 [motor power] (dark blue)
 
-M4 pwr outer => 3B IEA PCB Pin 2 [motor power] (yellow)
+M4 pwr outer => 1B IEA PCB Pin 2 [motor power] (yellow)
 
-3.3V         => 3B IEA PCB Pin 3 [encoder power] (red)
+3.3V         => 1B IEA PCB Pin 3 [encoder power] (red)
 
-Ground       => 3B IEA PCB Pin 4 [encoder gnd] (black)
+Ground       => 1B IEA PCB Pin 4 [encoder gnd] (black)
 
-Pin D8       => 3B IEA PCB Pin 5 [encoder 1] (grey)
+Pin D8       => 1B IEA PCB Pin 5 [encoder 1] (grey)
 
-Pin D7       => 3B IEA PCB Pin 6 [encoder 2] (salmon)
+Pin D7       => 1B IEA PCB Pin 6 [encoder 2] (salmon)
 
-1A PCB Pin 8 => 3B IEA PCB Pin 7 [neopixel data] (this will cross between the outboard and inboard IEAs)
+1A PCB Pin 8 => 1B IEA PCB Pin 7 [neopixel data] (this will cross between the outboard and inboard IEAs)
 
-### 3B (was previously labeled 1B)
+### 3B (previously labeled 1B)
 
-M3 pwr inner => 1B IEA PCB Pin 1 [motor power] (light blue)
+M3 pwr inner => 3B IEA PCB Pin 1 [motor power] (light blue)
 
-M3 pwr outer => 1B IEA PCB Pin 2 [motor power] (orange)
+M3 pwr outer => 3B IEA PCB Pin 2 [motor power] (orange)
 
 To reduce wires needed, both motor boards should share the same encoder power lines, so connect the IEA PCBs together at these pins:
 
-3B PCB Pin 3 => 1B IEA PCB Pin 3 [encoder power] (red)
+3B PCB Pin 3 => 3B IEA PCB Pin 3 [encoder power] (red)
 
-3B PCB Pin 4 => 1B IEA PCB Pin 4 [encoder gnd] (black)
+3B PCB Pin 4 => 3B IEA PCB Pin 4 [encoder gnd] (black)
 
-Pin D12      => 1B IEA PCB Pin 5 [encoder 1] (purple)
+Pin D12      => 3B IEA PCB Pin 5 [encoder 1] (purple)
 
-Pin D11      => 1B IEA PCB Pin 6 [encoder 2] (green)
+Pin D11      => 3B IEA PCB Pin 6 [encoder 2] (green)
 
-3B PCB Pin 8 => 1B IEA PCB Pin 7 [neopixel data] 
+1B PCB Pin 8 => 3B IEA PCB Pin 7 [neopixel data] 
 
 ## SARJ/TRRJ Controller
 
