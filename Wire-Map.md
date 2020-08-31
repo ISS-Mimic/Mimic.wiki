@@ -113,7 +113,9 @@ Pin D3       => 1A IEA PCB Pin 5 [encoder 1] (brown)
 
 Pin D2       => 1A IEA PCB Pin 6 [encoder 2] (orange)
 
-1A (previously labeled 3A) PCB Pin 8 => 1A IEA PCB Pin 7 [neopixel data]
+1A (previously labeled 3A) PCB Pin 8 => 3A (previously labeled 1A) IEA PCB Pin 7 [neopixel data]
+
+3A Pin 8 (neopixel) => 3B IEA PCB Pin 7 (neopixel input)
 
 ### 1A (previously labeled 3A)
 
