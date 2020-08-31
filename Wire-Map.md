@@ -137,7 +137,7 @@ LED Data     => 3A IEA PCB Pin 7 [neopixel data] (grey)
 
 ### Outboard Slip Ring
 
-### 3B
+### 1B (was previously labeled 3B)
 
 M4 pwr inner => 3B IEA PCB Pin 1 [motor power] (dark blue)
 
@@ -153,7 +153,7 @@ Pin D7       => 3B IEA PCB Pin 6 [encoder 2] (salmon)
 
 1A PCB Pin 8 => 3B IEA PCB Pin 7 [neopixel data] (this will cross between the outboard and inboard IEAs)
 
-### 1B
+### 3B (was previously labeled 1B)
 
 M3 pwr inner => 1B IEA PCB Pin 1 [motor power] (light blue)
 
