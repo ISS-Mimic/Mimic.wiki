@@ -99,7 +99,7 @@ Pin D11      => 2B IEA PCB Pin 6 [encoder 2] (green)
 
 ### Inboard Slip Ring
 
-### 1A
+### 3A (previously labeled 1A)
 
 M1 pwr inner => 1A IEA PCB Pin 1 [motor power] (light blue)
 
@@ -115,7 +115,7 @@ Pin D2       => 1A IEA PCB Pin 6 [encoder 2] (orange)
 
 3A PCB Pin 8 => 1A IEA PCB Pin 7 [neopixel data]
 
-### 3A
+### 1A (previously labeled 3A)
 
 M2 pwr inner => 3A IEA PCB Pin 1 [motor power] (dark blue)
 
