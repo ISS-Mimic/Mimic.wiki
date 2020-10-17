@@ -14,4 +14,3 @@ The project is still in-work; however, we have made some significant accomplishm
 
 On the software side, we have fully completed the code that obtains the telemetry from the ISS and transmits it to the Arduino microcontrollers. The Arduino code that receives this data and controls each of the 12 motors has also been functionally completed. The only work left to be done on the software side is additional code to display the telemetry is a meaningful and educational manner to the users.
 
-In the meantime, the NASA server that shares the data with the public has been shut down due to funding issues. We are currently engaged in efforts to restore that service so we can continue to utilize the live public telemetry. We have met with leaders at JSC who are dedicated to restoring the ISSlive service and we hope this will be accomplished soon.
