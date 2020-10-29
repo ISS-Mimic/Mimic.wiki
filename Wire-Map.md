@@ -207,7 +207,7 @@ Pin D7       => [encoder 2]
 
 Ground       => [motor power]
 
-D9           => [encoder power]
+D9           => [motor data]
 
 ### STRRJ
 
@@ -215,7 +215,7 @@ D9           => [encoder power]
 
 Ground       => [motor power]
 
-D10          => [encoder power]
+D10          => [motor data]
 
 ## Neopixel Controller
 
