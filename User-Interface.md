@@ -5,24 +5,29 @@ The program is intended to provide useful insights into the ISS activities, even
 
 ## Mimic Program Main Screen
 
-![Mimic Program Main Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201551_800x480_scrot.png)
+![Mimic Program Main Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171513_800x480_scrot.png)
 
 This is the main screen for the Mimic Program. There are five buttons: Control, Mimic, Settings, Simulate Orbit, and Exit.
 
-## Simulate Orbit
-![Simulate Orbit Screen](http://i.imgur.com/qjiZ6Xh.png)
 
-Fake Orbit allows you to send non-live data to the ISS model to simulate an orbit, other than the live data.
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171519_800x480_scrot.png)
 
-## Control
-![Manual Control Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201602_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171544_800x480_scrot.png)
 
-Control allows you to manually control each rotary joint on the ISS model. 
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171550_800x480_scrot.png)
 
-Mimic (once unlocked by completing calibration) takes you to a screen that displays the live ISS telemetry (if available) and provides the buttons to control sending the data to the ISS model. If the send data button has been clicked, but no live data is available, the fake telemetry propagation subroutine will take over until live data resumes. 
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171600_800x480_scrot.png)
 
-![Mimic Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201622_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171605_800x480_scrot.png)
 
-![EPS Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201643_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171610_800x480_scrot.png)
 
-![Orbit Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2019-12-01-201627_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171615_800x480_scrot.png)
+
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171620_800x480_scrot.png)
+
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171626_800x480_scrot.png)
+
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171656_800x480_scrot.png)
+
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171702_800x480_scrot.png)
