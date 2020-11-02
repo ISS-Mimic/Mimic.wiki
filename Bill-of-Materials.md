@@ -27,9 +27,13 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | Frame TBD | 1 | $3.95 | $3.95 | [Zyltech](http://www.zyltech.com/100x-zyltech-m5x8-and-m5x10-button-hex-screws/) | 100x ZYLtech M5x8  Button Hex Screws | <img src="https://" width="200">
 | Frame TBD | 1 | $3.95 | $3.95 | [Zyltech](http://www.zyltech.com/100x-zyltech-m5x8-and-m5x10-button-hex-screws/) | 100x ZYLtech  M5x10 Button Hex Screws | <img src="https://" width="200">
 | Frame TBD | 1 | $13.95 | $13.95 | [Zyltech](http://www.zyltech.com/100x-zyltech-hammer-nuts-t-slot-for-3030-aluminum-extrusion-m5/) | 100x ZYLtech Hammer Nuts (T-Slot) for 2020 Aluminum Extrusion -  M5 | <img src="https://" width="200">
-| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
-| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
-| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | 1 | $12.95 | $12.95 | [Zyltech](https://www.zyltech.com/100x-zyltech-spring-loaded-t-nuts-for-2020-aluminum-extrusion-m4-or-m5/) | 100x ZYLtech Spring Loaded T-Nuts for 2020 Aluminum Extrusion - M5 | <img src="https://" width="200">
+| Frame 2020 End Cap Cover | 2 | $4.45 | $8.90 | [Zyltech](https://www.zyltech.com/2020-end-cap-cover-10-pack/) | 2020 End Cap Cover - 10 Pack | <img src="https://" width="200">
+| Frame Rubber Feet | 3 | $1.95 | $5.85 | [Zyltech](https://www.zyltech.com/2020-black-slide-on-rubber-feet-4-pack/) | 2020 Black Slide On Rubber Feet - 4 Pack | <img src="https://" width="200">
+| Frame End Caps | 1 | $1.95 | $1.95 | [Zyltech](https://www.zyltech.com/new-2040-end-cap-cover-10-pack/) | 10 Pack End Cap for 2040 Aluminum Extrusion| <img src="https://" width="200">
+| Frame TBD | 1 | $15.49 | $15.49 | [Zyltech](https://www.zyltech.com/zyltech-2040-anodized-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech 2040 Anodized Aluminum Extrusion Pre-cut lengths 1200mm | <img src="https://" width="200">
+| Frame TBD | 1 | $23.95 | $23.95 | [Zyltech](https://www.zyltech.com/zyltech-2040-anodized-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech 2040 Anodized Aluminum Extrusion Pre-cut lengths 2000mm | <img src="https://" width="200">
+| Frame TBD | 7 | $5.99 | $41.93 | [Zyltech](https://www.zyltech.com/zyltech-black-2020-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech Black 2020 Aluminum Extrusion - Pre-cut lengths: 600mm | <img src="https://" width="200">
 | Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
 | Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
 | Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
