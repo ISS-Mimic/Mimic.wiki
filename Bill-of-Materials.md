@@ -23,3 +23,15 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
 | Frame TBD | 2 | $16.95 | $13.90 | [Zyltech](http://www.zyltech.com/12x-90-20mm-aluminum-brace-angle-bracket-for-2020-extrusion-black/) | 12x 90° 20mm Aluminum Brace/Angle Bracket for 2020 Extrusion - Black | <img src="https://" width="200">
+| Frame TBD | 2 | $7.95 | $15.90 | [Zyltech](http://www.zyltech.com/12x-90-2028-aluminum-corner-brace-angle-bracket-for-2020-extrusion-black/) | 12x 90° 2028 Aluminum Corner Brace/Angle Bracket for 2020 Extrusion - Black | <img src="https://" width="200">
+| Frame TBD | 1 | $3.95 | $3.95 | [Zyltech](http://www.zyltech.com/100x-zyltech-m5x8-and-m5x10-button-hex-screws/) | 100x ZYLtech M5x8  Button Hex Screws | <img src="https://" width="200">
+| Frame TBD | 1 | $3.95 | $3.95 | [Zyltech](http://www.zyltech.com/100x-zyltech-m5x8-and-m5x10-button-hex-screws/) | 100x ZYLtech  M5x10 Button Hex Screws | <img src="https://" width="200">
+| Frame TBD | 1 | $13.95 | $13.95 | [Zyltech](http://www.zyltech.com/100x-zyltech-hammer-nuts-t-slot-for-3030-aluminum-extrusion-m5/) | 100x ZYLtech Hammer Nuts (T-Slot) for 2020 Aluminum Extrusion -  M5 | <img src="https://" width="200">
+| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
