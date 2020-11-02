@@ -34,8 +34,4 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | Frame TBD | 1 | $15.49 | $15.49 | [Zyltech](https://www.zyltech.com/zyltech-2040-anodized-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech 2040 Anodized Aluminum Extrusion Pre-cut lengths 1200mm | <img src="https://" width="200">
 | Frame TBD | 1 | $23.95 | $23.95 | [Zyltech](https://www.zyltech.com/zyltech-2040-anodized-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech 2040 Anodized Aluminum Extrusion Pre-cut lengths 2000mm | <img src="https://" width="200">
 | Frame TBD | 7 | $5.99 | $41.93 | [Zyltech](https://www.zyltech.com/zyltech-black-2020-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech Black 2020 Aluminum Extrusion - Pre-cut lengths: 600mm | <img src="https://" width="200">
-| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
-| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
-| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
-| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
-| Frame TBD | qty | $price | $total | [Zyltech](link) | DEscription | <img src="https://" width="200">
+| Frame TBD | 6 | $4.49 | $26.94 | [Zyltech](https://www.zyltech.com/zyltech-black-2020-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech Black 2020 Aluminum Extrusion - Pre-cut lengths: 300mm | <img src="https://" width="200">
