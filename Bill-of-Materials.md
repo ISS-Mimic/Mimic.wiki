@@ -3,7 +3,7 @@ Work in progress...
 ### Raspberry Pi / Mimic Control Unit
 |  **Part** | **Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | --- | --- | --- |
-| 4GB Raspberry Pi 4 | $61.92 | [4GB Raspberry Pi 4](https://www.amazon.com/dp/B07TC2BK1X) | Might work with the 1GB/2GB versions but not guaranteed | ![](https://images-na.ssl-images-amazon.com/images/I/71RJj8SmQGL._SL1500_.jpg) {:height="50%" width="50%"} 
+| 4GB Raspberry Pi 4 | $61.92 | [4GB Raspberry Pi 4](https://www.amazon.com/dp/B07TC2BK1X) | Might work with the 1GB/2GB versions but not guaranteed | ![](https://images-na.ssl-images-amazon.com/images/I/71RJj8SmQGL._SL1500_.jpg)  
 | Power Supply | $9.99 | [Canakit Raspi Power Supply](https://www.amazon.com/CanaKit-Raspberry-Power-Supply-USB-C/dp/B07TYQRXTK/) | Need at least 2.4amp power supply | ![](https://images-na.ssl-images-amazon.com/images/I/71jpGPpq3HL._SL1500_.jpg)
 | MicroSD Card | $7.53 | [Samsung MicroSD Card](https://www.amazon.com/Samsung-MicroSDHC-Adapter-MB-ME32GA-AM/dp/B06XWN9Q99) | Recommend 32GB, you'll also probably need a microSD card reader | ![](https://images-na.ssl-images-amazon.com/images/I/81ClkOh2gpL._SL1500_.jpg)
 | Raspberry Pi Official Touchscreen | $64.00 | [Official Raspi 7" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/) | Possible to use other screens but the program was designed for this one | ![](https://images-na.ssl-images-amazon.com/images/I/51Fju0ie9sL._SL1000_.jpg)
