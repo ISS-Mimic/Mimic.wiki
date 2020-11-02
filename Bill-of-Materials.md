@@ -22,4 +22,4 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
-| Frame TBD | 2 | $16.95 | $13.90 | [Zyltech](http://www.zyltech.com/12x-90-20mm-aluminum-brace-angle-bracket-for-2020-extrusion-black/) | TBD | <img src="https://" width="200">
+| Frame TBD | 2 | $16.95 | $13.90 | [Zyltech](http://www.zyltech.com/12x-90-20mm-aluminum-brace-angle-bracket-for-2020-extrusion-black/) | 12x 90° 20mm Aluminum Brace/Angle Bracket for 2020 Extrusion - Black | <img src="https://" width="200">
