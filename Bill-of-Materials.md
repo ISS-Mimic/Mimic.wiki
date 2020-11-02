@@ -17,3 +17,9 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
 | 175 RPM Micro Gear Motor w/Encoder | 10 | $19.99 | $199.99 | [Servocity](https://www.servocity.com/175-rpm-micro-gearmotor-w-encoder) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/DCmotor.png" width="200">
+
+### Frame
+
+|  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
+| --- | :--: | :--: | :--: | --- | --- | --- |
+| Frame TBD | 2 | $16.95 | $13.90 | [Zyltech](http://www.zyltech.com/12x-90-20mm-aluminum-brace-angle-bracket-for-2020-extrusion-black/) | TBD | <img src="https://" width="200">
