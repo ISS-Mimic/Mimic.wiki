@@ -1,5 +1,3 @@
-Work in progress...
-
 ### Raspberry Pi / Mimic Control Unit
 |  **Part** | **Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | --- | --- | --- |
@@ -23,7 +21,6 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | Adafruit Stepper Servo Shield| 3 | $24.99 | $74.97 | [Amazon](https://www.amazon.com/Adafruit-Motor-Stepper-Shield-Arduino/dp/B00PUTH3B0/) | Adafruit Motor/Stepper/Servo Shield for Arduino v2.3 Kit | <img src="https://images-na.ssl-images-amazon.com/images/I/71GZkCqMuBL._AC_SL1200_.jpg" width="200">
 | Ad afruit Metro| 3 | $26.99 | $80.97 | [Amazon](https://www.amazon.com/Adafruit-3505-Metro-Express-CircuitPython/dp/B071P145RG/) | Adafruit (PID 3505 Metro M0 Express - Designed for CircuitPython - ATSAMD21G18 | <img src="https://images-na.ssl-images-amazon.com/images/I/811K-LHnsoL._AC_SL1200_.jpg" width="200">
 | Servo Motors for Radiators | 1 | $9.98 | $9.98 | [Amazon](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498/) | TowerPro SG90 Servo (4 pack) | <img src="https://images-na.ssl-images-amazon.com/images/I/61EX8cfTXRL._AC_SL1200_.jpg" width="200">
-| Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
 
 ### Modelling (3D Printing/Module Connections/Aesthetics
 
