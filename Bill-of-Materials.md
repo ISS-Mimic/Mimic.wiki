@@ -20,9 +20,9 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | TBD | 1 | $7.99 | $7.99 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | 175 RPM Micro Gearmotor w/Encoder | <img src="" width="200">
 | TBD| 2 | $8.25 | $16.50 | [Amazon](https://www.amazon.com/gp/product/B0006O5L1S/) | Traxxas 3942 12-T Pinion Gear, 32P | <img src="" width="200">
 | Slip Ring | 4 (2?) | $13.99 | $55.96 | [Amazon](https://www.amazon.com/GeeBat-Capsule-Electrical-CIRCUITSx2A-equipment/dp/B01N63E1N3?th=1) | Slip Ring - 12 Wires with Flange| <img src="" width="200">
-| Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
-| Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
-| Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
+| TBD | 3 | $24.99 | $74.97 | [Amazon](https://www.amazon.com/Adafruit-Motor-Stepper-Shield-Arduino/dp/B00PUTH3B0/) | Adafruit Motor/Stepper/Servo Shield for Arduino v2.3 Kit | <img src="" width="200">
+| TBD | 3 | $26.99 | $80.97 | [Amazon](https://www.amazon.com/Adafruit-3505-Metro-Express-CircuitPython/dp/B071P145RG/) | Adafruit (PID 3505 Metro M0 Express - Designed for CircuitPython - ATSAMD21G18 | <img src="" width="200">
+| TBD| 1 | $9.98 | $9.98 | [Amazon](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498/) | TowerPro SG90 Servo (4 pack) | <img src="" width="200">
 | Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
 
 ### Modelling (3D Printing/Module Connections/Aesthetics
