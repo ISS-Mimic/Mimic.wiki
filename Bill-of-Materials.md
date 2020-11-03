@@ -22,6 +22,20 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | TBD| 2 | $8.25 | $16.50 | [Amazon](https://www.amazon.com/gp/product/B0006O5L1S/) | Traxxas 3942 12-T Pinion Gear, 32P | <img src="" width="200">
 | Slip Ring | 4 (2?) | $13.99 | $55.96 | [Amazon](https://www.amazon.com/GeeBat-Capsule-Electrical-CIRCUITSx2A-equipment/dp/B01N63E1N3?th=1) | Slip Ring - 12 Wires with Flange| <img src="" width="200">
 | Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
+| Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
+| Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
+| Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
+
+### Modelling (3D Printing/Module Connections/Aesthetics
+
+|  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
+| --- | :--: | :--: | :--: | --- | --- | --- |
+
+| 3D Printer  TBD Filament | 1 | $24.99 | $24.99 | [Amazon](https://www.amazon.com/OVERTURE-Filament-Consumables-Dimensional-Accuracy/dp/B07SFJMSHV/) | 3D printer filament, Space Grey, 2.85mm. (or white) | <img src="" width="200">
+| Ring Magnets for Module Connecting - lightweight | 60 | $0.52 | $31.20 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R841) | ½”OD x 1/4”ID x 1/16”thick ring magnets | <img src="" width="200">
+| Ring Magnets for Module Connecting - Heavyweight | 10 | $1.04 | $10.40 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R842-N52) | ½”OD x 1/4”ID x 1/8” thick ring magnets| <img src="" width="200">
+| Cylinder Magnets for TBD | 2 | $1.40 | $2.80 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=D12-N52) | 1/16”diam x1/8” thick cylinder magnets | <img src="" width="200">
+| Metallic Gold Vinyl for Solar Arrays | 3 | $10.90 | $32.70 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | Metallic Gold Vinyl (12"x6') | <img src="" width="200">
 
 ### Frame
 
