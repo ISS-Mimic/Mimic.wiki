@@ -1,1 +1,0 @@
-Home Base explain what MIMIC is
