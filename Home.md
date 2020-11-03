@@ -5,7 +5,7 @@ Welcome to the Mimic wiki!  Please Standby - we are revamping our wiki interface
 It is made from 3D printed truss elements, crew modules, radiators, solar arrays, and visiting vehicles.  It is open source and uses familiar STEM components like Arduino and Raspberry Pi and was designed to be built by students.
 
 
-![Mimic in Action](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/images/mimic2.png)
+![Mimic in Action]<img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/images/mimic2.png" width=800>
 
 lots of text. 
 
