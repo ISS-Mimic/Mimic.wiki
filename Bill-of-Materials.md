@@ -13,7 +13,6 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 
 ### Essential Parts
 
-
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
 | 175 RPM Micro Gear Motor w/Encoder | 12 | $19.99 | $239.88 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/DCmotor.png" width="200">
@@ -30,8 +29,7 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
-
-| 3D Printer  TBD Filament | 1 | $24.99 | $24.99 | [Amazon](https://www.amazon.com/OVERTURE-Filament-Consumables-Dimensional-Accuracy/dp/B07SFJMSHV/) | 3D printer filament, Space Grey, 2.85mm. (or white) | <img src="" width="200">
+| 3D Printer TBD Filament | 1 | $24.99 | $24.99 | [Amazon](https://www.amazon.com/OVERTURE-Filament-Consumables-Dimensional-Accuracy/dp/B07SFJMSHV/) | 3D printer filament, Space Grey, 2.85mm. (or white) | <img src="" width="200">
 | Ring Magnets for Module Connecting - lightweight | 60 | $0.52 | $31.20 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R841) | ½”OD x 1/4”ID x 1/16”thick ring magnets | <img src="" width="200">
 | Ring Magnets for Module Connecting - Heavyweight | 10 | $1.04 | $10.40 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R842-N52) | ½”OD x 1/4”ID x 1/8” thick ring magnets| <img src="" width="200">
 | Cylinder Magnets for TBD | 2 | $1.40 | $2.80 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=D12-N52) | 1/16”diam x1/8” thick cylinder magnets | <img src="" width="200">
