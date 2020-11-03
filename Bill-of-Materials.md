@@ -13,7 +13,7 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
-| 175 RPM Micro Gear Motor w/Encoder | 12 | $19.99 | $239.88 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/DCmotor.png" width="200">
+| 175 RPM Micro Gear Motor w/Encoder | 10 | $19.99 | $199.90 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/DCmotor.png" width="200">
 | Couplers to Mount Solar Arrays on the motors| 1 | $9.99 | $9.99 | [Amazon](https://www.amazon.com/Befenybay-Connector-Copper-Flexible-Coupling/dp/B07VFFJBVH/) | (8 Pcs) 3mm to 3mm Brass Connector Copper | <img src="https://images-na.ssl-images-amazon.com/images/I/71Gfh5ie8ML._AC_SX679_.jpg" width="200">
 | Motor Wiring | 1 | $7.99 | $7.99 | [Amazon](https://www.amazon.com/1-5MM-Female-Double-Connector-Cable/dp/B07HSZJ2PM/) | Motor connectors: 1.5mm pitch 10 PCS 6 PIN JST ZH Female Connector (Opposite Direction) on Both Side - 150mm 1007 28 AWG & 20 PCS 6 PIN JST ZH Male Connector | <img src="https://images-na.ssl-images-amazon.com/images/I/8177k4GqbXL._AC_SL1500_.jpg" width="200">
 | Pinion Gear to work with printed SARJ Ring | 2 | $8.25 | $16.50 | [Amazon](https://www.amazon.com/gp/product/B0006O5L1S/) | Traxxas 3942 12-T Pinion Gear, 32P | <img src="https://images-na.ssl-images-amazon.com/images/I/41oDw9kmkQL._AC_.jpg" width="200">
