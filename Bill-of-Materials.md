@@ -7,6 +7,10 @@
 | Raspberry Pi Official Touchscreen | $64.00 | [Official Raspi 7" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/) | Possible to use other screens but the program was designed for this one | <img src="https://images-na.ssl-images-amazon.com/images/I/51Fju0ie9sL._SL1000_.jpg" width="200">
 | Raspberry Pi/Touchscreen Case | $27.99 | [SmartiPi Case](https://www.amazon.com/SmartiPi-Touch-Official-Raspberry-Touchscreen/dp/B07WXK38YM/) | This is the best Raspi Case but again not strictly required | <img src="https://images-na.ssl-images-amazon.com/images/I/71P7ThIhIRL._SL1500_.jpg" width="200">
 
+|  **Subtotal** | 
+| --- |
+|$171.43|
+
 And you'll (probably) need a keyboard and mouse, there are lots of good miniature wireless combo keyboard/mice devices that work well on the Pi. Also you can substitute the power supply for a USB battery pack (At least 2.4 amps) to make the Mimic Control Station portable.
 
 ### Essential Parts
@@ -22,6 +26,10 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | Adafruit Metro | 3 | $26.99 | $80.97 | [Amazon](https://www.amazon.com/Adafruit-3505-Metro-Express-CircuitPython/dp/B071P145RG/) | Adafruit (PID 3505 Metro M0 Express - Designed for CircuitPython - ATSAMD21G18 | <img src="https://images-na.ssl-images-amazon.com/images/I/811K-LHnsoL._AC_SL1200_.jpg" width="200">
 | Servo Motors for Radiators | 1 | $9.98 | $9.98 | [Amazon](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498/) | TowerPro SG90 Servo (4 pack) | <img src="https://images-na.ssl-images-amazon.com/images/I/61EX8cfTXRL._AC_SL1200_.jpg" width="200">
 
+|  **Subtotal** | 
+| --- |
+|$456.26|
+
 ### Modelling (3D Printing/Module Connections/Aesthetics
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
@@ -30,7 +38,11 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | Ring Magnets for Module Connecting - lightweight | 60 | $0.52 | $31.20 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R841) | ½”OD x 1/4”ID x 1/16”thick ring magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/R841one.jpg" width="200">
 | Ring Magnets for Module Connecting - Heavyweight | 10 | $1.04 | $10.40 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R842-N52) | ½”OD x 1/4”ID x 1/8” thick ring magnets| <img src="https://www.kjmagnetics.com/prodimages2/1280/R842-N52one.jpg" width="200">
 | Cylinder Magnets for TBD | 2 | $1.40 | $2.80 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=D12-N52) | 1/16”diam x1/8” thick cylinder magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/D12-N52one.jpg" width="200">
-| Metallic Gold Vinyl for Solar Arrays | 3 | $10.90 | $32.70 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | Metallic Gold Vinyl (12"x6') | <img src="https://images-na.ssl-images-amazon.com/images/I/61XFjfy35XL._AC_SL1500_.jpg" width="200">
+| Metallic Gold Vinyl for Solar Arrays | 3 | $10.90 | $32.70 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | (Not Required - Aesthetic Purposes Only) Metallic Gold Vinyl (12"x6') | <img src="https://images-na.ssl-images-amazon.com/images/I/61XFjfy35XL._AC_SL1500_.jpg" width="200">
+
+|  **Subtotal** | 
+| --- |
+|$102.09|
 
 ### Frame
 
@@ -50,3 +62,15 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | Frame - Vertical Support | 7 (4?) | $5.99 | $41.93 | [Zyltech](https://www.zyltech.com/zyltech-black-2020-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech Black 2020 Aluminum Extrusion - Pre-cut lengths: 600mm | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/318/834/s136714152818872222_p242_i7_w2560__84991.1524055194.jpg?c=2" width="200">
 | Frame - Horizontal Support | 6 (5?) | $4.49 | $26.94 | [Zyltech](https://www.zyltech.com/zyltech-black-2020-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech Black 2020 Aluminum Extrusion - Pre-cut lengths: 300mm | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/318/834/s136714152818872222_p242_i7_w2560__84991.1524055194.jpg?c=2" width="200">
 | Stainless Module Support Rods | 3 | $3.56 | $10.68 | [McMaster](https://McMaster.com) | Multipurpose 304/304L 3/16" Diameter Stainless Steel Rod - 2 ft (Search for part number 89535k84) | <img src="https://www.mcmaster.com/mvb/contents/gfx/imagecache/895/89535k531p2-j01-digital@halfx_637068427389181598.png" width="200">
+
+|  **Subtotal** | 
+| --- |
+|$200.29|
+
+### Mimic Total Cost
+
+|  **Total** | **Notes** | 
+| --- | ---- |
+|$930.07| not including taxes + shipping |
+
+One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
