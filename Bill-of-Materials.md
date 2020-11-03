@@ -16,7 +16,12 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
-| 175 RPM Micro Gear Motor w/Encoder | 10 | $19.99 | $199.99 | [Servocity](https://www.servocity.com/175-rpm-micro-gearmotor-w-encoder) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/DCmotor.png" width="200">
+| 175 RPM Micro Gear Motor w/Encoder | 12 | $19.99 | $239.88 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/DCmotor.png" width="200">
+| TBD | 1 | $9.99 | $9.99 | [Amazon](https://www.amazon.com/Befenybay-Connector-Copper-Flexible-Coupling/dp/B07VFFJBVH/) | (8 Pcs) 3mm to 3mm Brass Connector Copper | <img src="" width="200">
+| TBD | 1 | $7.99 | $7.99 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | 175 RPM Micro Gearmotor w/Encoder | <img src="" width="200">
+| TBD| 2 | $8.25 | $16.50 | [Amazon](https://www.amazon.com/gp/product/B0006O5L1S/) | Traxxas 3942 12-T Pinion Gear, 32P | <img src="" width="200">
+| Slip Ring | 4 (2?) | $13.99 | $55.96 | [Amazon](https://www.amazon.com/GeeBat-Capsule-Electrical-CIRCUITSx2A-equipment/dp/B01N63E1N3?th=1) | Slip Ring - 12 Wires with Flange| <img src="" width="200">
+| Part | qty | $price | $total | [Amazon](link) | Description | <img src="" width="200">
 
 ### Frame
 
