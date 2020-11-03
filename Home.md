@@ -6,7 +6,7 @@ It is made from 3D printed truss elements, crew modules, radiators, solar arrays
 
 <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/mimic2.png" width="800">
 
-ISS is always moving - and so is ISS MIMIC.  The Solar Arrays move to track the sun and keep the batteries charged - the Beta Gimbal Assemblies (BGAs) spin the arrays.  The ends of the truss also need to rotate so that the arrays can rotate about the truss - the Solar Array Rotary Joint (SARJ) allows the outboard truss to spin.  We even use slip rings to allow the wires to still connect to the outboard truss segments.   
+ISS is always moving - and so is ISS MIMIC.  The Solar Arrays move to track the sun and keep the batteries charged - the Beta Gimbal Assemblies (BGAs) spin the arrays.  The ends of the truss also need to rotate so that the arrays can rotate about the truss - the Solar Array Rotary Joint (SARJ) allows the outboard truss to spin.  We even use slip rings to allow the wires to still connect to the outboard truss segments while they are spinning.   
 
 Raspberry Pi drives our touchscreen User Interface, receives the NASA live data stream, and sends commands to the Arduinos.  The Arduinos drive the Solar Array BGAs, the SARJ rings, and the radiators to the exact position of the real Space Station.  Arduino also controls a series of LEDs that show the charge status of the Solar arrays and all LEDS in the modules that will expand to respond to user input.
 
