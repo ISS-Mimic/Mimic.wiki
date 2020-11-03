@@ -13,13 +13,13 @@ Raspberry Pi drives our touchscreen User Interface, receives the NASA live data 
 But that isn't all ISS MIMIC does.  The User Interface has lots of screens (and more coming) that allow you to interact with the rest of the ISS data that is in the live stream and other neat information about how the Space Station works, live Extra-vehicular Activity (EVAs), and how the crew works on the space station.  
 
 # Getting Started
-## This page will help you get started on how to build your own!
+## This page will help you get started on how to build your own!  
 ## It is your home base and point you to the applicable tabs at the right.
 
 coming soon
 
- //__ISS__\\
-//  MIMIC  \\
+ //__ISS__\\ 
+//  MIMIC  \\ 
  
 
 
