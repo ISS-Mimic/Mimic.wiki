@@ -66,10 +66,22 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | --- |
 |$200.29|
 
+### Custom Printed Circuit Boards (PCBs)
+
+We used custom PCBs to route signals between the motors and microcontrollers. These boards are completely not necessary for the mimic build as long as you get the proper wires where they need to go (see the wire map page). However, these boards make it a lot cleaner and easier to debug - but they can be tricky to assemble and buying them pre-built will be pricey.
+
+Work in progress - need to figure out an easy way to order custom PCBs for people who may not be familiar with the process. 
+
+|  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
+| ---- | :--: | :--: | :--: | --- | ---- | --- |
+| Integrated Equipment Unit (IEA) Motor Interface Board | 8 | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | This small board interfaces the BGA motor connector with the slip ring wires (Also neopixels) | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_IEA_PCB.jpg" width="300">
+| HDMI Shield | 3 | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | This is a standard arduino type shield that just routes the appropriate encoder/motor/power lines to the HDMI connector | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_HDMI_Shield.jpg" width="300">
+| HDMI Breakout Board | 6 | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | The board connects the HDMI cable to the slip ring wires / or to the SARJ/TRRJ motor wires | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_HDMI_Breakout.jpg" width="300">
+
 ### Mimic Total Cost
 
 |  **Total** | **Notes** | 
 | --- | ---- |
-|$930.07| not including taxes + shipping |
+|$930.07| not including taxes + shipping, not including PCBs at the moment |
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
