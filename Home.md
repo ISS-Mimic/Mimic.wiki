@@ -14,7 +14,7 @@ But that isn't all ISS MIMIC does.  The User Interface has lots of screens (and 
 
 # Getting Started
 ## This page will help you get started on how to build your own!
-It is your home base and point you to the applicable tabs at the right.
+## It is your home base and point you to the applicable tabs at the right.
 
 coming soon
 
