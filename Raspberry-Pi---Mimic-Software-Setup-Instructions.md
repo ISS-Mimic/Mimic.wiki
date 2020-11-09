@@ -111,6 +111,7 @@ If your username is something other than pi, use that in place of pi in the prev
     sudo apt-get -y install python3-mpltoolkits.basemap --fix-missing
     sudo pip3 install autobahn
     sudo pip3 install twisted
+    pip3 install pyudev
 ```
 
 ### 9.) Install kivy
