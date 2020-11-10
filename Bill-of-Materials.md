@@ -82,6 +82,6 @@ Work in progress - need to figure out an easy way to order custom PCBs for peopl
 
 |  **Total** | **Notes** | 
 | --- | ---- |
-|$930.07| not including taxes + shipping, not including PCBs at the moment |
+|$896.26| not including taxes + shipping, not including PCBs at the moment |
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
