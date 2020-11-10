@@ -64,7 +64,7 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 
 |  **Subtotal** | 
 | --- |
-|$200.29|
+|$166.48|
 
 ### Custom Printed Circuit Boards (PCBs)
 
