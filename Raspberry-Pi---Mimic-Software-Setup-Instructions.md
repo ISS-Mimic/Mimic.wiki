@@ -1,30 +1,32 @@
+# Requirements
+
+## Hardware
+Starting off, the following hardware is required for this project (other hardware may be used but only the following hardware is supported and tested):
+* Raspberry Pi 4 (we use the 4gb option, but probably not required)
+* 8GB or larger Class 10 MicroSD Card
+* Raspberry Pi Official 7" Touchscreen
+* Peripherals (Keyboard, Mouse, MicroUSB cables for power)
+(optional)
+* Touchscreen Case
+* USB Battery Pack with at least 2A output (for portable setups)
+
+## Software (this tutorial covers installing all of this)
+* Python 3 (probably already installed)
+* Node JS
+* Kivy (Python graphical library)
+
 # Option 1 - Pre-configured Raspberry Pi Mimic Image
 
 ## The easiest method to install the Mimic program is to simply copy our pre-configured Raspberry Pi Image from [here](https://sourceforge.net/projects/iss-mimic/files/).
 
 The image was created on a 4GB Raspberry Pi 4. The Image should be installed on a 16GB or larger Class 10 MicroSD Card.
 
-Using an SD card etching program [the raspberry pi imager is great](https://www.raspberrypi.org/downloads/) you will select our image and the SD card to install it on and then plug it into the Pi and everything should be all setup!
+Using an SD card etching program ([the Raspberry Pi Imager is great](https://www.raspberrypi.org/downloads/)), you can either select our pre-configured image or plan to install their default Raspbian image and set things up from scratch (details below). Select which SD card to install it on. Once it has finished writing to the SD card, you can eject it and then plug it into the Pi. If you used our pre-configured image, everything should be all setup once this is done!
 
 # Option 2 - Setup the project from scratch
-## Hardware Required
-Starting off, the following hardware is required for this project (other hardware may be used but only the following hardware is supported and tested):
-* Raspberry Pi 4 (we use the 4gb option, but probably not required)
-* 8GB or larger Class 10 MicroSD Card
-* Raspberry Pi Official 7" Touchscreen
-* Peripherals (Keyboard, Mouse, MicroUSB cables for power)
-
-(optional)
-* Touchscreen Case
-* USB Battery Pack with at least 2A output (for portable setups)
-
-## Software Required (this tutorial should cover installing all of this)
-* Python 3 (probably already installed)
-* Node JS
-* Kivy (Python graphical library)
 
 ## Some Basics
-It's really best to try these steps on a fresh raspbian install
+It's really best to try these steps on a fresh Raspbian install
 
 If you are new to unix-like operating systems it might be useful to familiarize yourself with basic [unix commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html)
 
