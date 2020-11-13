@@ -1,14 +1,13 @@
 # Requirements
 
 ## Hardware
-Starting off, the following hardware is required for this project (other hardware may be used but only the following hardware is supported and tested):
-* Raspberry Pi 4 (we use the 4gb option, but probably not required)
+Other hardware than listed below may be used, but only the following hardware is supported and tested:
+* Raspberry Pi 4 (we use the 4GB option, but that's probably not required)
 * 8GB or larger Class 10 MicroSD Card
 * Raspberry Pi Official 7" Touchscreen
 * Peripherals (Keyboard, Mouse, MicroUSB cables for power)
-(optional)
-* Touchscreen Case
-* USB Battery Pack with at least 2A output (for portable setups)
+* Touchscreen Case - optional, but really nice to have
+* USB Battery Pack with at least 2A output - for portable setups - optional
 
 ## Software (this tutorial covers installing all of this)
 * Python 3 (probably already installed)
