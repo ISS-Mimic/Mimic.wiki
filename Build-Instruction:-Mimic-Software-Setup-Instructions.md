@@ -36,7 +36,9 @@ Follow these instructions [from the Raspberry Pi Foundation](https://www.raspber
 
 ## Setting up the Pi for the Mimic project
 
-These commands are all done from a terminal. If your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (Menu -> aAcessories -> Terminal) or Ctrl-Alt-T.
+These commands are all done from a terminal. If your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (Menu -> Accessories -> Terminal) or Ctrl-Alt-T.
+
+Note: The default password for Raspbian images is raspberry. The username is pi. Sometimes there may be no password at all. But we recommend you add a password of your own because it is much more secure that way. You can do it via the command line, or you can go to Menu -> Preferences -> Raspberry Pi Configuration -> System -> Change Password.
  
 ### 1.) Update existing packages
 
