@@ -36,11 +36,24 @@ Follow these instructions [from the Raspberry Pi Foundation](https://www.raspber
 
 ## Setting up the Pi for the Mimic project
 
-These commands are all done from a terminal. If your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (Menu -> Accessories -> Terminal) or Ctrl-Alt-T.
+The setup commands are all done from a terminal. If your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (Menu -> Accessories -> Terminal) or Ctrl-Alt-T.
 
 Note: The default password for Raspbian images is raspberry. The username is pi. Sometimes there may be no password at all. But we recommend you add a password of your own because it is much more secure that way. You can do it via the command line, or you can go to Menu -> Preferences -> Raspberry Pi Configuration -> System -> Change Password.
+
+### Setup script
+
+**If you want to use our setup script, you can avoid having to run most of the setup steps yourself manually. It will even set up Kivy for you.**
+
+**If you want to use our script, do steps 1, 2, and then 6.** Basically, you need to make sure your packages are up to date and that python3 is installed. Then you need to clone our repository so you have a copy of our setup script. Once you've done all that, go to our repository and run setup.py. It takes about 20 minutes to run the script (or longer if your internet is not very fast, or if you run into issues and have to start the script over again.) **If a package fails to install and the script fails, just try running the script again to see if it gets past that step on the second try.** Worst case, you can execute the command yourself manually and then try the script again -- or just continue on to the steps below. It won't hurt to try to do the commands more than once.
+
+```bash
+    cd ~/Mimic
+    python3 setup.py
+```
  
 ### 1.) Update existing packages
+
+This may take about 15 minutes (or more) if you've never updated your Pi before.
 
 Open a terminal window and enter these commands:
 ```bash
@@ -56,6 +69,7 @@ If not:
 ```bash
     sudo apt install python3
 ```
+
 ### 3.) Install vim, Node JS and Sqlite3
 ```bash
     sudo apt -y install vim nodejs sqlite3
@@ -102,7 +116,7 @@ python3 -m pip --user kivy
 Once Kivy is installed, you need to run Kivy so that it finishes its setup. You can run one of the example projects mentioned on their page. Or you can just import it into python once to make it work.
 
 ```bash
-python3 -c ‘import kivy’
+python3 -c "import kivy"
 ```
 
 Once you've run Kivy, you need to edit the Kivy config file it created to make it look nice on the Pi Touchscreen. Replace the Kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes listed) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini). As explained on their page, you need to make sure these 3 lines are in the [input] section:
