@@ -90,14 +90,22 @@ curl https://www.npmjs.com/install.sh | sudo sh
 ### 10.) Install Kivy
 See their page for more info, but if you follow their instructions, make sure to replace all python commands with python 3: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
 
-Once Kivy is installed, you need to edit the Kivy config file to make it look nice on the Pi Touchscreen. Replace the Kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes listed) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini).
-
 ```bash
 sudo apt -y install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev pkg-config libgl1-mesa-dev libgles2-mesa-dev python3-setuptools libgstreamer1.0-dev git-core gstreamer1.0-plugins-bad gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly gstreamer1.0-omx gstreamer1.0-alsa python3-dev libmtdev-dev xclip xsel libjpeg-dev
 python3 -m pip --upgrade --user pip setuptools
 python3 -m pip --upgrade --user Cython==0.29.10 pillow
 python3 -m pip --user kivy
 ```
+
+Once Kivy is installed, you need to run Kivy so that it finishes its setup. You can run one of the example projects mentioned on their page. Or you can just import it into python once to make it work.
+
+```bash
+python3
+import kivy
+quit()
+```
+
+Once you've run Kivy, you need to edit the Kivy config file it created to make it look nice on the Pi Touchscreen. Replace the Kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes listed) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini).
 
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
