@@ -43,20 +43,10 @@ These commands are all done from a terminal. If your Pi does not boot into a ter
 Open a terminal window and enter these commands:
 ```bash
     sudo apt-get update
-```
-```bash
     sudo apt-get -y upgrade
-```
-
-```bash
     sudo reboot
 ```
-### 2.) Install Vim (or use whatever other inferior editor you want)
-```bash
-    sudo apt-get install vim
-```
-It will ask if you want to continue, select Y (yes). 
-### 3.) Check if Python3 is installed (probably is)
+### 2.) Check if Python3 is installed (should be if it's a standard Raspbian image)
 ```bash
     python3 --version
 ```
@@ -64,53 +54,50 @@ If not:
 ```bash
     sudo apt-get install python3
 ```
-### 4.) Install Node JS and NPM and Sqlite3
+### 3.) Install vim, Node JS and Sqlite3
 ```bash
-    curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+    sudo apt-get -y install vim nodejs sqlite3
 ```
+### 4.) Run this curl command to install npm with the right version
 ```bash
-    sudo apt-get install -y nodejs
-    sudo apt-get install npm
-    sudo apt-get install sqlite3
+curl https://www.npmjs.com/install.sh | sudo sh
 ```
-### 5.) Clone our git repository.
+### 5.) Install Lightstreamer and dependencies in the home directory
 ```bash
+    npm install lightstreamer-client
+```
+### 6.) Clone our git repository.
+```bash
+    cd ~
     git clone https://github.com/ISS-Mimic/Mimic.git/
 ```
-### 6.) Install Lightstreamer and dependencies in home directory.
-```bash
-    sudo npm install lightstreamer-client
-```
-### 7.) Install nodeJS sqlite3 module and sqlite software
-
-You'll have a folder in /home/pi called node_modules. In order to install the sqlite3 package you need to change the permissions on that folder like so:
-
-```bash
-    sudo chown -R pi /home/pi/node_modules
-``` 
-
-If your username is something other than pi, use that in place of pi in the previous command. Now this next command should work (may take a few minutes):
+### 7.) Finish setting up SQLite3
 
 ```bash
     npm install sqlite3
-```
+``` 
 
-### 8.) Install python libraries.
+### 8.) Install Python libraries
 ```bash
-    sudo pip3 install ephem 
-    sudo pip3 install pytz
-    sudo pip3 install matplotlib
-    sudo apt-get -y install python3-mpltoolkits.basemap --fix-missing
-    sudo pip3 install autobahn
-    sudo pip3 install twisted
-    pip3 install pyudev
+    pip3 install ephem pytz matplotlib autobahn twisted pyudev
 ```
 
-### 9.) Install kivy
-Follow the steps listed here: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
-Pay special attention to the part about replacing all "python" commands with "python3"
+### 9.) Install python3-mpltoolkits.basemap
+```bash
+    sudo apt -y install python3-mpltoolkits.basemap --fix-missing
+```
 
-Once kivy is installed, you need to edit the kivy config file to make it look nice on the Pi Touchscreen. From my experience, kivy needs to run first before the file/directory are created. So fire up a kivy example or Mimic (python3 GUI.py from the Mimic/Pi folder). Replace the kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini)
+### 10.) Install Kivy
+See their page for more info, but if you follow their instructions, make sure to replace all python commands with python 3: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
+
+Once Kivy is installed, you need to edit the Kivy config file to make it look nice on the Pi Touchscreen. Replace the Kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes listed) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini).
+
+```bash
+sudo apt -y install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev pkg-config libgl1-mesa-dev libgles2-mesa-dev python3-setuptools libgstreamer1.0-dev git-core gstreamer1.0-plugins-bad gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly gstreamer1.0-omx gstreamer1.0-alsa python3-dev libmtdev-dev xclip xsel libjpeg-dev
+python3 -m pip --upgrade --user pip setuptools
+python3 -m pip --upgrade --user Cython==0.29.10 pillow
+python3 -m pip --user kivy
+```
 
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
