@@ -105,7 +105,13 @@ import kivy
 quit()
 ```
 
-Once you've run Kivy, you need to edit the Kivy config file it created to make it look nice on the Pi Touchscreen. Replace the Kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes listed) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini).
+Once you've run Kivy, you need to edit the Kivy config file it created to make it look nice on the Pi Touchscreen. Replace the Kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes listed) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini). As explained on their page, you need to make sure these 3 lines are in the [input] section:
+
+```bash
+mouse = mouse
+mtdev_%(name)s = probesysfs,provider=mtdev
+hid_%(name)s = probesysfs,provider=hidinput
+```
 
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
