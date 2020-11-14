@@ -20,7 +20,7 @@ Other hardware than listed below may be used, but only the following hardware is
 
 The image was created on a 4GB Raspberry Pi 4. The Image should be installed on a 16GB or larger Class 10 MicroSD Card.
 
-Using an SD card etching program ([the Raspberry Pi Imager is great](https://www.raspberrypi.org/downloads/)), you can either select our pre-configured image or plan to install their default Raspbian image and set things up from scratch (details below). Select which SD card to install it on. Once it has finished writing to the SD card, you can eject it and then plug it into the Pi. If you used our pre-configured image, everything should be all setup once this is done!
+Using an SD card etching program ([the Raspberry Pi Imager is great](https://www.raspberrypi.org/downloads/)), you can either select our pre-configured image or plan to install their default Raspbian image and set things up from scratch (details below). Select which SD card to install it on. Once it has finished writing to the SD card, you can eject it and then plug it into the Pi. If you used our pre-configured image, everything should be all setup once this is done! It takes about 15 minutes to do this but will vary depending on your hardware.
 
 # Option 2 - Setup the project from scratch
 
@@ -32,7 +32,7 @@ If you are new to Unix-like operating systems it might be useful to familiarize 
 Also you can use any text editor but this tutorial assumes vim. Here is a basic [VIM tutorial](https://linuxconfig.org/vim-tutorial).
 
 ## Operating System Installation
-Follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/installation/installing-images/) to install Raspbian. If you use the Imager on their site, you don't need to download the Raspbian image separately.
+Follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/installation/installing-images/) to install Raspbian. If you use the Imager on their site, you don't need to download the Raspbian image separately. It takes about 15 minutes to do this but will vary depending on your hardware.
 
 ## Setting up the Pi for the Mimic project
 
