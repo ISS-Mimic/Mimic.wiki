@@ -25,38 +25,29 @@ Using an SD card etching program ([the Raspberry Pi Imager is great](https://www
 # Option 2 - Setup the project from scratch
 
 ## Some Basics
-It's really best to try these steps on a fresh Raspbian install
+It's really best to try these steps on a fresh Raspbian install.
 
-If you are new to unix-like operating systems it might be useful to familiarize yourself with basic [unix commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html)
+If you are new to Unix-like operating systems it might be useful to familiarize yourself with basic [Unix commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html).
 
-Also you can use any text editor but this tutorial assumes vim, here is a basic [VIM tutorial](https://linuxconfig.org/vim-tutorial)
+Also you can use any text editor but this tutorial assumes vim. Here is a basic [VIM tutorial](https://linuxconfig.org/vim-tutorial).
 
 ## Operating System Installation
-Download Raspbian Image from [here](https://downloads.raspberrypi.org/raspbian_latest) (you need the raspbian with desktop version)
-
-Then follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/installation/installing-images/)
+Follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/installation/installing-images/) to install Raspbian. If you use the Imager on their site, you don't need to download the Raspbian image separately.
 
 ## Setting up the Pi for the Mimic project
 
-These commands are all done from a terminal, if your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (menu -> accessories -> terminal) or Crtl-Alt-T
+These commands are all done from a terminal. If your Pi does not boot into a terminal window, open a terminal window by selecting the terminal shortcut (Menu -> aAcessories -> Terminal) or Ctrl-Alt-T.
  
-### 1.) Expand Filesize 
+### 1.) Update existing packages
 
-```bash
-    sudo raspi-config
-```
-(Note this may not be an option on some Pi setups).
-
-Using arrow keys -> Select ```Expand Filesize``` click ```Ok``` Select ```Finish``` 
-The system will ask if you want to reboot, select ```Yes```
-Once the Pi is back running, open a terminal window and enter these commands:
+Open a terminal window and enter these commands:
 ```bash
     sudo apt-get update
 ```
 ```bash
     sudo apt-get -y upgrade
 ```
-(might not fetch all the archives, this is probably fine)
+
 ```bash
     sudo reboot
 ```
