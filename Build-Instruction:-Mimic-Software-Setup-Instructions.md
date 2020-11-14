@@ -44,8 +44,8 @@ Note: The default password for Raspbian images is raspberry. The username is pi.
 
 Open a terminal window and enter these commands:
 ```bash
-    sudo apt-get update
-    sudo apt-get -y upgrade
+    sudo apt update
+    sudo apt -y upgrade
     sudo reboot
 ```
 ### 2.) Check if Python3 is installed (should be if it's a standard Raspbian image)
@@ -54,11 +54,11 @@ Open a terminal window and enter these commands:
 ```
 If not:
 ```bash
-    sudo apt-get install python3
+    sudo apt install python3
 ```
 ### 3.) Install vim, Node JS and Sqlite3
 ```bash
-    sudo apt-get -y install vim nodejs sqlite3
+    sudo apt -y install vim nodejs sqlite3
 ```
 ### 4.) Run this curl command to install npm with the right version
 ```bash
