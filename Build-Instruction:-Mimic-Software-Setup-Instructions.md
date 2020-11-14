@@ -102,9 +102,7 @@ python3 -m pip --user kivy
 Once Kivy is installed, you need to run Kivy so that it finishes its setup. You can run one of the example projects mentioned on their page. Or you can just import it into python once to make it work.
 
 ```bash
-python3
-import kivy
-quit()
+python3 -c ‘import kivy’
 ```
 
 Once you've run Kivy, you need to edit the Kivy config file it created to make it look nice on the Pi Touchscreen. Replace the Kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes listed) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini). As explained on their page, you need to make sure these 3 lines are in the [input] section:
