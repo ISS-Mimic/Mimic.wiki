@@ -9,7 +9,7 @@ Other hardware than listed below may be used, but only the following hardware is
 * Touchscreen Case - optional, but really nice to have
 * USB Battery Pack with at least 2A output - for portable setups - optional
 
-## Software (this tutorial covers installing all of this)
+## Software (this tutorial covers installing all of this, and it takes about an hour)
 * Python 3 (probably already installed)
 * Node JS
 * Kivy (Python graphical library)
