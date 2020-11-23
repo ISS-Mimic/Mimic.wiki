@@ -74,7 +74,8 @@ Work in progress - need to figure out an easy way to order custom PCBs for peopl
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | ---- | --- |
-| Integrated Equipment Unit (IEA) Motor Interface Board | 8 | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | This small board interfaces the BGA motor connector with the slip ring wires (Also neopixels) | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_IEA_PCB.jpg" width="300">
+| Integrated Equipment Unit (IEA) Motor Interface Board | 8 (10 min order) | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | This small board interfaces the BGA motor connector with the slip ring wires (Also neopixels) | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_IEA_PCB.jpg" width="300">
+| WS2812B LED (Neopixel) | 6 per board, 24 total (50x in package)  | $0.50 | $25.00 | [Digikey](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16346/11630211) | These LEDs display the ISS battery charge status | <img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16346.jpg" width="300">
 | HDMI Shield | 3 | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | This is a standard arduino type shield that just routes the appropriate encoder/motor/power lines to the HDMI connector | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_HDMI_Shield.jpg" width="300">
 | HDMI Breakout Board | 6 | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | The board connects the HDMI cable to the slip ring wires / or to the SARJ/TRRJ motor wires | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_HDMI_Breakout.jpg" width="300">
 
