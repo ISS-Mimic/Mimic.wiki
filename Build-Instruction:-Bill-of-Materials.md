@@ -73,11 +73,22 @@ We used custom PCBs to route signals between the motors and microcontrollers. Th
 Work in progress - need to figure out an easy way to order custom PCBs for people who may not be familiar with the process. 
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
-| ---- | :--: | :--: | :--: | --- | ---- | --- |
-| Integrated Equipment Unit (IEA) Motor Interface Board | 8 (10 min order) | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | This small board interfaces the BGA motor connector with the slip ring wires (Also neopixels) | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_IEA_PCB.jpg" width="300">
-| WS2812B LED (Neopixel) | 6 per board, 24 total (50x in package)  | $0.50 | $25.00 | [Digikey](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16346/11630211) | These LEDs display the ISS battery charge status | <img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16346.jpg" width="300">
-| HDMI Shield | 3 | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | This is a standard arduino type shield that just routes the appropriate encoder/motor/power lines to the HDMI connector | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_HDMI_Shield.jpg" width="300">
-| HDMI Breakout Board | 6 | $xx | $xx | [ALLPCB](http://www.allpcb.com/) | The board connects the HDMI cable to the slip ring wires / or to the SARJ/TRRJ motor wires | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_HDMI_Breakout.jpg" width="300">
+| ---- | :--: | :--: | :--: | --- | --- | --- |
+| Motor Breakout Board | 8 (10 min order) | $5 | $5 (+shipping) | [PCBWAY Order Link](https://www.pcbway.com/project/shareproject/ISS_Mimic___HDMI_Breakout_Board.html) | This small board interfaces the BGA motor connector with the slip ring wires (Also neopixels). When ordering, click "add to cart" and then all you need to change is the "quantity" to 10. We also like changing the soldermask to white with a black silkscreen, but choose whatever color you like. | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_IEA_PCB.jpg" width="300">
+| WS2812B LED (Neopixel) | 6 per board, 48 total (50x in package)  | $0.50 | $25.00 | [Digikey](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16346/11630211) | These LEDs display the ISS battery charge status | <img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16346.jpg" width="300">
+| HDMI Shield | 3 (5 min order) | $5 | $5 (+shipping) | [PCBWAY Order Link](https://www.pcbway.com/project/shareproject/ISS_Mimic___HDMI_Breakout_Board.html) | This is a standard arduino type shield that just routes the appropriate encoder/motor/power lines to the HDMI connector. When ordering, click "add to cart" and then all you need to change is the "quantity" to 10. We also like changing the soldermask to black with a white silkscreen, but choose whatever color you like. | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_HDMI_Shield.jpg" width="500">
+| HDMI Breakout Board | 6 (10 min order) | $5 | $5 (+shipping) | [PCBWAY Order Link](https://www.pcbway.com/project/shareproject/ISS_Mimic___HDMI_Breakout_Board.html) | The board connects the HDMI cable to the slip ring wires / or to the SARJ/TRRJ motor wires. When ordering, click "add to cart" and then all you need to change is the "quantity" to 10. We also like changing the soldermask to black with a white silkscreen, but choose whatever color you like. | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_HDMI_Breakout.jpg" width="500">
+
+Shipping via DHL is usually $18 to the USA. It's cheapest to buy all the boards at once so you only pay for shipping once. There are PCB services that also assemble the boards (solder on the components), feel free to pursue this route if you don't want to solder the components but it costs more money and can be complicated to order. We also use HDMI connectors that are not very common.
+
+Total PCBs required:
+HDMI Shield x3 (commonly 5x qty sold)
+HDMI Breakout x6 (commonly 10x qty sold)
+Motor Breakout x8 (commonly 10x qty sold)
+
+|  **Subtotal** | **Notes** | 
+| --- | ---- |
+|$15| not including taxes + shipping |
 
 ### Mimic Total Cost
 
