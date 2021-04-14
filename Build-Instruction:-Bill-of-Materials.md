@@ -74,7 +74,7 @@ Include a note that says "Please include cutoff pieces in shipment" so you have 
 
 |  **Subtotal** | 
 | --- |
-|$166.48|
+|$149.78|
 
 ### Custom Printed Circuit Boards (PCBs)
 
