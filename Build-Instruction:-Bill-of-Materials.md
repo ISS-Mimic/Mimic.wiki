@@ -45,13 +45,25 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 |$102.09|
 
 ### Frame
+Sidebar...
+The frame will require black 2020 T-slot aluminum in these lengths and quantities:
+* 600mm x 4
+* 300mm x 6
+* 50 mm x 3 (not a standard length)
+* It also requires a single length of black 2040 T-slot aluminum, 1300mm long (not a standard length). 
+
+Due to the few requiring custom cuts and the way things are priced, it's easiest to order as below.  Cuts cost $1.50 each at Zyltech.
+
+(Qty 1) 2000mm 2040 black T-slot aluminum, cut to 1300mm
+(Qty 4) 1000mm 2020 black T-slot aluminum, cut to (4) 600mm, (6) 300mm, (3) 50mm
+Include a note that says "Please include cutoff pieces in shipment" so you have those for your next project. 
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | ---- | --- |
-| Frame Base (2040) **Choose 2000mm, then ask them to cut it to 1300mm**| 1 | $26.95 | $26.95 | [Zyltech](https://www.zyltech.com/zyltech-2040-anodized-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech 2040 Anodized Aluminum Extrusion Pre-cut lengths 2000mm (cut to 1300mm) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/369/1173/2040_final__73686.1530214344.png?c=2" width="200">
-| Frame - Vertical Support | 4 | $6.45 | $25.80 | [Zyltech](https://www.zyltech.com/zyltech-black-2020-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech Black 2020 Aluminum Extrusion - Pre-cut lengths: 600mm | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/318/834/s136714152818872222_p242_i7_w2560__84991.1524055194.jpg?c=2" width="200">
-| Frame - Horizontal Support | 6 | $4.95 | $29.70 | [Zyltech](https://www.zyltech.com/zyltech-black-2020-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech Black 2020 Aluminum Extrusion - Pre-cut lengths: 300mm | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/318/834/s136714152818872222_p242_i7_w2560__84991.1524055194.jpg?c=2" width="200">
-| Frame - Custom cut length for rod support: **Choose 50mm** | 3 | $4.95 | $29.70 | [Zyltech](https://www.zyltech.com/aluminum-extrusion-custom-cut-service/) | ZYLtech Black 2020 Aluminum Extrusion Custom Cut Service| <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/318/834/s136714152818872222_p242_i7_w2560__84991.1524055194.jpg?c=2" width="200">
+| Black Frame Base 2040 Choose 2000mm (cut request on following line item)| 1 | $26.95 | $26.95 | [Zyltech](https://www.zyltech.com/zyltech-2040-anodized-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech 2040 Anodized Aluminum Extrusion Pre-cut lengths 2000mm (cut to 1300mm) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/369/1173/2040_final__73686.1530214344.png?c=2" width="200">
+| Cut request for Black Frame Base 2040 from above: request cut to 1300mm| 1 | $1.50 | $1.50 | [Zyltech](https://www.zyltech.com/aluminum-extrusion-custom-cut-service/) | Aluminum Extrusion Custom Cut Service - **Request 1300mm** | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/369/1173/2040_final__73686.1530214344.png?c=2" width="200">
+| Frame - Supports, Black 2020 1000mm segments (cut request on following line item) | 5 | $7.95 | $39.75 | [Zyltech](https://www.zyltech.com/zyltech-black-2020-aluminum-extrusion-pre-cut-lengths-300mm-2000mm/) | ZYLtech Black 2020 Aluminum Extrusion - Pre-cut lengths: **choose 1000mm** | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/318/834/s136714152818872222_p242_i7_w2560__84991.1524055194.jpg?c=2" width="200">
+| Cut request for Black Frame Base (2020) from above: request cut to lengths as defined in Notes| 13 | $1.50 | $19.50 | [Zyltech](https://www.zyltech.com/aluminum-extrusion-custom-cut-service/) | Aluminum Extrusion Custom Cut Service - **cut to (4) 600mm, (6) 300mm, (3) 50mm** | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/318/834/s136714152818872222_p242_i7_w2560__84991.1524055194.jpg?c=2" width="200">
 | Frame Support Braces| 1 | $6.95 | $6.95 | [Zyltech](http://www.zyltech.com/12x-90-20mm-aluminum-brace-angle-bracket-for-2020-extrusion-black/) | 12x 90° 20mm Aluminum Brace/Angle Bracket for 2020 Extrusion - Black (12 per pack, total of 5 brackets needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/123/1054/s136714152818872222_p319_i11_w672__13128.1524465996.png?c=2" width="200">
 | Frame Support Braces| 2 | $7.95 | $15.90 | [Zyltech](http://www.zyltech.com/12x-90-2028-aluminum-corner-brace-angle-bracket-for-2020-extrusion-black/) | 12x 90° 2028 Aluminum Corner Brace/Angle Bracket for 2020 Extrusion - Black (12 per pack, total of 22 brackets needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/317/1039/s136714152818872222_p240_i9_w2560__81164.1524212256.jpg?c=2" width="200">
 | Support Brace Screws | 1 | $3.95 | $3.95 | [Zyltech](http://www.zyltech.com/100x-zyltech-m5x8-and-m5x10-button-hex-screws/) | 100x ZYLtech  M5x10 Button Hex Screws (total of 74 screws needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/332/1494/Screws_Image_2__83478.1531491089.png?c=2" width="200"> 
