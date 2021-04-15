@@ -53,7 +53,7 @@ Gloves are required (leather or thick material)!  Wear gloves until the frame is
 - paint solar arrays (Sam)
 - cut vinyl for solar arrays (Chen)
 - apply vinyl to solar arrays (Chen)
-* Note: if your 3D printer is not big enough or you choose not purchase printed arrays from Re:3d, then see Alternate Solar Array Build page
+* Note: if your 3D printer is not big enough or you choose not purchase printed arrays from Re:3d, then see Alternate Solar Array Build [page](https://github.com/ISS-Mimic/Mimic/wiki/Alternate-Solar-Array-Build)
 
 ### Install articulating implements - Solar Arrays 
 - install solar arrays on BGA motors
