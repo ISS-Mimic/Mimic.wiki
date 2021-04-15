@@ -68,13 +68,14 @@ Include a note that says "Please include cutoff pieces in shipment" so you have 
 | Frame Support L-brackets (large)| 2 | $7.95 | $15.90 | [Zyltech](http://www.zyltech.com/12x-90-2028-aluminum-corner-brace-angle-bracket-for-2020-extrusion-black/) | 12x 90° 2028 Aluminum Corner Brace/Angle Bracket for 2020 Extrusion - Black (12 per pack, total of 22 brackets needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/317/1039/s136714152818872222_p240_i9_w2560__81164.1524212256.jpg?c=2" width="200">
 | Frame connection plate - black | 4 | $1.95 | $7.80 | [Zyltech](https://www.zyltech.com/2020-90-degree-t-joining-plate-black/) | 2020 90 Degree T Joining Plate - Black | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/products/643/images/2243/Black_2020-2__56624.1570118305.386.513.png?c=2" width="200"> 
 | Spring Loaded T-Nuts | 1 | $12.95 | $12.95 | [Zyltech](https://www.zyltech.com/100x-zyltech-spring-loaded-t-nuts-for-2020-aluminum-extrusion-m4-or-m5/) | 100x ZYLtech Spring Loaded T-Nuts for 2020 Aluminum Extrusion - M5 (total of 74 nuts needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/338/1031/s136714152818872222_p271_i12_w565__84245.1524122159.jpg?c=2" width="200">
+| Frame Screws | 1 | $3.95 | $3.95 | [Zyltech](https://www.zyltech.com/100x-zyltech-spring-loaded-t-nuts-for-2020-aluminum-extrusion-m4-or-m5/) | 100x ZYLtech M5x10 Button Hex Screws (total of 74 screws needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/332/1494/Screws_Image_2__83478.1605645460.png?c=2" width="200">
 | Frame Rubber Feet | 3 | $1.95 | $5.85 | [Zyltech](https://www.zyltech.com/2020-black-slide-on-rubber-feet-4-pack/) | 2020 Black Slide On Rubber Feet - 4 Pack (total of 9 feet needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/425/1627/2020_Rubber_Feet_Black1-1__45170.1536786165.png?c=2" width="200">
 | End Caps for 2040 ends | 1 | $1.95 | $1.95 | [Zyltech](https://www.zyltech.com/new-2040-end-cap-cover-10-pack/) | 10 Pack End Cap for 2040 Aluminum Extrusion (total of 2 caps needed)| <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/554/2003/2040_Endcap_Cropped__96158.1559055708.png?c=2" width="200">
 | Stainless Module Support Rods | 3 | $3.56 | $10.68 | [McMaster](https://McMaster.com) | Multipurpose 304/304L 3/16" Diameter Stainless Steel Rod - 2 ft (Search for part number 89535k84) | <img src="https://www.mcmaster.com/mvb/contents/gfx/imagecache/895/89535k531p2-j01-digital@halfx_637068427389181598.png" width="200">
 
 |  **Subtotal** | 
 | --- |
-|$149.78|
+|$153.73|
 
 ### Custom Printed Circuit Boards (PCBs)
 
