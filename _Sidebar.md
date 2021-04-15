@@ -7,6 +7,7 @@
     * [Printed Circuit Boards](./Build-Instruction%3A-Printed-Circuit-Boards)
     * [Wire Map](./Build-Instruction%3A-Wire-Map)
     * [Mimic Software Setup Instructions](./Build-Instruction%3A-Mimic-Software-Setup-Instructions)
+    * [3D Printed Solar Array Build](./Build-Instruction%3A-3D-Printed-Solar-Array-Build)
     * [Alternate Solar Array Build](./Build-Instruction%3A-Alternate-Solar-Array-Build)
   * [User Interface](./User-Interface)
   * [Mimic Startup Shutdown Procedure](./Mimic-Startup-Shutdown-Procedure)
