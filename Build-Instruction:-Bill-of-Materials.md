@@ -45,18 +45,18 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 |$102.09|
 
 ### Frame
-Sidebar...
+
 The frame will require black 2020 T-slot aluminum in these lengths and quantities:
 * 600mm x 4
 * 300mm x 6
 * 50 mm x 3 (not a standard length)
 * It also requires a single length of black 2040 T-slot aluminum, 1300mm long (not a standard length). 
 
-Due to the few requiring custom cuts and the way things are priced, it's easiest to order as below.  Cuts cost $1.50 each at Zyltech.
+Due to the few requiring custom cuts and the way things are priced, it's easiest to order as listed here and in the BOM table below.  Cuts cost $1.50 each at Zyltech.
 
-(Qty 1) 2000mm 2040 black T-slot aluminum, cut to 1300mm
-(Qty 4) 1000mm 2020 black T-slot aluminum, cut to (4) 600mm, (6) 300mm, (3) 50mm
-Include a note that says "Please include cutoff pieces in shipment" so you have those for your next project. 
+* (Qty 1) 2000mm 2040 black T-slot aluminum, cut to 1300mm
+* (Qty 4) 1000mm 2020 black T-slot aluminum, cut to (4) 600mm, (6) 300mm, (3) 50mm.
+* Include a note that says "Please include cutoff pieces in shipment" so you have those for your next project. 
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | ---- | --- |
