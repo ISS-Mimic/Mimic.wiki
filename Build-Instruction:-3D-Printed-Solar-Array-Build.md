@@ -10,4 +10,4 @@ For Solar Arrays that are 3D printed, a gold metallic vinyl cut is applied to on
 
 ADD PHOTOS
 
-ADD svg and ai FILE HERE???  
+Vinyl SAWvinylFinal.svg (and SAWvinylFinal.ai file in case an edit is needed - but you would need Adobe Illustrator) are located [here](https://github.com/ISS-Mimic/Mimic/tree/master/Decals). 
