@@ -8,6 +8,6 @@ For Solar Arrays that are 3D printed, a gold metallic vinyl cut is applied to on
   - Apply vinyl to solar panels using transfer paper (Chen - add mega details to prevent tearing... and all lessons learned)
 
 
-ADD PHOTOS
+***ADD PHOTOS***
 
 Vinyl SAWvinylFinal.svg (and SAWvinylFinal.ai file in case an edit is needed - but you would need Adobe Illustrator) are located [here](https://github.com/ISS-Mimic/Mimic/tree/master/Decals). 
