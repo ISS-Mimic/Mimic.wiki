@@ -6,3 +6,6 @@ For Solar Arrays that are 3D printed, a gold metallic vinyl cut is applied to on
 
 - Apply Vinyl
   - Apply vinyl to solar panels using transfer paper (Chen - add mega details to prevent tearing... and all lessons learned)
+
+
+ADD svg and ai FILE HERE???
