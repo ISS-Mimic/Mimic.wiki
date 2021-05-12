@@ -3,6 +3,7 @@
   * [ISS Telemetry](./ISS-Telemetry)
   * [Build Instruction](./Build-Instruction)
     * [Bill of Materials](./Build-Instruction%3A-Bill-of-Materials)
+    * [Frame](./Build-Instruction%3A-Frame)
     * [3D Printed Parts](./Build-Instruction%3A-3D-Printed-Parts)
     * [Printed Circuit Boards](./Build-Instruction%3A-Printed-Circuit-Boards)
     * [Wire Map](./Build-Instruction%3A-Wire-Map)
