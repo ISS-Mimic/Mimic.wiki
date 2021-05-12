@@ -22,4 +22,4 @@ Gloves are required (leather or thick material)!  Wear gloves until the frame is
 
 **Step 5: Vertical rods (TBD).**
 
-Detailed instruction [image]()
+Detailed instruction [image]() - update link with file when uploaded
