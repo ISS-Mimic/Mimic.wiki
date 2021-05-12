@@ -24,7 +24,7 @@ The components required are as listed in the Bill-of-Materials, here: https://gi
 - Install Rubber Feet on Frame Supports (6 Rubber Feet)
 - Install End Caps on 2040 Base (2 End Caps)
 
-Frame Build Instruction [page] (https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Frame) 
+Frame Build Instruction [page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Frame) 
 
 ### Arduino set-up/Controllers/Motors _(Sam and Bryan)_
 - need an expanded breakdown here and its own page 
