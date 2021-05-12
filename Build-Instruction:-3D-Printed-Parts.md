@@ -6,3 +6,6 @@ The Truss is the backbone of the ISS, connecting the power generating and therma
 ### S6/P6
 S6 and P6 need to connect to the outboard model supports (unfortunately we have to deal with gravity). The outboard sections also need to connect to the outboard slip ring to transfer motor power to the S6/P6 motors (too many circuits to pass everything through the inboard slip ring).
 
+|  Source Name | Github Name | Posted? | Component | 3MF? | Converted to mm? | Posted? | Qty Needed | Notes | Color | Support? | # Walls | HiFi? | Blender Sourced? | F360? |
+| ---- |  ---- | ---- | ---- | ---- | ---- |  ---- | ---- | ---- | ---- | ---- |  ---- | ---- | ---- | ---- |
+| test | test | test | test | test | test | test | test | test | test | test | test | test | test | test |
