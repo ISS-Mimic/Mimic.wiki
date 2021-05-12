@@ -4,7 +4,7 @@ The frame is constructed primarily from T-slot aluminum. This was selected due t
 
 The overall frame layout is as pictured in the diagram (TBD Fig 1).  
 
-<<<reconcile below steps with image file>>>
+*<-<-<reconcile below steps with image file>->->*
 
 **Step 1: Safety first!!**
 Gloves are required (leather or thick material)!  Wear gloves until the frame is fully assembled, with caps in place covering all cut edges.  The aluminum segments were cut to length at the factory.   At these cut locations there will be sharp edges and perhaps barbs.  Also, the clear polyethylene wrap collects some of the cut metal shavings.  Keep this in mind when choosing where to unwrap the aluminum segments. Components will likely have small barbs and sharp edges on the ends where they were cut.
