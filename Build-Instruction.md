@@ -17,26 +17,14 @@ The support frame is required due to that pesky gravity we have on earth.  To mi
 
 The frame is constructed primarily from T-slot aluminum.  This was selected due to relative low cost, simple construction, standard components (open-source friendly), and modularity. Note that you are free to create an alternative frame design with the materials of your choosing.  The most important aspect is the interface to the ISS model.  We’d love to have a variant that can hang from the ceiling. 
 The components required are as listed in the Bill-of-Materials, here: https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Bill-of-Materials#Frame
-The overall frame layout is as pictured in the diagram (TBD Fig 1).  
 
-**Step 1: Safety first!!**
-Gloves are required (leather or thick material)!  Wear gloves until the frame is fully assembled, with caps in place covering all cut edges.  The aluminum segments were cut to length at the factory.   At these cut locations there will be sharp edges and perhaps barbs.  Also, the clear polyethylene wrap collects some of the cut metal shavings.  Keep this in mind when choosing where to unwrap the aluminum segments. Components will likely have small barbs and sharp edges on the ends where they were cut.
+- Build Base (2040 Base, six Frame Supports, L-brackets, and T-plates)
+- Add Vertical Supports (4 Vertical Supports, L-brackets)
+- Add module stack Support Rods (3 Support Rod Bases, 3 Rubber Feet, 3 Support Rods, L-brackets)
+- Install Rubber Feet on Frame Supports (6 Rubber Feet)
+- Install End Caps on 2040 Base (2 End Caps)
 
-**Step 2:** Unwrap the aluminum segments (outside or above a trash can).  See safety note above!!
-
-**Step 3: Base**
-- The base of the frame consists of a double-width backbone and multiple cross-pieces as pictured in TBD Fig 2.
-- Assemble on a flat surface such as a table to ensure the pieces are flat when tightened down.
--Aluminum extrusions are connected to each other using a combination of “L” brackets and spring nuts/screws.  The spring nuts can be pushed into place by canting to one side, inserting, then pushing to align flat.  It takes a little while to get used to inserting them, but it’s easier than trying slide them from the end!  See insertion sequence shown in TBD Fig 3a-d.
-- Apply rubber feet and caps as shown.  These cover sharp edges.
-
-**Step 4: Verticals**
-- Continue to wear gloves on this step as well.  It is recommended that masking tape (or similar) be used to cover any exposed cut edges after the vertical segments are in place, if not immediately covered by the 3D-printed frame interface pieces.
-- The vertical pieces attach with the same brackets and fasteners as used on the Base.  The vertical segments at the ends of the backbone will have to be adjusted slightly once the 3D printed components are mounted to help squeeze them together just enough.
-- Assemble as shown in Fig 4.
-
-**Step 5: Vertical rods (TBD).**
-
+Frame Build Instruction [page] (https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Frame) 
 
 ### Arduino set-up/Controllers/Motors _(Sam and Bryan)_
 - need an expanded breakdown here and its own page 
