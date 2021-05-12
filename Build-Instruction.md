@@ -6,11 +6,11 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - finishing instruction for magnet insertion (link TBD)
 
 ### Pi Setup
-- Install RaspPi on touchscreen 
+- Install Raspberry Pi on touchscreen 
 - Install touchscreen in case
 - Connect Keyboard (dongle if using our recommended keyboard)
-- Connect to battery and power up RaspPi
-- To load the software on the RaspPi, go to the [Software Setup page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Mimic-Software-Setup-Instructions)
+- Connect to battery and power up Pi
+- To load the software on the Pi, go to the [Software Setup page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Mimic-Software-Setup-Instructions)
 
 ### Support Structure
 The support frame is required due to that pesky gravity we have on earth.  To minimize the visual aspect of the frame, we used black components that are as small as possible.  We want to the focus to be the ISS model.  
