@@ -1,3 +1,7 @@
+The support frame is required due to that pesky gravity we have on earth. To minimize the visual aspect of the frame, we used black components that are as small as possible. We want to the focus to be the ISS model.
+
+The frame is constructed primarily from T-slot aluminum. This was selected due to relative low cost, simple construction, standard components (open-source friendly), and modularity. Note that you are free to create an alternative frame design with the materials of your choosing. The most important aspect is the interface to the ISS model. We’d love to have a variant that can hang from the ceiling. The components required are as listed in the Bill-of-Materials, here: https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Bill-of-Materials#Frame
+
 The overall frame layout is as pictured in the diagram (TBD Fig 1).  
 
 **Step 1: Safety first!!**
@@ -17,3 +21,5 @@ Gloves are required (leather or thick material)!  Wear gloves until the frame is
 - Assemble as shown in Fig 4.
 
 **Step 5: Vertical rods (TBD).**
+
+Detailed instruction [image]()
