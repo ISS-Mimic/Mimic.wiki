@@ -18,6 +18,7 @@ The support frame is required due to that pesky gravity we have on earth.  To mi
 The frame is constructed primarily from T-slot aluminum.  This was selected due to relative low cost, simple construction, standard components (open-source friendly), and modularity. Note that you are free to create an alternative frame design with the materials of your choosing.  The most important aspect is the interface to the ISS model.  We’d love to have a variant that can hang from the ceiling. 
 The components required are as listed in the Bill-of-Materials, here: https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Bill-of-Materials#Frame
 
+Frame Build Summary
 - Build Base (2040 Base, six Frame Supports, L-brackets, and T-plates)
 - Add Vertical Supports (4 Vertical Supports, L-brackets)
 - Add module stack Support Rods (3 Support Rod Bases, 3 Rubber Feet, 3 Support Rods, L-brackets)
