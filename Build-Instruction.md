@@ -6,7 +6,7 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 - finishing instruction for magnet insertion (link TBD)
 
 ### Pi Setup
-- blah blah blah at the {Software Setup page} (https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Mimic-Software-Setup-Instructions)
+- blah blah blah at the [Software Setup page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Mimic-Software-Setup-Instructions)
 
 ### Support Structure
 The support frame is required due to that pesky gravity we have on earth.  To minimize the visual aspect of the frame, we used black components that are as small as possible.  We want to the focus to be the ISS model.  
