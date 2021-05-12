@@ -2,8 +2,8 @@ Groupings of Build Instruction - this is in work.  Each one of these will be a t
 
 ### 3D Print Components
 - list of all components that need to be printed and how many needed (see table on the [3D Printed Parts](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-3D-Printed-Parts) tab of the Wiki).  Links in that table will take you directly to the necessary print files.
-- any print specifics like black and white for Soyuz and Progress or specify other colors
-- finishing instruction for magnet insertion
+- any print specifics like color (or black and white for Soyuz and Progress) are included in the table
+- finishing instruction for magnet insertion (link TBD)
 
 ### Pi Setup
 - this page already exists but I will add a mini ToC as an abstract here
