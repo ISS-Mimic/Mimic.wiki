@@ -1,7 +1,7 @@
 Groupings of Build Instruction - this is in work.  Each one of these will be a tab with detailed instruction on that tab.  But still trying to figure out the best way to organize.
 
 ### 3D Print Components
-- list all components that need to be printed (and explain where on GitHub stl files are)
+- list of all components that need to be printed and how many needed (see table on the [3D Printed Parts](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-3D-Printed-Parts) tab of the Wiki).  Links in that table will take you directly to the necessary print files.
 - any print specifics like black and white for Soyuz and Progress or specify other colors
 - finishing instruction for magnet insertion
 
