@@ -1,5 +1,7 @@
 For Solar Arrays that are 3D printed, a gold metallic vinyl cut is applied to one side of each solar panel (once painted).
 
+<img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/VinylInstalledOnSaw.JPG">
+
 - Cut Vinyl
   - Cut Vinyl arrays (five at a time) on Cricut  
   - Remove solar cell cutouts before applying vinyl to solar panels 
