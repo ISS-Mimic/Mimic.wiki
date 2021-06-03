@@ -6,6 +6,7 @@ SUMMARY:
 - Cut Vinyl
   - Cut Vinyl arrays (five at a time) on Cricut  
 <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/VinylWeeding.JPG">
+
   - Remove solar cell cutouts before applying vinyl to solar panels 
 <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/VinylWeeded.JPG">
 
