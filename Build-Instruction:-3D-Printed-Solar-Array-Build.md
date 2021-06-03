@@ -12,6 +12,6 @@ SUMMARY:
 - Apply Vinyl
   - Apply vinyl to solar panels using transfer paper 
 
-All instructions for the above steps are in this [file](https://github.com/ISS-Mimic/Mimic/tree/master/Decals/Vinyl_Cutting_Instructions_using_Cricut_.pdf).
+**Full instructions for the above steps are in this** [**file**](https://github.com/ISS-Mimic/Mimic/tree/master/Decals/Vinyl_Cutting_Instructions_using_Cricut_.pdf).
 
 Vinyl SAWvinylFinal.svg (and SAWvinylFinal.ai file in case an edit is needed - but you would need Adobe Illustrator) are located [here](https://github.com/ISS-Mimic/Mimic/tree/master/Decals). 
