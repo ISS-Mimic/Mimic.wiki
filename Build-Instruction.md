@@ -44,8 +44,9 @@ Frame Build Instruction [page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Ins
 ### Build Articulating implements - Solar Arrays 
 - print solar arrays 
 - paint solar arrays (Sam)
-- cut vinyl for solar arrays - [included in decal instruction file](https://github.com/ISS-Mimic/Mimic/tree/master/Decals/Vinyl_Cutting_Instructions_using_Cricut_.pdf) 
-- apply vinyl to solar arrays - [included in decal instruction file](https://github.com/ISS-Mimic/Mimic/tree/master/Decals/Vinyl_Cutting_Instructions_using_Cricut_.pdf) 
+- cut vinyl for solar arrays and prep for application - See Vinyl Instruction [on this page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-3D-Printed-Solar-Array-Build)
+- apply vinyl to solar arrays  - See Vinyl Instruction [on this page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-3D-Printed-Solar-Array-Build)
+
 * Note: if your 3D printer is not big enough or you choose not purchase printed arrays from Re:3d, then see Alternate Solar Array Build [page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Alternate-Solar-Array-Build)
 
 ### Install articulating implements - Solar Arrays 
