@@ -35,6 +35,7 @@
 | PCB | Printed Circuit Board|
 | PSARJ |  Port Solar Alpha Rotary Joint|
 | PTRRJ |  Port Thermal Radiator Rotary Joint|
+| PV | Photovoltaic |
 |||
 | Q | ---- |
 |||
