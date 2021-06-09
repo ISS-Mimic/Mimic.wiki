@@ -14,6 +14,7 @@
 | ---- |  ---- |
 | GUI |  Graphic User Interface |
 | ---- |  ---- |
+| HRS | Heat Rejections System |
 | HRSR | Heat Rejections System Radiator |
 | ---- |  ---- |
 | IEA |  Integrated Equipment Assembly |
@@ -30,15 +31,28 @@
 | ---- |  ---- |
 | O | ---- |
 | ---- |  ---- |
-| P | ---- |
+| PCB | Printed Circuit Board|
+| PSARJ |  Port Solar Alpha Rotary Joint|
+| PTRRJ |  Port Thermal Radiator Rotary Joint|
 | ---- |  ---- |
 | Q | ---- |
 | ---- |  ---- |
-| R | ---- |
+| R | Rotations Per Minute|
 | ---- |  ---- |
-| S | ---- |
+| SARJ | Solar Alpha Rotary Joint|
+| SSARJ |  Starboard Solar Alpha Rotary Joint|
+| STRRJ |  Starboard Thermal Radiator Rotary Joint|
 | ---- |  ---- |
-| T | ---- |
+| TRRJ |  Thermal Radiator Rotary Joint|
 | ---- |  ---- |
-| A | ---- |
+| U | ---- |
 | ---- |  ---- |
+| V | ---- |
+| ---- |  ---- |
+| W | ---- |
+| ---- |  ---- |
+| X | ---- |
+| ---- |  ---- |
+| Y | ---- |
+| ---- |  ---- |
+| Z | ---- |
