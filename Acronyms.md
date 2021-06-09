@@ -18,6 +18,7 @@
 | HRSR | Heat Rejection System Radiator |
 |||
 | IEA |  Integrated Equipment Assembly |
+| ISS |  International Space Station|
 |||
 | J |  ---- |
 |||
@@ -25,7 +26,7 @@
 |||
 | L |  ---- |
 |||
-| M | ---- |
+| MIMIC | Mechatronic Instantiated Model Interactively Controlled |
 |||
 | N | ---- |
 |||
@@ -40,6 +41,7 @@
 | R | Rotations Per Minute|
 |||
 | SARJ | Solar Alpha Rotary Joint|
+| SAW |  Solar Array Wing (one wing has two solar arrays) |
 | SSARJ |  Starboard Solar Alpha Rotary Joint|
 | STRRJ |  Starboard Thermal Radiator Rotary Joint|
 |||
