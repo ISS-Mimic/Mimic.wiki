@@ -1,1 +1,3 @@
-BGA        Beta Gimble Assembly
+|  Acronym/Abbreviation | Definition |
+| ---- |  ---- |
+| BGA | Beta Gimbal Assembly |
