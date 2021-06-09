@@ -38,7 +38,7 @@
 |||
 | Q | ---- |
 |||
-| R | Rotations Per Minute|
+| RPM | Rotations Per Minute|
 |||
 | SARJ | Solar Alpha Rotary Joint|
 | SAW |  Solar Array Wing (one wing has two solar arrays) |
