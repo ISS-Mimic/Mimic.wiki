@@ -54,7 +54,7 @@ Frame Build Instruction [page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Ins
 
 ### Install articulating implements - radiators
 - install radiators on truss
-- install HRCS on servo motor
+- install HRSR on servo motor
 
 Embellishments for Realism
 - decals
