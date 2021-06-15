@@ -83,7 +83,7 @@ Due to the few requiring custom cuts and the way things are priced, it's easiest
 
 We used custom PCBs to route signals between the motors and microcontrollers. These boards are completely not necessary for the mimic build as long as you get the proper wires where they need to go (see the wire map page). However, these boards make it a lot cleaner and easier to debug - but they can be tricky to assemble and buying them pre-built will be pricey.
 
-#### How do I order a pre-assembled PCB? 
+#### [How do I order a pre-assembled PCB?](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs)
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
