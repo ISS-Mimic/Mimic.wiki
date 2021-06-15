@@ -79,9 +79,28 @@ Due to the few requiring custom cuts and the way things are priced, it's easiest
 | --- |
 |$159.18|
 
-### Custom Printed Circuit Boards (PCBs)
+### Custom Printed Circuit Boards (PCBs) - Assembled
 
 We used custom PCBs to route signals between the motors and microcontrollers. These boards are completely not necessary for the mimic build as long as you get the proper wires where they need to go (see the wire map page). However, these boards make it a lot cleaner and easier to debug - but they can be tricky to assemble and buying them pre-built will be pricey.
+
+#### How do I order a pre-assembled PCB? 
+
+|  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
+| ---- | :--: | :--: | :--: | --- | --- | --- |
+| Motor Breakout Board | 8 (10 min order) | $5 | $5 (+shipping) | [PCBWAY Order Link](https://www.pcbway.com/project/shareproject/ISS_Mimic___Motor_Breakout_Board`.html) | This small board interfaces the BGA motor connector with the slip ring wires (Also neopixels). | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_IEA_PCB.jpg" width="300">
+| WS2812B LED (Neopixel) | 6 per board, 48 total (50x in package)  | $0.50 | $25.00 | [Digikey](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16346/11630211) | These LEDs display the ISS battery charge status | <img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16346.jpg" width="300">
+
+### Custom Printed Circuit Boards (PCBs) - Do It Yourself (DIY)
+
+If you want to build the PCBs yourself you can probably save some money. To make the boards as simple as possible to assembly, the DIY boards do not use HDMI connectors or cables. Instead, these boards use screw terminal connections at the Shield and Breakout Boards and general purpose wiring in between. The BOM for our DIY build is below:
+
+#### Mimic Shield
+
+#### Mimic Breakout Board
+
+#### Mimic Motor/LED Board
+
+#### Misc PCB Parts to Order
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
