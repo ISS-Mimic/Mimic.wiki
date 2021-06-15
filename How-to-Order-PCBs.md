@@ -1,0 +1,21 @@
+If you have never ordered a PCB before the process may seem confusing, but just follow these steps and it should be fairly straightforward. 
+
+There are hundreds of PCB fabrication "fab shops" in the world, and they all function mostly using the same ordering process so you may use whichever fab shop you prefer. We like JLCPCB because they are pretty fast and extremely cheap.
+
+# Pre-Assembled PCB Ordering Instructions
+
+The JLCPCB order page is here:
+[JLCPCB Order Page - Mimic Shield](https://cart.jlcpcb.com/quote?orderType=1&stencilWidth=100&stencilLength=100&stencilCounts=5&stencilLayer=2&stencilPly=1.6&steelmeshSellingPriceRecordNum=A8256537-5522-491C-965C-646F5842AEC9&purchaseNumber=)
+
+To order a Mimic Shield, you must first download the HDMI Mimic Shield gerber file (this file defines how the PCB should be manufactured)
+
+1.) Upload the [Mimic HDMI Shield gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip) (click the add gerber 
+![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_1.png)
+
+2.) The PCB dimensions should auto populate once the gerber file loads, but if not for the shield the size should be 56 x 86mm
+
+![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_2.png)
+
+3.) You shouldn't need to change any settings, the default ones are fine. Make sure the settings match what is in the picture. Feel free to choose whatever PCB color you like, green is the fastest to produce but I think white or black PCBs look really cool.
+
+The quantity for shield PCBs should be 5 (you only need 3, but minimum order size is 5).
