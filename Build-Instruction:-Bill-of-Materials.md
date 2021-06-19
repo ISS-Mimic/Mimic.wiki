@@ -111,8 +111,8 @@ If you want to build the PCBs yourself you can probably save some money. To make
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
 | 5 pin 2.54mm screw terminal block  (optional-ish)| 1 per shield, 4 total (min order 20) | $10.99 | $10.99 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B07WKL6TG4) | Any generic 5pin screw terminal block, or could solder the wires directly | <img src="https://m.media-amazon.com/images/I/61TFsdy4uzL._AC_SL1000_.jpg" width="300">
-| 6 pin 2.54mm screw terminal block  (optional-ish)| 2 per BGA board, 8 total (min order 20) | $11.98 | $11.98 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B087MW7T92) | Any generic 6pin screw terminal block, or could solder the wires directly | <img src="https://m.media-amazon.com/images/I/61JDofBaQ3L._AC_SL1100_.jpg" width="300">
-| 7 pin 2.54mm screw terminal block  (optional-ish)| 1 per BGA board, 4 total (min order 20) | $12.98 | $12.98 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B087MYC3V7) | Any generic 7pin screw terminal block, or could solder the wires directly | <img src="https://images-na.ssl-images-amazon.com/images/I/61nNVQKREDL._AC_SL1100_.jpg" width="300">
+| 6 pin 2.54mm screw terminal block  (optional-ish)| 2 per BGA board, 8 total (min order 20) should have enough spares from shield order | $0.00 | $0.00 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B087MW7T92) | Any generic 6pin screw terminal block, or could solder the wires directly | <img src="https://m.media-amazon.com/images/I/61JDofBaQ3L._AC_SL1100_.jpg" width="300">
+| 7 pin 2.54mm screw terminal block  (optional-ish)| 1 per BGA board, 4 total (min order 20) should have enough spares from shield order | $0.00 | $0.00 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B087MYC3V7) | Any generic 7pin screw terminal block, or could solder the wires directly | <img src="https://images-na.ssl-images-amazon.com/images/I/61nNVQKREDL._AC_SL1100_.jpg" width="300">
 | Motor connector (required)| 2 per SARJ board, 4 total (min order 10) | $7.99 | $15.98 | [Amazon](https://www.amazon.com/1-5MM-Female-Double-Connector-Cable/dp/B074CFH536) | Need a 6pin ZH JST connect (1.5mm pitch), these come with cables that we don't use | <img src="https://images-na.ssl-images-amazon.com/images/I/817AZK9GjeL._AC_SL1500_.jpg" width="300">
 | 2.54mm male header pins  (required)| 3 per SARJ board, 6 total (min order 100) will have enough spares from shield parts | $0.00 | $0.00 | [Amazon](https://www.amazon.com/Header-Lystaii-Pin-Connector-Electronic/dp/B06ZZN8L9S) | Any generic 2.54mm header pins will work, this is for connecting the shield to the arduinos | <img src="https://images-na.ssl-images-amazon.com/images/I/81vgZFXDSrL._SL1250_.jpg" width="300">
 | Mimic Breakout Board PCB (required) | 6x required (min order 10) | $5 | $5 (+shipping ~$13) | [JLCPCB](https://cart.jlcpcb.com/quote) | You can use any PCB fab shop you like, see [How to Order PCBs](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs) for more info | <img src="https://jlcpcb.com/client/svg/nv_logo.svg" width="300">
@@ -125,6 +125,7 @@ This board is just for connecting the slip ring wires to the BGA motors, but we 
 | WS2812B LED (Neopixel, optional) | 6 per board, 48 total (50x in package)  | $0.50 | $25.00 (+shipping) | [Digikey](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16346/11630211) | These LEDs display the ISS battery charge status | <img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16346.jpg" width="300">
 | Motor connector (required)| 1 per board, 8 total (min order 10, should have enough from previous board) | $0.00 | $0.00 | [Amazon](https://www.amazon.com/1-5MM-Female-Double-Connector-Cable/dp/B074CFH536) | Need a 6pin ZH JST connect (1.5mm pitch), these come with cables that we don't use | <img src="https://images-na.ssl-images-amazon.com/images/I/817AZK9GjeL._AC_SL1500_.jpg" width="300">
 | 8 pin 2.54mm screw terminal block  (optional-ish)| 1 per board, 8 total (min order 20) | $16.99 | $16.99 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B07WR6LM92) | Any generic 8pin screw terminal block, or could solder the wires directly | <img src="https://m.media-amazon.com/images/I/61Z6YxhsVzL._AC_SL1000_.jpg" width="300">
+| Mimic Motor Board PCB (required) | 8x required (min order 10) | $5 | $5 (+shipping ~$13) | [JLCPCB](https://cart.jlcpcb.com/quote) | You can use any PCB fab shop you like, see [How to Order PCBs](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs) for more info | <img src="https://jlcpcb.com/client/svg/nv_logo.svg" width="300">
 
 #### Misc DIY PCB Parts to Order
 
@@ -142,7 +143,7 @@ Motor Breakout x8 (commonly 10x qty sold)
 DIY PCBs
 |  **Subtotal** | **Notes** | 
 | --- | ---- |
-|$15| not including taxes + shipping |
+|$150.41| not including taxes + shipping |
 
 ### Mimic Total Cost
 
