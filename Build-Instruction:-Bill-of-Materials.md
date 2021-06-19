@@ -94,11 +94,27 @@ We used custom PCBs to route signals between the motors and microcontrollers. Th
 
 If you want to build the PCBs yourself you can probably save some money. To make the boards as simple as possible to assembly, the DIY boards do not use HDMI connectors or cables. Instead, these boards use screw terminal connections at the Shield and Breakout Boards and general purpose wiring in between. The BOM for our DIY build is below:
 
-#### Mimic Shield
+#### Mimic Shield (3x required)
 
-#### Mimic Breakout Board
+|  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
+| ---- | :--: | :--: | :--: | --- | --- | --- |
+| LEDs (optional) | 8 per shield, 24 total (100 pieces in order) | $3.99 | $3.99 | [Amazon](https://www.amazon.com/JABINCO-Circuit-Assorted-Science-Experiment/dp/B0827KYRFH) | Any generic 3mm through-hole LEDs. | <img src="https://images-na.ssl-images-amazon.com/images/I/61ZmUUGG8JL._AC_SL1000_.jpg" width="300">
+| Resistors for the LEDs (optional) | 8 per shield, 24 total (100 pieces in order) | $6.65 | $6.65 | [Amazon](https://www.amazon.com/Projects-100EP51210K0-10k-Resistors-Pack/dp/B0185FIOTA) | Any generic 10k ohm through-hole resistors. | <img src="https://images-na.ssl-images-amazon.com/images/I/41GhcKWBo6L.jpg" width="300">
+| 2 pin 2.54mm screw terminal block  (optional-ish)| 4 per shield, 12 total (min order 20) | $8.11 | $8.11 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B07WKL6MRM) | Any generic 2pin screw terminal block, or could solder the wires directly | <img src="https://m.media-amazon.com/images/I/614B0z9v0IL._AC_SL1000_.jpg" width="300">
+| 6 pin 2.54mm screw terminal block  (optional-ish)| 2 per shield, 6 total (min order 20) | $11.98 | $11.98 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B087MW7T92) | Any generic 6pin screw terminal block, or could solder the wires directly | <img src="https://m.media-amazon.com/images/I/61JDofBaQ3L._AC_SL1100_.jpg" width="300">
+| 7 pin 2.54mm screw terminal block  (optional-ish)| 2 per shield, 6 total (min order 20) | $12.98 | $12.98 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B087MYC3V7) | Any generic 7pin screw terminal block, or could solder the wires directly | <img src="https://images-na.ssl-images-amazon.com/images/I/61nNVQKREDL._AC_SL1100_.jpg" width="300">
+| 2.54mm male header pins  (required)| 28 per shield, 84 total (min order 100) | $9.79 | $9.79 | [Amazon](https://www.amazon.com/Header-Lystaii-Pin-Connector-Electronic/dp/B06ZZN8L9S) | Any generic 2.54mm header pins will work, this is for connecting the shield to the arduinos | <img src="https://images-na.ssl-images-amazon.com/images/I/81vgZFXDSrL._SL1250_.jpg" width="300">
+| Mimic Shield PCB (required) | 3x required (min order 5) | $2 | $2 (+shipping ~$13) | [JLCPCB](https://cart.jlcpcb.com/quote) | You can use any PCB fab shop you like, see [How to Order PCBs](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs) for more info | <img src="https://jlcpcb.com/client/svg/nv_logo.svg" width="300">
 
-#### Mimic Motor/LED Board
+
+
+
+#### Mimic Breakout Board (6x required)
+
+#### Mimic Motor/LED Board (16x required)
+This board is just for connecting the slip ring wires to the BGA motors, but we also put LEDs on them to display ISS electrical information (LEDs are not required for functionality)
+
+
 
 #### Misc PCB Parts to Order
 
