@@ -10,8 +10,11 @@ The JLCPCB order page is here:
 To order a PCB, you must first download the PCB gerber files (this file defines how the PCB should be manufactured)
 
 List of gerber files:
+
 [Mimic HDMI Shield gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
+
 [Mimic HDMI Breakout gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
+
 [Mimic IEA board gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
 
 1.) Upload the gerber zip file (click the add gerber 
@@ -27,11 +30,31 @@ The quantity for shield PCBs should be 5 (you only need 3, but minimum order siz
 The quantity for breakout board PCBs should be 10 (you only need 6, but the minimum order size is 10).
 The quantity for IEA board PCBs should be 10 (you only need 8, but the minimum order size is 10).
 
-![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_3.png)
+![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_3.PNG)
 
 4.) Check the option for "SMT Assembly"
 
 Make sure "Assembly top side" is selection (click the left image of the PCB) and set the SMT QTY to 5 for shields (10 for breakout boards and IEA boards). Change "tooling holes" to "added by JLCPCB" and then click confirm!
 
+![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_4.PNG)
 
+You need to upload to spreadsheets to the site now, the bill of materials (BOM) and the part placement file (CPL).
+
+The  [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+
+The  [Breakout BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Breakout BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+
+The  [IEA BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [IEA BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+
+![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_5.PNG)
+
+Click next once the files have been uploaded. 
+
+![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_6.PNG)
+
+5.) You should have 3 parts shown for the shields, and 11 qty for the HDMI connectors, 45 resistors, and 45 LEDs 
+
+![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_7.PNG)
+
+6.) This page is the final summary and shows an estimate view of the PCB with the parts placed on it. As you can see in this picture, it is frequently wrong. I've actually never seen it work correctly. They should still be able to assemble the boards. If everything looks right, click add to cart. Pay for the order and that should be good to go. You might get an email from them asking if the placement is correct and it should be so just say yes
 
