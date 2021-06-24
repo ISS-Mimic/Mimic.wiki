@@ -7,9 +7,14 @@ There are hundreds of PCB fabrication "fab shops" in the world, and they all fun
 The JLCPCB order page is here:
 [JLCPCB Order Page - Mimic Shield](https://cart.jlcpcb.com/quote?orderType=1&stencilWidth=100&stencilLength=100&stencilCounts=5&stencilLayer=2&stencilPly=1.6&steelmeshSellingPriceRecordNum=A8256537-5522-491C-965C-646F5842AEC9&purchaseNumber=)
 
-To order a Mimic Shield, you must first download the HDMI Mimic Shield gerber file (this file defines how the PCB should be manufactured)
+To order a PCB, you must first download the PCB gerber files (this file defines how the PCB should be manufactured)
 
-1.) Upload the [Mimic HDMI Shield gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip) (click the add gerber 
+List of gerber files:
+[Mimic HDMI Shield gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
+[Mimic HDMI Breakout gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
+[Mimic IEA board gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
+
+1.) Upload the gerber zip file (click the add gerber 
 ![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_1.png)
 
 2.) The PCB dimensions should auto populate once the gerber file loads, but if not for the shield the size should be 56 x 86mm
@@ -19,3 +24,14 @@ To order a Mimic Shield, you must first download the HDMI Mimic Shield gerber fi
 3.) You shouldn't need to change any settings, the default ones are fine. Make sure the settings match what is in the picture. Feel free to choose whatever PCB color you like, green is the fastest to produce but I think white or black PCBs look really cool.
 
 The quantity for shield PCBs should be 5 (you only need 3, but minimum order size is 5).
+The quantity for breakout board PCBs should be 10 (you only need 6, but the minimum order size is 10).
+The quantity for IEA board PCBs should be 10 (you only need 8, but the minimum order size is 10).
+
+![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_3.png)
+
+4.) Check the option for "SMT Assembly"
+
+Make sure "Assembly top side" is selection (click the left image of the PCB) and set the SMT QTY to 5 for shields (10 for breakout boards and IEA boards). Change "tooling holes" to "added by JLCPCB" and then click confirm!
+
+
+
