@@ -9,7 +9,7 @@ The JLCPCB order page is here:
 
 To order a PCB, you must first download the PCB gerber files (this file defines how the PCB should be manufactured)
 
-List of gerber files: **(not finished - progress dont use these files)**
+List of gerber files: **(not finished - dont use these files)**
 
 [Mimic HDMI Shield gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
 
@@ -40,7 +40,7 @@ Make sure "Assembly top side" is selection (click the left image of the PCB) and
 
 You need to upload to spreadsheets to the site now, the bill of materials (BOM) and the part placement file (CPL).
 
-**(not finished - progress dont use these files)**
+**(not finished - dont use these files)**
 
 The  [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Shield CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
 
