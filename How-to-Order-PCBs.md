@@ -5,11 +5,11 @@ There are hundreds of PCB fabrication "fab shops" in the world, and they all fun
 # Pre-Assembled PCB Ordering Instructions
 
 The JLCPCB order page is here:
-[JLCPCB Order Page - Mimic Shield](https://cart.jlcpcb.com/quote?orderType=1&stencilWidth=100&stencilLength=100&stencilCounts=5&stencilLayer=2&stencilPly=1.6&steelmeshSellingPriceRecordNum=A8256537-5522-491C-965C-646F5842AEC9&purchaseNumber=)
+[JLCPCB Order Page](https://cart.jlcpcb.com/quote?orderType=1&stencilWidth=100&stencilLength=100&stencilCounts=5&stencilLayer=2&stencilPly=1.6&steelmeshSellingPriceRecordNum=A8256537-5522-491C-965C-646F5842AEC9&purchaseNumber=)
 
 To order a PCB, you must first download the PCB gerber files (this file defines how the PCB should be manufactured)
 
-List of gerber files:
+List of gerber files: **(not finished - progress dont use these files)**
 
 [Mimic HDMI Shield gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
 
@@ -40,11 +40,13 @@ Make sure "Assembly top side" is selection (click the left image of the PCB) and
 
 You need to upload to spreadsheets to the site now, the bill of materials (BOM) and the part placement file (CPL).
 
-The  [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+**(not finished - progress dont use these files)**
 
-The  [Breakout BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Breakout BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+The  [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Shield CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
 
-The  [IEA BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [IEA BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+The  [Breakout BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Breakout CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+
+The  [IEA BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [IEA CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
 
 ![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_5.PNG)
 
