@@ -5,13 +5,14 @@
 | Power Supply | $9.99 | [Canakit Raspi Power Supply](https://www.amazon.com/CanaKit-Raspberry-Power-Supply-USB-C/dp/B07TYQRXTK/) | Need at least 2.4amp power supply | <img src="https://images-na.ssl-images-amazon.com/images/I/71jpGPpq3HL._SL1500_.jpg" width="200">
 | MicroSD Card | $7.53 | [Samsung MicroSD Card](https://www.amazon.com/Samsung-MicroSDHC-Adapter-MB-ME32GA-AM/dp/B06XWN9Q99) | Recommend 32GB, you'll also probably need a microSD card reader | <img src="https://images-na.ssl-images-amazon.com/images/I/81ClkOh2gpL._SL1500_.jpg" width="200">
 | Raspberry Pi Official Touchscreen | $64.00 | [Official Raspi 7" Touchscreen](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/) | Possible to use other screens but the program was designed for this one | <img src="https://images-na.ssl-images-amazon.com/images/I/51Fju0ie9sL._SL1000_.jpg" width="200">
-| Raspberry Pi/Touchscreen Case | $27.99 | [SmartiPi Case](https://www.amazon.com/SmartiPi-Touch-Official-Raspberry-Touchscreen/dp/B07WXK38YM/) | This is the best Raspi Case but again not strictly required | <img src="https://images-na.ssl-images-amazon.com/images/I/71P7ThIhIRL._SL1500_.jpg" width="200">
+| Raspberry Pi/Touchscreen Case (optional) | $27.99 | [SmartiPi Case](https://www.amazon.com/SmartiPi-Touch-Official-Raspberry-Touchscreen/dp/B07WXK38YM/) | This is the best Raspi Case but again not strictly required | <img src="https://images-na.ssl-images-amazon.com/images/I/71P7ThIhIRL._SL1500_.jpg" width="200">
+| Mini Wireless Keyboard + Mouse (optional) | $29.95 | [Rii K12+ Mini Keyboard](https://www.amazon.com/gp/product/B011KPIZ9G) | Use whatever mouse + keyboard you like, we like how this is a mouse and keyboard, portable and only uses one USB port | <img src="https://images-na.ssl-images-amazon.com/images/I/41YUr5YjuFL._AC_.jpg" width="200">
+| USB Battery Pack (optional) | $41.99 | [Anker Power Bank](https://www.amazon.com/Anker-PowerCore-Technology-High-Capacity-Compatible/dp/B07S829LBX) | If you want to have a portable power option for the Raspberry Pi Station, this is a good option | <img src="https://images-na.ssl-images-amazon.com/images/I/71PYhWFaWEL._AC_SL1500_.jpg" width="200">
 
-|  **Subtotal** | 
-| --- |
-|$171.43|
 
-And you'll (probably) need a keyboard and mouse, there are lots of good miniature wireless combo keyboard/mice devices that work well on the Pi. Also you can substitute the power supply for a USB battery pack (At least 2.4 amps) to make the Mimic Control Station portable.
+|  **Subtotal** | **Subtotal + Keyboard & Battery** |
+| :---: | :---: |
+|$171.43| $243.37 |
 
 ### Essential Parts
 
@@ -28,7 +29,7 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | Jumper Wires for Motor Shields | 1 | $8.99 | $8.99 | [Amazon](https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GD2RP9C/) | 30cm Breadboard Jumper Wires Male to Male (20 required, 120 in this pack) | <img src="https://images-na.ssl-images-amazon.com/images/I/71CpHuANJuL.__AC_SX300_SY300_QL70_FMwebp_.jpg" width="200">
 
 |  **Subtotal** | 
-| --- |
+| :---: |
 |$463.25|
 
 ### Modelling (3D Printing/Module Connections/Aesthetics
@@ -42,7 +43,7 @@ And you'll (probably) need a keyboard and mouse, there are lots of good miniatur
 | Metallic Gold Vinyl for Solar Arrays | 3 | $10.90 | $32.70 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | (Not Required - Aesthetic Purposes Only) Metallic Gold Vinyl (12"x6') | <img src="https://images-na.ssl-images-amazon.com/images/I/61XFjfy35XL._AC_SL1500_.jpg" width="200">
 
 |  **Subtotal** | 
-| --- |
+| :---: |
 |$102.09|
 
 ### Frame
@@ -76,25 +77,32 @@ Due to the few requiring custom cuts and the way things are priced, it's easiest
 | Stainless Module Support Rods | 3 | $3.56 | $10.68 | [McMaster](https://McMaster.com) | Multipurpose 304/304L 3/16" Diameter Stainless Steel Rod - 2 ft (Search for part number 89535k84 and select 2 ft) | <img src="https://www.mcmaster.com/mvb/contents/gfx/imagecache/895/89535k531p2-j01-digital@halfx_637068427389181598.png" width="200">
 
 |  **Subtotal** | 
-| --- |
+| :---: |
 |$159.18|
 
-### Custom Printed Circuit Boards (PCBs) - Assembled
+### Custom Printed Circuit Boards (PCBs) - Assembled (**WORK IN PROGRESS - NOT FINAL**)
 
 We used custom PCBs to route signals between the motors and microcontrollers. These boards are completely not necessary for the mimic build as long as you get the proper wires where they need to go (see the wire map page). However, these boards make it a lot cleaner and easier to debug - but they can be tricky to assemble and buying them pre-built will be pricey.
+
+Unfortunately we have not found a (cheap) company that can assembly the entire PCB for us/you. So even for the pre-assembled option, you will still need to do some (easy) soldering. The only parts they don't have / can't assemble because they are on different
 
 #### [How do I order a pre-assembled PCB?](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs)
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
 | Motor Breakout Board | 8 (10 min order) | $5 | $5 (+shipping) | [PCBWAY Order Link](https://www.pcbway.com/project/shareproject/ISS_Mimic___Motor_Breakout_Board`.html) | This small board interfaces the BGA motor connector with the slip ring wires (Also neopixels). | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_IEA_PCB.jpg" width="300">
-| WS2812B LED (Neopixel) | 6 per board, 48 total (50x in package)  | $0.50 | $25.00 | [Digikey](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16346/11630211) | These LEDs display the ISS battery charge status | <img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16346.jpg" width="300">
 
 ### Custom Printed Circuit Boards (PCBs) - Do It Yourself (DIY)
 
-If you want to build the PCBs yourself you can probably save some money. To make the boards as simple as possible to assembly, the DIY boards do not use HDMI connectors or cables. Instead, these boards use screw terminal connections at the Shield and Breakout Boards and general purpose wiring in between. The BOM for our DIY build is below:
+If you want to build the PCBs yourself you can probably save some money. To make the boards as simple as possible to assembly, the DIY boards do not use HDMI connectors or cables. Instead, these boards use screw terminal connections at the Shield and Breakout Boards and general purpose wiring in between. 
 
-#### Mimic Shield (3x required)
+The process for ordering PCBs without assembly is the same as the pre-assembled version except you check "SMT Assembly" or do any of the steps after that.
+
+#### [How do I order a pre-assembled PCB?](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs)
+
+The BOM for our DIY build is below:
+
+#### ----Mimic Shield (3x required)
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
@@ -106,7 +114,7 @@ If you want to build the PCBs yourself you can probably save some money. To make
 | 2.54mm male header pins  (required)| 28 per shield, 84 total (min order 100) | $9.79 | $9.79 | [Amazon](https://www.amazon.com/Header-Lystaii-Pin-Connector-Electronic/dp/B06ZZN8L9S) | Any generic 2.54mm header pins will work, this is for connecting the shield to the arduinos | <img src="https://images-na.ssl-images-amazon.com/images/I/81vgZFXDSrL._SL1250_.jpg" width="300">
 | Mimic Shield PCB (required) | 3x required (min order 5) | $2 | $2 (+shipping ~$13) | [JLCPCB](https://cart.jlcpcb.com/quote) | You can use any PCB fab shop you like, see [How to Order PCBs](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs) for more info | <img src="https://jlcpcb.com/client/svg/nv_logo.svg" width="300">
 
-#### Mimic Breakout Board (6x required)
+#### ----Mimic Breakout Board (6x required)
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
@@ -117,7 +125,7 @@ If you want to build the PCBs yourself you can probably save some money. To make
 | 2.54mm male header pins  (required)| 3 per SARJ board, 6 total (min order 100) will have enough spares from shield parts | $0.00 | $0.00 | [Amazon](https://www.amazon.com/Header-Lystaii-Pin-Connector-Electronic/dp/B06ZZN8L9S) | Any generic 2.54mm header pins will work, this is for connecting the shield to the arduinos | <img src="https://images-na.ssl-images-amazon.com/images/I/81vgZFXDSrL._SL1250_.jpg" width="300">
 | Mimic Breakout Board PCB (required) | 6x required (min order 10) | $5 | $5 (+shipping ~$13) | [JLCPCB](https://cart.jlcpcb.com/quote) | You can use any PCB fab shop you like, see [How to Order PCBs](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs) for more info | <img src="https://jlcpcb.com/client/svg/nv_logo.svg" width="300">
 
-#### Mimic Motor/LED Board (8x required)
+#### ----Mimic Motor/LED Board (8x required)
 This board is just for connecting the slip ring wires to the BGA motors, but we also put LEDs on them to display ISS electrical information (LEDs are not required for functionality)
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
@@ -127,7 +135,7 @@ This board is just for connecting the slip ring wires to the BGA motors, but we 
 | 8 pin 2.54mm screw terminal block  (optional-ish)| 1 per board, 8 total (min order 20) | $16.99 | $16.99 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B07WR6LM92) | Any generic 8pin screw terminal block, or could solder the wires directly | <img src="https://m.media-amazon.com/images/I/61Z6YxhsVzL._AC_SL1000_.jpg" width="300">
 | Mimic Motor Board PCB (required) | 8x required (min order 10) | $5 | $5 (+shipping ~$13) | [JLCPCB](https://cart.jlcpcb.com/quote) | You can use any PCB fab shop you like, see [How to Order PCBs](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs) for more info | <img src="https://jlcpcb.com/client/svg/nv_logo.svg" width="300">
 
-#### Misc DIY PCB Parts to Order
+#### ----Misc DIY PCB Parts to Order
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
@@ -142,13 +150,13 @@ Motor Breakout x8 (commonly 10x qty sold)
 
 DIY PCBs
 |  **Subtotal** | **Notes** | 
-| --- | ---- |
+| :---: | :---: |
 |$150.41| not including taxes + shipping |
 
 ### Mimic Total Cost
 
-|  **Total** | **Notes** | 
-| --- | ---- |
-|$896.26| not including taxes + shipping, not including PCBs at the moment |
+|  **Total (no keyboard/battery)** | **Total w/ DIY PCBs** | **Total w/ Professionally Assembled PCBs** |**Notes** |
+| :---: | :---: | :---: | :---: |
+|$896.26| $1,046.67 | $----.-- | not including taxes + shipping |
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
