@@ -40,7 +40,7 @@
 | Ring Magnets for Module Connecting - lightweight | 60 | $0.52 | $31.20 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R841) | ½”OD x 1/4”ID x 1/16”thick ring magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/R841one.jpg" width="200">
 | Ring Magnets for Module Connecting - Heavyweight | 10 | $1.04 | $10.40 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R842-N52) | ½”OD x 1/4”ID x 1/8” thick ring magnets| <img src="https://www.kjmagnetics.com/prodimages2/1280/R842-N52one.jpg" width="200">
 | Cylinder Magnets for TBD | 2 | $1.40 | $2.80 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=D12-N52) | 1/16”diam x1/8” thick cylinder magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/D12-N52one.jpg" width="200">
-| Metallic Gold Vinyl for Solar Arrays | 3 | $10.90 | $32.70 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | (Not Required - Aesthetic Purposes Only) Metallic Gold Vinyl (12"x6') | <img src="https://images-na.ssl-images-amazon.com/images/I/61XFjfy35XL._AC_SL1500_.jpg" width="200">
+| Metallic Gold Vinyl for Solar Arrays | 2 | $10.90 | $21.80 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | (Not Required - Aesthetic Purposes Only) Metallic Gold Vinyl (12"x6') | <img src="https://images-na.ssl-images-amazon.com/images/I/61XFjfy35XL._AC_SL1500_.jpg" width="200">
 
 |  **Subtotal** | 
 | :---: |
