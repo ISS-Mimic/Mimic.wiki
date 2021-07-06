@@ -26,4 +26,4 @@ Gloves are required (leather or thick material)!  Wear gloves until the frame is
 - Install Support Rod Bases (2020 stubs) on center Frame Supports.  Secure with L-brackets.  Drill/poke holes in Rubber Feet (smaller than rod diameter to provide friction with Suppor Rod for extra stability) and install on Support Rod Bases.  Insert Support Rods through Rubber Feet and into Support Rod Bases.  The Support Rod should drop down int groove of 2020 on the Frame Supports.   
 
 
-Detailed instruction [image]() - update link with file when uploaded
+Detailed [Build Instruction](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Mimic%20One%20Frame.pptx) 
