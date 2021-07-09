@@ -80,17 +80,34 @@ Due to the few requiring custom cuts and the way things are priced, it's easiest
 | :---: |
 |$159.18|
 
-### Custom Printed Circuit Boards (PCBs) - Assembled (**WORK IN PROGRESS - NOT FINAL**)
+### Custom Printed Circuit Boards (PCBs) - Assembled
 
 We used custom PCBs to route signals between the motors and microcontrollers. These boards are completely not necessary for the mimic build as long as you get the proper wires where they need to go (see the wire map page). However, these boards make it a lot cleaner and easier to debug - but they can be tricky to assemble and buying them pre-built will be pricey.
 
-Unfortunately we have not found a (cheap) company that can assembly the entire PCB for us/you. So even for the pre-assembled option, you will still need to do some (easy) soldering. The only parts they don't have / can't assemble because they are on different
-
 #### [How do I order a pre-assembled PCB?](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs)
+
+Sadly, we have not yet found a company that can fully assembly all of the PCBs at a reasonable price. JLCPCB can only assembly one side of the board but two of our boards require components on the other side of the PCB. The components that need to be added are extremely easy to solder. The parts you need to purchase to complete the assembly are below:
+
+#### Shield Manual Assembly Parts
+
+The shield only requires the header pins installed to connect it to the microcontroller. You need to install shield connector pins on the p1,p2,p3,p4 connections on the board facing away from
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
-| Motor Breakout Board | 8 (10 min order) | $5 | $5 (+shipping) | [PCBWAY Order Link](https://www.pcbway.com/project/shareproject/ISS_Mimic___Motor_Breakout_Board`.html) | This small board interfaces the BGA motor connector with the slip ring wires (Also neopixels). | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_IEA_PCB.jpg" width="300">
+| 2.54mm male header pins  (required)| 28 per shield, 84 total (min order 100) | $9.79 | $9.79 | [Amazon](https://www.amazon.com/Header-Lystaii-Pin-Connector-Electronic/dp/B06ZZN8L9S) | Any generic 2.54mm header pins will work, this is for connecting the shield to the arduinos | <img src="https://images-na.ssl-images-amazon.com/images/I/81vgZFXDSrL._SL1250_.jpg" width="300">
+
+#### IEA Board Manual Assembly Parts
+
+The IEA Boards only need one part each assembled by the user, an 8 pin screw terminal must be installed on the backside of the board (opposite from the LEDs)
+
+|  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
+| ---- | :--: | :--: | :--: | --- | --- | --- |
+| 8 pin 2.54mm screw terminal block  (optional-ish)| 1 per board, 8 total (min order 20) | $16.99 | $16.99 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B07WR6LM92) | Any generic 8pin screw terminal block | <img src="https://m.media-amazon.com/images/I/61Z6YxhsVzL._AC_SL1000_.jpg" width="300">
+
+(mostly) Pre-Assembled PCBs Cost
+|  **Subtotal** | **Notes** | 
+| :---: | :---: |
+|$---.--| not including taxes + shipping |
 
 ### Custom Printed Circuit Boards (PCBs) - Do It Yourself (DIY)
 
@@ -125,7 +142,7 @@ The BOM for our DIY build is below:
 | 2.54mm male header pins  (required)| 3 per SARJ board, 6 total (min order 100) will have enough spares from shield parts | $0.00 | $0.00 | [Amazon](https://www.amazon.com/Header-Lystaii-Pin-Connector-Electronic/dp/B06ZZN8L9S) | Any generic 2.54mm header pins will work, this is for connecting the shield to the arduinos | <img src="https://images-na.ssl-images-amazon.com/images/I/81vgZFXDSrL._SL1250_.jpg" width="300">
 | Mimic Breakout Board PCB (required) | 6x required (min order 10) | $5 | $5 (+shipping ~$13) | [JLCPCB](https://cart.jlcpcb.com/quote) | You can use any PCB fab shop you like, see [How to Order PCBs](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs) for more info | <img src="https://jlcpcb.com/client/svg/nv_logo.svg" width="300">
 
-#### ----Mimic Motor/LED Board (8x required)
+#### ----Mimic IEA Board (8x required)
 This board is just for connecting the slip ring wires to the BGA motors, but we also put LEDs on them to display ISS electrical information (LEDs are not required for functionality)
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
