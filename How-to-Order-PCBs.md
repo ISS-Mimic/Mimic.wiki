@@ -38,7 +38,7 @@ Make sure "Assembly top side" is selection (click the left image of the PCB) and
 
 ![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_4.PNG)
 
-You need to upload to spreadsheets to the site now, the bill of materials (BOM) and the part placement file (CPL).
+You need to upload the spreadsheets to the site now, the bill of materials (BOM) and the component placement file (CPL).
 
 The  [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_Shield_BOM.xls) and the [Shield CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_Shield_CPL.xls).
 
@@ -52,9 +52,8 @@ Click next once the files have been uploaded.
 
 ![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_6.PNG)
 
-5.) You should have 3 parts shown for the shields, and 11 qty for the HDMI connectors, 45 resistors, and 45 LEDs 
+5.) You should see parts listed on this page similar to the image above (not exact, I've added parts since this image)
 
 ![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_7.PNG)
 
-6.) This page is the final summary and shows an estimate view of the PCB with the parts placed on it. As you can see in this picture, it is frequently wrong. I've actually never seen it work correctly. They should still be able to assemble the boards. If everything looks right, click add to cart. Pay for the order and that should be good to go. You might get an email from them asking if the placement is correct and it should be so just say yes
-
+6.) This page is the final summary and shows an estimate view of the PCB with the parts placed on it. As you can see in this picture, it is frequently wrong. I've actually never seen it work correctly. They should still be able to assemble the boards. If everything looks right, click add to cart. Pay for the order and that should be good to go. You might get an email from them asking if the placement is correct and double check that the placements look okay and tell them to proceed. 
