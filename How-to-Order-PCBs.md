@@ -9,13 +9,13 @@ The JLCPCB order page is here:
 
 To order a PCB, you must first download the PCB gerber files (this file defines how the PCB should be manufactured)
 
-List of gerber files: **(not finished - dont use these files)**
+List of gerber files:
 
-[Mimic HDMI Shield gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
+[Mimic HDMI Shield gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_Shield_gerber.zip)
 
-[Mimic HDMI Breakout gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
+[Mimic HDMI Breakout gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_MIMIC_Breakout_Board_gerber.zip)
 
-[Mimic IEA board gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Assembled/HDMI_Shield.zip)
+[Mimic IEA board gerber files](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_IEA_gerber.zip)
 
 1.) Upload the gerber zip file (click the add gerber 
 ![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_1.png)
@@ -42,11 +42,11 @@ You need to upload to spreadsheets to the site now, the bill of materials (BOM) 
 
 **(not finished - dont use these files)**
 
-The  [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Shield CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+The  [Shield BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_Shield_BOM.xls) and the [Shield CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_Shield_CPL.xls).
 
-The  [Breakout BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [Breakout CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+The  [Breakout BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_Breakout_BOM.xls) and the [Breakout CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_Breakout_CPL.xls).
 
-The  [IEA BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_BOM.xls) and the [IEA CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/Shield/Assembly_Mimic_Shield_CPL.xls).
+The  [IEA BOM is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_IEA_BOM.xls) and the [IEA CPL is here](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ProAssembly/Assembly_Mimic_IEA_CPL.xls).
 
 ![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_5.PNG)
 
