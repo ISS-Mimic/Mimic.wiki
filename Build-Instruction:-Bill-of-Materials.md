@@ -57,7 +57,7 @@ The frame will require black 2020 T-slot aluminum in these lengths and quantitie
 Due to the few requiring custom cuts and the way things are priced, it's easiest to order as listed here and in the BOM table below.  Cuts cost $1.50 each at Zyltech.
 
 * (Qty 1) 2000mm 2040 black T-slot aluminum, cut to 1300mm
-* (Qty 4) 1000mm 2020 black T-slot aluminum, cut to (4) 600mm, (6) 300mm, (3) 50mm.
+* (Qty 5) 1000mm 2020 black T-slot aluminum, cut to (4) 600mm, (6) 300mm, (3) 50mm.
 * Include a note that says "Please include cutoff pieces in shipment" so you have those for your next project. 
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
