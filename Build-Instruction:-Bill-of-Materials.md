@@ -176,6 +176,6 @@ DIY PCBs
 | :---: | :---: | :---: | :---: |
 |$896.26| $1,046.67 | $1003.43 | not including taxes + shipping |
 
-Yep it does seem to be cheaper to get the professionally (mostly) assembled PCBs rather than DIY ¯\_(ツ)_/¯
+Yep it does seem to be cheaper to get the professionally (mostly) assembled PCBs rather than DIY ¯\\_(ツ)_/¯
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
