@@ -94,7 +94,7 @@ The shield only requires the header pins installed to connect it to the microcon
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
-| 2.54mm male header pins  (required)| 28 per shield, 84 total (min order 100) | $9.79 | $9.79 | [Amazon](https://www.amazon.com/Header-Lystaii-Pin-Connector-Electronic/dp/B06ZZN8L9S) | Any generic 2.54mm header pins will work, this is for connecting the shield to the arduinos | <img src="https://images-na.ssl-images-amazon.com/images/I/81vgZFXDSrL._SL1250_.jpg" width="300">
+| 2.54mm male header pins  (required)| 28 per shield, 84 total (min order 100) | $9.79 | $9.79 | [Amazon](https://www.amazon.com/Header-Lystaii-Pin-Connector-Electronic/dp/B06ZZN8L9S) | Any generic 2.54mm header pins will work, this is for connecting the shield to the arduinos | <img src="https://images-na.ssl-images-amazon.com/images/I/81vgZFXDSrL._SL1250_.jpg" width="200">
 
 #### IEA Board Manual Assembly Parts
 
@@ -102,12 +102,20 @@ The IEA Boards only need one part each assembled by the user, an 8 pin screw ter
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
-| 8 pin 2.54mm screw terminal block  (optional-ish)| 1 per board, 8 total (min order 20) | $16.99 | $16.99 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B07WR6LM92) | Any generic 8pin screw terminal block | <img src="https://m.media-amazon.com/images/I/61Z6YxhsVzL._AC_SL1000_.jpg" width="300">
+| 8 pin 2.54mm screw terminal block  (optional-ish)| 1 per board, 8 total (min order 20) | $16.99 | $16.99 | [Amazon](https://www.amazon.com/Hxchen-2-54mm-Terminal-Connector-26-18AWG/dp/B07WR6LM92) | Any generic 8pin screw terminal block | <img src="https://m.media-amazon.com/images/I/61Z6YxhsVzL._AC_SL1000_.jpg" width="200">
+
+#### HDMI Cables
+
+These PCBs connect the signals from the microcontroller up to the model via HDMI cables, you can use any HDMI cable you have, it doesn't have to be a high quality cable. We need 6 HDMI cables to connect all the signals.
+
+|  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
+| ---- | :--: | :--: | :--: | --- | --- | --- |
+| Generic HDMI Cable | 6x | $14.61 | $29.22 | [Amazon](https://www.amazon.com/AmazonBasics-High-Speed-HDMI-Cable-2-Pack/dp/B01D5H93FW) | Any HDMI cable should work (regular HDMI, not mini) | <img src="https://m.media-amazon.com/images/I/61aivGaiCCL._AC_SL1500_.jpg" width="200">
 
 (mostly) Pre-Assembled PCBs Cost
 |  **Subtotal** | **Notes** | 
 | :---: | :---: |
-|$107.17| +$13.07 shipping typical |
+|$163.17| +$13.07 shipping from JLCPCB, typical |
 
 ### Custom Printed Circuit Boards (PCBs) - Do It Yourself (DIY)
 
@@ -156,7 +164,7 @@ This board is just for connecting the slip ring wires to the BGA motors, but we 
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
-| Multi-conductor cable (optional) | ~3ft * 6x = 18ft (25 ft min order) | $20.95 | $20.95 (+shipping) | [Amazon](https://www.amazon.com/CABLE-SHIELDED-CONDUCTOR-24AWG-ROUND/dp/B00B88BE9El) | This is for connecting the shields to the breakout boards, you can use any wiring to do this though, this cable is not required | <img src="https://images-na.ssl-images-amazon.com/images/I/41SK7Ahl52L.jpg" width="300">
+| Multi-conductor cable (optional) | ~3ft * 6x = 18ft (25 ft min order) | $20.95 | $20.95 (+shipping) | [Amazon](https://www.amazon.com/CABLE-SHIELDED-CONDUCTOR-24AWG-ROUND/dp/B00B88BE9El) | This is for connecting the shields to the breakout boards, you can use any wiring to do this though, this cable is not required (however you may encounter electromagnetic interference issues) | <img src="https://images-na.ssl-images-amazon.com/images/I/41SK7Ahl52L.jpg" width="300">
 
 Shipping via DHL is usually ~$13 to the USA. It's cheapest to buy all the boards at once so you only pay for shipping once.
 
@@ -174,8 +182,6 @@ DIY PCBs
 
 |  **Total (no keyboard/battery)** | **Total w/ DIY PCBs** | **Total w/ Professionally Assembled PCBs** |**Notes** |
 | :---: | :---: | :---: | :---: |
-|$896.26| $1,046.67 | $1003.43 | not including taxes + shipping |
-
-Yep it does seem to be cheaper to get the professionally (mostly) assembled PCBs rather than DIY ¯\\_(ツ)_/¯
+|$896.26| $1,046.67 | $1059.43 | not including taxes + shipping |
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
