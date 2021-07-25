@@ -20,7 +20,6 @@
 | --- | :--: | :--: | :--: | --- | --- | --- |
 | 175 RPM Micro Gear Motor w/Encoder | 10 | $19.99 | $199.90 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/DCmotor.png" width="200">
 | Couplers to Mount Solar Arrays on the motors| 1 | $9.99 | $9.99 | [Amazon](https://www.amazon.com/Befenybay-Connector-Copper-Flexible-Coupling/dp/B07VFFJBVH/) | (8 Pcs) 3mm to 3mm Brass Connector Copper | <img src="https://images-na.ssl-images-amazon.com/images/I/71Gfh5ie8ML._AC_SX679_.jpg" width="200">
-| Motor Wiring | 1 | $7.99 | $7.99 | [Amazon](https://www.amazon.com/1-5MM-Female-Double-Connector-Cable/dp/B07HSZJ2PM/) | Motor connectors: 1.5mm pitch 10 PCS 6 PIN JST ZH Female Connector (Opposite Direction) on Both Side - 150mm 1007 28 AWG & 20 PCS 6 PIN JST ZH Male Connector | <img src="https://images-na.ssl-images-amazon.com/images/I/8177k4GqbXL._AC_SL1500_.jpg" width="200">
 | Pinion Gear to work with printed SARJ Ring | 2 | $8.25 | $16.50 | [Amazon](https://www.amazon.com/gp/product/B0006O5L1S/) | Traxxas 3942 12-T Pinion Gear, 32P | <img src="https://images-na.ssl-images-amazon.com/images/I/41oDw9kmkQL._AC_.jpg" width="200">
 | Slip Ring | 4 | $13.99 | $55.96 | [Amazon](https://www.amazon.com/GeeBat-Capsule-Electrical-CIRCUITSx2A-equipment/dp/B01N63E1N3?th=1) | Slip Ring - 12 Wires with Flange | <img src="https://images-na.ssl-images-amazon.com/images/I/71P8F3tKd3L._AC_SX679_.jpg" width="200">
 | Adafruit Motor Driver Shield | 3 | $24.99 | $74.97 | [Amazon](https://www.amazon.com/Adafruit-Motor-Stepper-Shield-Arduino/dp/B00PUTH3B0/) | Adafruit Motor/Stepper/Servo Shield for Arduino v2.3 Kit | <img src="https://images-na.ssl-images-amazon.com/images/I/71GZkCqMuBL._AC_SL1200_.jpg" width="200">
@@ -30,7 +29,7 @@
 
 |  **Subtotal** | 
 | :---: |
-|$463.25|
+|$455.26|
 
 ### Modelling (3D Printing/Module Connections/Aesthetics
 
@@ -182,6 +181,6 @@ DIY PCBs
 
 |  **Total (no keyboard/battery)** | **Total w/ DIY PCBs** | **Total w/ Professionally Assembled PCBs** |**Notes** |
 | :---: | :---: | :---: | :---: |
-|$896.26| $1,046.67 | $1059.43 | not including taxes + shipping |
+|$888.27| $1,038.68 | $1051.44 | not including taxes + shipping |
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
