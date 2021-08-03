@@ -29,6 +29,10 @@
 | Adafruit Metro Mini | 1 | $13.94 | $13.94 | [Amazon](https://smile.amazon.com/Adafruit-Metro-Mini-328-5V-16MHz/dp/B016RBLUZE) | Adafruit Metro Mini 328-5V 16MHz | <img src="https://m.media-amazon.com/images/I/81baxKvSzaL._AC_SL1200_.jpg" width="200">
 | Servo Motors for Radiators | 1 | $9.98 | $9.98 | [Amazon](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498/) | TowerPro SG90 Servo (2 required, 4 in this pack) | <img src="https://images-na.ssl-images-amazon.com/images/I/61EX8cfTXRL._AC_SL1200_.jpg" width="200">
 | Jumper Wires for Motor and Mimic Shields | 1 | $8.99 | $8.99 | [Amazon](https://www.amazon.com/EDGELEC-Optional-Breadboard-Assorted-Multicolored/dp/B07GD2PGY4) | 30cm Assorted Breadboard Jumper Wires | <img src="https://m.media-amazon.com/images/I/71s8ePxdYaL._AC_SL1300_.jpg" width="200">
+| 12V/5A Power Supply for Motors | 1 | $11.99 | $11.99 | [Amazon](https://smile.amazon.com/gp/product/B01461MOGQ) | LEDMO Power Supply | <img src="https://m.media-amazon.com/images/I/51a0PcZlVkL._AC_.jpg" width="200">
+| Inline On/Off Switch (Optional) | $6.99 | $6.99 | [Amazon](https://smile.amazon.com/gp/product/B08SJQ8BXD) | JEEUE 12V Power DC Male to Female Cable with On/Off Switch | <img src="https://m.media-amazon.com/images/I/51istd+aMsL._SL1000_.jpg" width="200">
+| DC Power Splitter Cable | 1 | $7.99 | $7.99 | [Amazon](https://smile.amazon.com/gp/product/B06Y5G3CMJ) | DZYDZR 3pcs 5.5mm x 2.1mm Y Splitter Cable 1 Female to 3 Male Splitter | <img src="https://m.media-amazon.com/images/I/61rz64AJ-KL._AC_SL1000_.jpg" width="200">
+| DC Power Plug Pigtail | 1 | $8.43 | $8.43 | [Amazon](https://smile.amazon.com/gp/product/B01M0EAR9N) | DC Power Plug Pigtail Cable (Female Power Plug Pigtail Cable / 19.68 inches/Pack of 10) | <img src="https://m.media-amazon.com/images/I/71WZivU7NpL._AC_SL1500_.jpg" width="200">
 | Velcro Cable Ties (optional) | 1 | $6.99 | $6.99 | [Amazon](https://smile.amazon.com/gp/product/B00O9VKVFK) | Attmu 50 PCS Reusable Fastening Cable Ties | <img src="https://m.media-amazon.com/images/I/719z+1KonvL._AC_SL1500_.jpg" width="200">
 
 |  **Subtotal** | 
