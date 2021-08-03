@@ -194,6 +194,6 @@ DIY PCBs
 
 |  **Total (no keyboard/battery)** | **Total w/ DIY PCBs** | **Total w/ Professionally Assembled PCBs** |**Notes** |
 | :---: | :---: | :---: | :---: |
-|$888.27| $1,038.68 | $1051.44 | not including taxes + shipping |
+|$948.00| $1,098.41 | $1111.17 | not including taxes + shipping |
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
