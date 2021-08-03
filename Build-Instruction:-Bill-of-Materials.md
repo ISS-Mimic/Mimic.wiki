@@ -14,7 +14,7 @@
 
 |  **Subtotal** | **Subtotal + Keyboard & Battery** |
 | :---: | :---: |
-|$171.43| $243.37 |
+|$199.40| $271.34 |
 
 ### Essential Parts
 
