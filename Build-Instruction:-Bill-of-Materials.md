@@ -88,7 +88,7 @@ Due to the few requiring custom cuts and the way things are priced, it's easiest
 
 |  **Subtotal** | 
 | :---: |
-|$159.18|
+|$166.18|
 
 NOTE: As an alternative to purchasing a bag of 2020 extrusion endcaps for the single item needed, you can consider 3D-printing an endcap yourself.  [Thing 813368](https://www.thingiverse.com/thing:813368), a 2020 Extrusion Endcap submitted by 'walter' on Thingiverse, works well.
 
