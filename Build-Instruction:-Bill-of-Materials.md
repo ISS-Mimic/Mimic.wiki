@@ -28,7 +28,8 @@
 | Adafruit Metro M0 | 3 | $26.99 | $80.97 | [Amazon](https://www.amazon.com/Adafruit-3505-Metro-Express-CircuitPython/dp/B071P145RG/) | Adafruit (PID 3505 Metro M0 Express - Designed for CircuitPython - ATSAMD21G18 | <img src="https://images-na.ssl-images-amazon.com/images/I/811K-LHnsoL._AC_SL1200_.jpg" width="200">
 | Adafruit Metro Mini | 1 | $13.94 | $13.94 | [Amazon](https://smile.amazon.com/Adafruit-Metro-Mini-328-5V-16MHz/dp/B016RBLUZE) | Adafruit Metro Mini 328-5V 16MHz | <img src="https://m.media-amazon.com/images/I/81baxKvSzaL._AC_SL1200_.jpg" width="200">
 | Servo Motors for Radiators | 1 | $9.98 | $9.98 | [Amazon](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498/) | TowerPro SG90 Servo (2 required, 4 in this pack) | <img src="https://images-na.ssl-images-amazon.com/images/I/61EX8cfTXRL._AC_SL1200_.jpg" width="200">
-| Jumper Wires for Motor Shields | 1 | $8.99 | $8.99 | [Amazon](https://www.amazon.com/EDGELEC-Breadboard-Optional-Assorted-Multicolored/dp/B07GD2RP9C/) | 30cm Breadboard Jumper Wires Male to Male (20 required, 120 in this pack) | <img src="https://images-na.ssl-images-amazon.com/images/I/71CpHuANJuL.__AC_SX300_SY300_QL70_FMwebp_.jpg" width="200">
+| Jumper Wires for Motor and Mimic Shields | 1 | $8.99 | $8.99 | [Amazon](https://www.amazon.com/EDGELEC-Optional-Breadboard-Assorted-Multicolored/dp/B07GD2PGY4) | 30cm Assorted Breadboard Jumper Wires | <img src="https://m.media-amazon.com/images/I/71s8ePxdYaL._AC_SL1300_.jpg" width="200">
+| Velcro Cable Ties (optional) | 1 | $6.99 | $6.99 | [Amazon](https://smile.amazon.com/gp/product/B00O9VKVFK) | Attmu 50 PCS Reusable Fastening Cable Ties | <img src="https://m.media-amazon.com/images/I/719z+1KonvL._AC_SL1500_.jpg" width="200">
 
 |  **Subtotal** | 
 | :---: |
