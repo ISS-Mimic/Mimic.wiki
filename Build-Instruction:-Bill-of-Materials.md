@@ -37,7 +37,7 @@
 
 |  **Subtotal** | 
 | :---: |
-|$---|
+|$483.77|
 
 ### Modelling (3D Printing/Module Connections/Aesthetics
 
