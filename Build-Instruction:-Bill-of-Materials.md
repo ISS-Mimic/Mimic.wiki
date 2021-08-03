@@ -46,14 +46,14 @@
 | 3D Printer PLA Filament | 1 | $24.99 | $24.99 | [Amazon](https://www.amazon.com/OVERTURE-Filament-Consumables-Dimensional-Accuracy/dp/B07SFJMSHV/) | 3D printer filament, Space Grey, 2.85mm. (or white) | <img src="https://images-na.ssl-images-amazon.com/images/I/61ePSJ6jK9L._SL1001_.jpg" width="200">
 | Ring Magnets for Module Connecting - lightweight | 60 | $0.52 | $31.20 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R841) | ½”OD x 1/4”ID x 1/16”thick ring magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/R841one.jpg" width="200">
 | Ring Magnets for Module Connecting - Heavyweight | 10 | $1.04 | $10.40 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R842-N52) | ½”OD x 1/4”ID x 1/8” thick ring magnets| <img src="https://www.kjmagnetics.com/prodimages2/1280/R842-N52one.jpg" width="200">
-| Cylinder Magnets for TBD | 2 | $1.40 | $2.80 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=D12-N52) | 1/16”diam x1/8” thick cylinder magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/D12-N52one.jpg" width="200">
+| Cylinder Magnets for TBD | 2 | $1.40 | $2.80 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=D12-N52) | 1/16”diam x 1/8” thick cylinder magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/D12-N52one.jpg" width="200">
 | Support Rods for Inboard Truss Segment | 2 | $1.82 | $3.64 | [McMaster](https://www.mcmaster.com/98861A040/) | M3 Steel Threaded Rod, 1-m Long | <img src="https://www.mcmaster.com/mvD/Contents/gfx/ImageCache/913/91315a036-@1x_636960258706757547.png?ver=ImageNotFound" width="200">
 | M3 Locknuts | 1 | $3.82 | $3.82 | [McMaster](https://www.mcmaster.com/90576A102/) | M3 Steel Nylon-Insert Locknut (Pkg 100) | <img src="https://www.mcmaster.com/mvD/Contents/gfx/ImageCache/905/90576A102p1-b01-digitall@1x_636939393081026681.png?ver=ImageNotFound" width="200">
 | Metallic Gold Vinyl for Solar Arrays | 2 | $10.90 | $21.80 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | (Not Required - Aesthetic Purposes Only) Metallic Gold Vinyl (12"x6') | <img src="https://images-na.ssl-images-amazon.com/images/I/61XFjfy35XL._AC_SL1500_.jpg" width="200">
 
 |  **Subtotal** | 
 | :---: |
-|$102.09|
+|$98.65|
 
 ### Frame
 
@@ -80,14 +80,17 @@ Due to the few requiring custom cuts and the way things are priced, it's easiest
 | T-plate - black (for stabilization) | 4 | $1.95 | $7.80 | [Zyltech](https://www.zyltech.com/2020-90-degree-t-joining-plate-black/) | 2020 90 Degree T Joining Plate - Black | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/products/643/images/2243/Black_2020-2__56624.1570118305.386.513.png?c=2" width="200"> 
 | Spring Loaded T-Nuts | 1 | $12.95 | $12.95 | [Zyltech](https://www.zyltech.com/100x-zyltech-spring-loaded-t-nuts-for-2020-aluminum-extrusion-m4-or-m5/) | 100x ZYLtech Spring Loaded T-Nuts for 2020 Aluminum Extrusion - M5 (total of 74 nuts needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/338/1031/s136714152818872222_p271_i12_w565__84245.1524122159.jpg?c=2" width="200">
 | Frame Screws | 1 | $3.95 | $3.95 | [Zyltech](https://www.zyltech.com/100x-zyltech-m5x8-and-m5x10-button-hex-screws/) | 100x ZYLtech M5x8 Button Hex Screws: **choose M5x8** (total of 74 screws needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/332/1494/Screws_Image_2__83478.1605645460.png?c=2" width="200">
-| Frame Rubber Feet | 3 | $1.95 | $5.85 | [Zyltech](https://www.zyltech.com/2020-black-slide-on-rubber-feet-4-pack/) | 2020 Black Slide On Rubber Feet - 4 Pack (total of 9 feet needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/425/1627/2020_Rubber_Feet_Black1-1__45170.1536786165.png?c=2" width="200">
+| Frame Rubber Feet | 2 | $1.95 | $3.90 | [Zyltech](https://www.zyltech.com/2020-black-slide-on-rubber-feet-4-pack/) | 2020 Black Slide On Rubber Feet - 4 Pack (total of 9 feet needed) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/425/1627/2020_Rubber_Feet_Black1-1__45170.1536786165.png?c=2" width="200">
 | Frame Rubber T-slot 5m Strip | 1 | $5.45 | $5.45 | [Zyltech](https://www.zyltech.com/flexible-rubber-extrusion-strips-for-20mm-aluminum-extrustion-black-blue-or-white/) | Black Rubber 5m strip **choose black, 5 meter** | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/1280x1280/products/323/3103/Blue-2040-Insert__43712.1626812306.jpg?c=2" width="200">
-| End Caps for 2040 ends | 1 | $1.95 | $1.95 | [Zyltech](https://www.zyltech.com/new-2040-end-cap-cover-10-pack/) | 10 Pack End Cap for 2040 Aluminum Extrusion (total of 2 caps needed)| <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/554/2003/2040_Endcap_Cropped__96158.1559055708.png?c=2" width="200">
+| End Caps for 2040 Ends | 1 | $6.45 | $6.45 | [Zyltech](https://www.zyltech.com/new-2040-end-cap-cover-10-pack/) | 10 Pack End Cap for 2040 Aluminum Extrusion (total of 2 caps needed)| <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/500x659/products/554/2003/2040_Endcap_Cropped__96158.1559055708.png?c=2" width="200">
+| End Cap for 2020 End | 1 | $4.45 | $4.45 | [Zyltech](https://www.zyltech.com/2020-end-cap-cover-10-pack/) | 10 Pack End Cap for 2020 Aluminum Extrusion (only 1 cap needed - see note below) | <img src="https://cdn11.bigcommerce.com/s-eblil3q2nd/images/stencil/1280x1280/products/421/1621/2020_Caps_Edit1-1__95639.1536772714.png?c=2" width="200">
 | Stainless Module Support Rods | 3 | $3.56 | $10.68 | [McMaster](https://McMaster.com) | Multipurpose 304/304L 3/16" Diameter Stainless Steel Rod - 2 ft (Search for part number 89535k84 and select 2 ft) | <img src="https://www.mcmaster.com/mvD/Contents/gfx/ImageCache/897/8974k221p1-j01-digital@100p_636923381725885255.png?ver=ImageNotFound" width="200">
 
 |  **Subtotal** | 
 | :---: |
 |$159.18|
+
+NOTE: As an alternative to purchasing a bag of 2020 extrusion endcaps for a single item needed, you can consider 3D-printing an endcap yourself.  
 
 ### Custom Printed Circuit Boards (PCBs) - Assembled
 
