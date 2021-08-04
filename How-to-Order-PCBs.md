@@ -24,7 +24,7 @@ List of gerber files:
 
 ![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/Mimic_Shield_assy_2.png)
 
-3.) You shouldn't need to change any settings, the default ones are fine. Make sure the settings match what is in the picture. Feel free to choose whatever PCB color you like, green is the fastest to produce but I think white or black PCBs look really cool.
+3.) You shouldn't need to change any settings, the default ones are fine. Make sure the settings match what is in the picture. Feel free to choose whatever PCB color you like, green is the fastest to produce but I think white or black PCBs look really cool. (we high recommend white PCBs for the IEA boards - they blend in better)
 
 The quantity for shield PCBs should be 5 (you only need 3, but minimum order size is 5).
 The quantity for breakout board PCBs should be 10 (you only need 6, but the minimum order size is 10).
