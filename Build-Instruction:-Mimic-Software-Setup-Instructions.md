@@ -108,9 +108,9 @@ See their page for more info, but if you follow their instructions, make sure to
 
 ```bash
 sudo apt -y install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev pkg-config libgl1-mesa-dev libgles2-mesa-dev python3-setuptools libgstreamer1.0-dev git-core gstreamer1.0-plugins-bad gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly gstreamer1.0-omx gstreamer1.0-alsa python3-dev libmtdev-dev xclip xsel libjpeg-dev
-python3 -m pip --upgrade --user pip setuptools
-python3 -m pip --upgrade --user Cython==0.29.10 pillow
-python3 -m pip --user kivy
+python3 -m pip install --upgrade --user pip setuptools
+python3 -m pip install --upgrade --user Cython==0.29.10 pillow
+python3 -m pip install --user kivy
 ```
 
 Once Kivy is installed, you need to run Kivy so that it finishes its setup. You can run one of the example projects mentioned on their page. Or you can just import it into python once to make it work.
