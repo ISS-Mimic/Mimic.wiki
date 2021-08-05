@@ -122,7 +122,7 @@ These PCBs connect the signals from the microcontroller up to the model via HDMI
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | ---- | :--: | :--: | :--: | --- | --- | --- |
-| 6x Generic HDMI Cable | 2x (3 cables per order) | $14.61 | $29.22 | [Amazon](https://www.amazon.com/AmazonBasics-High-Speed-HDMI-Cable-2-Pack/dp/B01D5H93FW) | Any HDMI cable should work (regular HDMI, not mini), you only need about 2ft long cables | <img src="https://m.media-amazon.com/images/I/61aivGaiCCL._AC_SL1500_.jpg" width="200">
+| 6x Generic HDMI Cable | 3x (2 cables per order) | $10.99 | $32.97 | [Amazon](https://www.amazon.com/gp/product/B07LFN7CX6/) | Any HDMI cable should work (regular HDMI, not mini), you only need about 2ft long cables | <img src="https://m.media-amazon.com/images/I/61uH+NOnmEL._AC_SL1200_.jpg" width="200">
 
 (mostly) Pre-Assembled PCBs Cost
 |  **Subtotal** | **Notes** | 
