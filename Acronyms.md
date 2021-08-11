@@ -33,6 +33,7 @@
 | O | ---- |
 |||
 | PCB | Printed Circuit Board|
+| PMA | Pressurized Mating Adapter
 | PSARJ |  Port Solar Alpha Rotary Joint|
 | PTRRJ |  Port Thermal Radiator Rotary Joint|
 | PV | Photovoltaic |
