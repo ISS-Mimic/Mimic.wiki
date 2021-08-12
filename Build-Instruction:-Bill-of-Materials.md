@@ -21,6 +21,7 @@
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
 | 175 RPM Micro Gear Motor w/Encoder | 10 | $19.99 | $199.90 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/DCmotor.png" width="200">
+| Motor mount screws | 1 | $7.99 | $7.99 | [Amazon](https://www.amazon.com/50PCS-Grade-Socket-Oxidation-Screws/dp/B07PP8GXT3) | Mounts motors in place. M1.6x6mm (really 5mm) flat head hex screw (50 pack). Total of 20 screws required.  Note these are listed as 6mm, but this includes full length.  Actually 5mm of threads as desired. | <img src="https://m.media-amazon.com/images/I/416K1Iyj-ML._SL1100_.jpg" width="200">
 | Couplers to Mount Solar Arrays on the motors| 1 | $9.99 | $9.99 | [Amazon](https://www.amazon.com/Befenybay-Connector-Copper-Flexible-Coupling/dp/B07VFFJBVH/) | (8 Pcs) 3mm to 3mm Brass Connector Copper | <img src="https://images-na.ssl-images-amazon.com/images/I/71Gfh5ie8ML._AC_SX679_.jpg" width="200">
 | Replacement Set Screws for Solar Array Couplers | 1 | $3.33 | $3.33 | [McMaster](https://www.mcmaster.com/92605A100/) | M3 x 6mm Long Stainless Steel Flat-Tip Set Screw (Pkg of 25) | <img src="https://www.mcmaster.com/mvC/Contents/gfx/ImageCache/926/92605A100p1-b01-digitall@4x_636850029984646581.png?ver=ImageNotFound" width="200">
 | Pinion Gear to work with printed SARJ Ring | 2 | $9.44 | $18.88 | [Amazon](https://www.amazon.com/Traxxas-3942X-Hardened-12-Tooth-Pinion/dp/B078KFCN72) | Traxxas 3942X 12-T Pinion Gear, 32P | <img src="https://m.media-amazon.com/images/I/41lWRhK7rWS._AC_SL1400_.jpg" width="200">
@@ -38,7 +39,7 @@
 
 |  **Subtotal** | 
 | :---: |
-|$487.00|
+|$494.99|
 
 ### Modelling (3D Printing/Module Connections/Aesthetics
 
@@ -195,6 +196,6 @@ DIY PCBs
 
 |  **Total (no keyboard/battery)** | **Total w/ DIY PCBs** | **Total w/ Professionally Assembled PCBs** |**Notes** |
 | :---: | :---: | :---: | :---: |
-|$951.33| $1,101.74 | $1118.25 | not including taxes + shipping |
+|$959.32| $1,109.73 | $1126.24 | not including taxes + shipping |
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
