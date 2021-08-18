@@ -67,12 +67,12 @@ Open a terminal window and enter these commands:
 ```
 If not:
 ```bash
-    sudo apt install python3
+    apt -y install python3
 ```
 
 ### 3.) Install vim, Node JS and Sqlite3
 ```bash
-    sudo apt -y install vim nodejs sqlite3
+    apt -y install vim nodejs sqlite3
 ```
 ### 4.) Run this curl command to install npm with the right version
 ```bash
@@ -98,11 +98,12 @@ curl https://www.npmjs.com/install.sh | sudo sh
     pip3 install ephem pytz matplotlib autobahn twisted pyudev
 ```
 
-### 9.) Install python3-mpltoolkits.basemap
+### 9.) Install python3-mpltoolkits.basemap and numpy
 ```bash
-    sudo apt -y install python3-mpltoolkits.basemap --fix-missing
+    apt -y install python3-mpltoolkits.basemap --fix-missing
+    apt -y install python3-numpy
 ```
-
+ 
 ### 10.) Install Kivy
 See their page for more info, but if you follow their instructions, make sure to replace all python commands with python 3: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
 
