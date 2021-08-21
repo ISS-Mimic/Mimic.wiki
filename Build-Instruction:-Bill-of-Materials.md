@@ -51,6 +51,7 @@
 | Cylinder Magnets for TBD | 2 | $1.40 | $2.80 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=D12-N52) | 1/16”diam x 1/8” thick cylinder magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/D12-N52one.jpg" width="200">
 | Support Rods for Inboard Truss Segment | 2 | $1.82 | $3.64 | [McMaster](https://www.mcmaster.com/98861A040/) | M3 Steel Threaded Rod, 1-m Long | <img src="https://www.mcmaster.com/mvD/Contents/gfx/ImageCache/913/91315a036-@1x_636960258706757547.png?ver=ImageNotFound" width="200">
 | M3 Locknuts | 1 | $3.82 | $3.82 | [McMaster](https://www.mcmaster.com/90576A102/) | M3 Steel Nylon-Insert Locknut (Pkg 100) | <img src="https://www.mcmaster.com/mvD/Contents/gfx/ImageCache/905/90576A102p1-b01-digitall@1x_636939393081026681.png?ver=ImageNotFound" width="200">
+| Bamboo Skewers | 1 | $4.99 | $4.99 | [Amazon] (https://smile.amazon.com/Appetiser-Cocktail-Chocolate-Fountain-Barbecue/dp/B07MY7XVB1) | HOPELF 6" Natural Bamboo Skewers, Φ=4mm (100 pcs) | <img src="https://m.media-amazon.com/images/I/61MhlR2cAtL._AC_SL1500_.jpg" width="200">
 | Metallic Gold Vinyl for Solar Arrays | 2 | $10.90 | $21.80 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | (Not Required - Aesthetic Purposes Only) Metallic Gold Vinyl (12"x6') | <img src="https://images-na.ssl-images-amazon.com/images/I/61XFjfy35XL._AC_SL1500_.jpg" width="200">
 
 |  **Subtotal** | 
