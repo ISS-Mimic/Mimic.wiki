@@ -36,6 +36,7 @@
 |||
 | JEM | [Japanese Experiment Module (_Kibo_)](https://en.wikipedia.org/wiki/Kib%C5%8D_(ISS_module))|
 | JEM-EF | [JEM Exposed Facility](https://en.wikipedia.org/wiki/Kib%C5%8D_(ISS_module)#Exposed_facility) |
+| JEM-ELM-PS | [JEM Pressurized Section](https://en.wikipedia.org/wiki/Kib%C5%8D_(ISS_module)#Experiment_logistics_module) |
 | JEM-PM | [JEM Pressurized Module](https://en.wikipedia.org/wiki/Kib%C5%8D_(ISS_module)#Pressurized_Module) |
 |||
 | K |  ---- |
