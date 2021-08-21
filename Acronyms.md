@@ -2,11 +2,16 @@
 | ---- |  ---- |
 | A | ---- |
 |||
+| BEAM | [Bigelow Expandable Activity Module](https://en.wikipedia.org/wiki/Bigelow_Expandable_Activity_Module) |
 | BGA | Beta Gimbal Assembly |
 |||
-| C | ---- |
+| C&T | Communications and Tracking |
+| CBM | [Common Berthing Mechanism](https://en.wikipedia.org/wiki/Common_Berthing_Mechanism) |
+| CMG | [Control Moment Gyroscope](https://en.wikipedia.org/wiki/Control_moment_gyroscope) |
+| COF | [Columbus Orbital Facility (Columbus)](https://en.wikipedia.org/wiki/Columbus_(ISS_module)) |
 |||
 | DC | Direct Current |
+| DC-1 | [Docking Compartment 1 (Pirs)](https://en.wikipedia.org/wiki/Pirs_(ISS_module)) |
 |||
 | E | ---- |
 |||
