@@ -39,7 +39,7 @@
 
 |  **Subtotal** | 
 | :---: |
-|$494.99|
+|$493.48|
 
 ### Modelling (3D Printing/Module Connections/Aesthetics
 
@@ -57,7 +57,7 @@
 
 |  **Subtotal** | 
 | :---: |
-|$98.65|
+|$111.63|
 
 ### Frame
 
@@ -198,6 +198,6 @@ DIY PCBs
 
 |  **Total (no keyboard/battery)** | **Total w/ DIY PCBs** | **Total w/ Professionally Assembled PCBs** |**Notes** |
 | :---: | :---: | :---: | :---: |
-|$959.32| $1,109.73 | $1126.24 | not including taxes + shipping |
+|$970.79| $1,121.20 | $1137.71 | not including taxes + shipping |
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. We are also trying to combine all the microcontroller functionality into one unit so we don't need 3x shields and 3x microcontrollers.
