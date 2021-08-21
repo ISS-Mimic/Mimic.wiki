@@ -1,6 +1,6 @@
 |  Acronym/Abbreviation | Definition |
 | ---- |  ---- |
-| A | ---- |
+| AMS | [Alpha Magnetic Spectrometer](https://en.wikipedia.org/wiki/Alpha_Magnetic_Spectrometer) |
 |||
 | BEAM | [Bigelow Expandable Activity Module](https://en.wikipedia.org/wiki/Bigelow_Expandable_Activity_Module) |
 | BGA | Beta Gimbal Assembly |
@@ -14,7 +14,9 @@
 | DC-1 | [Docking Compartment 1 (_Pirs_)](https://en.wikipedia.org/wiki/Pirs_(ISS_module)) |
 |||
 | ECLSS | Environmental Control and Life Support System |
+| ELC | [ExPRESS Logistics Carrier](https://en.wikipedia.org/wiki/ExPRESS_Logistics_Carrier) |
 | EPS |  |
+| ESP | [External Stowage Platform](https://en.wikipedia.org/wiki/External_stowage_platform) |
 | EVA | Extravehicular Activity |
 |||
 | FGB | [Functional Cargo Block (_Zarya_)](https://en.wikipedia.org/wiki/Zarya) |
