@@ -71,6 +71,7 @@
 | SARJ | [Solar Alpha Rotary Joint](https://en.wikipedia.org/wiki/Integrated_Truss_Structure#Solar_alpha_rotary_joint)|
 | SASA | S-band Antenna Support Assembly |
 | SAW |  [Solar Array Wing](https://en.wikipedia.org/wiki/Electrical_system_of_the_International_Space_Station#Solar_array_wing) (one wing has two solar arrays) |
+| SGANT | Space-to-Ground Antenna |
 | SM | [Service Module (_Zvezda_)](https://en.wikipedia.org/wiki/Zvezda_(ISS_module)) |
 | SSARJ |  Starboard Solar Alpha Rotary Joint|
 | SSRMS | [Space Station Remote Manipulator System (Canadarm2)](https://en.wikipedia.org/wiki/Mobile_Servicing_System#Canadarm2) |
