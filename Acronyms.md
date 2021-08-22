@@ -78,6 +78,7 @@
 |||
 | TCS |  |
 | TDRS | [Tracking and Data Relay Satellite](https://en.wikipedia.org/wiki/Tracking_and_Data_Relay_Satellite_System) |
+| TLE | [Two-Line Element Set](https://en.wikipedia.org/wiki/Two-line_element_set) |
 | TRRJ |  Thermal Radiator Rotary Joint|
 |||
 | USOS | [US Orbital Segment](https://en.wikipedia.org/wiki/US_Orbital_Segment) |
