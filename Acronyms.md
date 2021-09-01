@@ -15,14 +15,14 @@
 |||
 | ECLSS | Environmental Control and Life Support System |
 | ELC | [ExPRESS Logistics Carrier](https://en.wikipedia.org/wiki/ExPRESS_Logistics_Carrier) |
-| EPS |  |
+| EPS | Electrical Power System |
 | ESP | [External Stowage Platform](https://en.wikipedia.org/wiki/External_stowage_platform) |
 | EVA | Extravehicular Activity |
 |||
 | FGB | [Functional Cargo Block (_Zarya_)](https://en.wikipedia.org/wiki/Zarya) |
 | FWD |  Forward |
 |||
-| GNC |  |
+| GNC |  Guidance, Navigation & Control|
 | GUI |  Graphic User Interface |
 |||
 | HRS | Heat Rejection System |
@@ -66,7 +66,6 @@
 |||
 | ROS | [Russian Orbital Segment](https://en.wikipedia.org/wiki/Russian_Orbital_Segment) |
 | RPM | Rotations Per Minute|
-| RSOS |  |
 |||
 | SARJ | [Solar Alpha Rotary Joint](https://en.wikipedia.org/wiki/Integrated_Truss_Structure#Solar_alpha_rotary_joint)|
 | SASA | S-band Antenna Support Assembly |
@@ -77,7 +76,7 @@
 | SSRMS | [Space Station Remote Manipulator System (Canadarm2)](https://en.wikipedia.org/wiki/Mobile_Servicing_System#Canadarm2) |
 | STRRJ |  Starboard Thermal Radiator Rotary Joint|
 |||
-| TCS |  |
+| TCS |  Thermal Control System|
 | TDRS | [Tracking and Data Relay Satellite](https://en.wikipedia.org/wiki/Tracking_and_Data_Relay_Satellite_System) |
 | TLE | [Two-Line Element Set](https://en.wikipedia.org/wiki/Two-line_element_set) |
 | TRRJ |  Thermal Radiator Rotary Joint|
