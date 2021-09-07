@@ -4,12 +4,12 @@ Note: before shows - charge all 12 batteries for the motors and the battery pack
 
 ## Startup
 ### 1. Plug in batteries
-![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/InkedIMG_20200122_170037_LI.jpg)
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/InkedIMG_20200122_170037_LI.jpg)
 
 Plug in all 12 batteries into the two battery packs on the starboard and port sides of the model (circled in red). Ensure that all the battery terminals are contacted the electrical terminals in the packs (sometimes a flap on the end of the battery blocks a good connection). The motor shields on the Arduinos should have an LED turn on (two of the shields are below another shield and won't be very visible).
 
 ### 2. Connect the USB Cables
-![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/InkedIMG_20200122_170051_LI.jpg)
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/InkedIMG_20200122_170051_LI.jpg)
 
 The three circled USB cables are the Arduino data cables which transmit the data from the Pi to the Arduinos telling them what angles to turn the motors to. These three cables must be plugged directly into the Raspberry Pi. The fourth blue USB cable just provides power to the TRRJs, so it can be plugged into any USB power port (the extra USB port on the Raspberry Pi power bank works if it will reach). When the three data cables are connected to the Pi, all of the SARJs and BGAs should automatically move 30 degrees (if they don't something is probably wrong/not connected/not receiving power).
 
@@ -37,7 +37,7 @@ One by one, click on the touchscreen button that represents the joint you are tr
 
 The desired configuration should be all PVRs facing straight down and all Solar Arrays with the blue side facing toward the middle (see picture below):
 
-![](https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/IMG_20191028_140517.jpg)
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/IMG_20191028_140517.jpg)
 
 The TRRJs use servos which have a sensor that tells them what angle they are at so they don't need to be zeroed. Now that the model is calibrated you can use it freely! Now press the **back button** (bottom right) to return to the Main Screen and then to either the **SIMULATE ORBIT** or **MIMIC screens** 
 
