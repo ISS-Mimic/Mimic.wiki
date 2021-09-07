@@ -5,28 +5,28 @@ The program is intended to provide useful insights into the ISS activities, even
 
 ## Mimic Program Main Screen
 
-![Mimic Program Main Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171513_800x480_scrot.png)
+![Mimic Program Main Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171513_800x480_scrot.png)
 
 This is the main screen for the Mimic Program. There are five buttons: Control, Mimic, Settings, Simulate Orbit, and Exit.
 
-<img src="https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171519_800x480_scrot.png" width="400">
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171519_800x480_scrot.png" width="400">
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171544_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171544_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171550_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171550_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171600_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171600_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171605_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171605_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171610_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171610_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171615_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171615_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171620_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171620_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171626_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171626_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171656_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171656_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/ProgramImages/2020-02-04-171702_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171702_800x480_scrot.png)
