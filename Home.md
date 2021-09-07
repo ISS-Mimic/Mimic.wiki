@@ -4,7 +4,7 @@ Welcome to the Mimic wiki!  Please Standby - we are revamping our wiki interface
 ## ISS MIMIC is a 1:100 scale articulating model of the International Space Station that runs off of live data streaming from the real ISS.
 It is made from 3D printed truss elements, crew modules, radiators, solar arrays, and visiting vehicles.  It is open source and uses familiar STEM components like Arduino and Raspberry Pi and was designed to be built by students.
 
-<img src="https://github.com/ISS-Mimic/Mimic/blob/master/Wiki/Images/mimic2.png" width="800">
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/mimic2.png" width="800">
 
 ISS is always moving - and so is ISS MIMIC.  The Solar Arrays move to track the sun and keep the batteries charged - the Beta Gimbal Assemblies (BGAs) spin the arrays.  The ends of the truss also need to rotate so that the arrays can rotate about the truss - the Solar Array Rotary Joint (SARJ) allows the outboard truss to spin.  We even use slip rings to allow the wires to still connect to the outboard truss segments while they are spinning.   
 
