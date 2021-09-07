@@ -15,7 +15,7 @@ Regardless of using our custom PCBs, some motor shields will be required for all
 
 A basic overview of the wiring connections is shown below:
 
-![Mimic Wire Map](https://raw.githubusercontent.com/ISS-Mimic/Mimic/master/Wiki/Images/Wire_Map.png)
+![Mimic Wire Map](https://raw.githubusercontent.com/ISS-Mimic/Mimic/main/Wiki/Images/Wire_Map.png)
 
 # Wire Connection List
 
