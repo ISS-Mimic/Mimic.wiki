@@ -57,3 +57,13 @@ Click next once the files have been uploaded.
 ![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Mimic_Shield_assy_7.PNG)
 
 6.) This page is the final summary and shows an estimate view of the PCB with the parts placed on it. As you can see in this picture, it is frequently wrong. I've actually never seen it work correctly. They should still be able to assemble the boards. If everything looks right, click add to cart. Pay for the order and that should be good to go. You might get an email from them asking if the placement is correct and double check that the placements look okay and tell them to proceed. 
+
+If you get an email asking about component orientations, you can forward them one of these pictures (or just describe them). For the shields, we want the screw terminal openings facing out from the center of the board like so:
+
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/shield.png)
+
+For the breakout boards we want the screw terminals facing inward (just for wire cleanliness purposes, really just your preference). 
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/breakout.png)
+
+If they ask about the Neopixel WS2812b LED polarities, confirm that the diagram looks like this:
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/iea.png)
