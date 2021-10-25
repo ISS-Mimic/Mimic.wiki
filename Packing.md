@@ -16,7 +16,7 @@
  5. 1 array in! Place it right in the middle of the 2 arrays from under layer ![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Array_3_in.JPG)
  6. 2 sheets of bubble, over laying to cover box from side to side
  7. repeat with : 2 arrays in! 2 sheets of bubble! 1 array! 2 sheets of bubble! 2 arrays in! 2 sheets of bubble!
- 8. 1 backup/spare array in! iROSA in!  2 bundle of Radiators (3 per bundle) in!   ![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Array_spare_iROSA.JPG) 
+ 8. 1 backup/spare array in! iROSA in!  2 bundle of Radiators (3 per bundle) in!   ![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Array_spare_iROSA.jpg) 
  9. 2 sheets of bubble
  10. 2 progress in!  Z1 in! NG Cygnus in! ![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Array_TopLayer.JPG)
  11. Big bubble wrap sheet on top  ![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Solar_Array_Case_10.JPG)
