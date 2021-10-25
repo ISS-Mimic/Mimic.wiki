@@ -1,5 +1,4 @@
-Mimic Packing layers: 
-- Main case:
+Mimic Main case packing layers: 
  1. Bottom Layer: Mimic flyers
  2. 2" foam
  3. 2" foam with cutout
