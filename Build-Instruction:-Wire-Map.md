@@ -192,7 +192,7 @@ Every single HDMI Breakout Board for the BGAs has the exact same connections, sh
 <p align="center">
   <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Pic.jpg" width="45%">
 &nbsp; &nbsp; &nbsp; &nbsp;
-  <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Pic.jpg" width="45%">
+  <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Board_Connections_Fix_CAD.PNG" width="45%">
 </p>
 
 Facing the board, every HDMI Breakout Board should have the following connections:
