@@ -31,16 +31,20 @@ Alright guys first we need to have a little convo about how the ISS Solar Arrays
 
 The port (left side if you are behind the ISS facing the front) arrays all have even numbers (2 and 4). The starboard (right side if facing forward) arrays all have odd numbers (1 and 3). "Inboard" arrays (the arrays that are closer to the middle of the ISS) are labelled "A" and the "outboard" arrays (arrays that are on the opposite side from the inboard arrays) are labelled "B". Keep in mind that even though there are inboard and outboard arrays, they are all located on the "outboard truss". The entire part of the truss that rotates (P4,P5,P6 & S4,S5,S6) is considered the outboard truss. So array 2A is one of the port side inboard arrays. But it doesn't stop there, the 2 and 4 switch places on the same side of the truss. So 4A is the port, inboard, forward array and 4B is the port, outboard, aft facing array. Got it? No? Okay good you are one of us now. 
 
-![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Port_Labels_1.PNG)
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Port_Labels_1.PNG" width="500">
+
 The forward-facing side of the truss on the port side (array IDs are in red)
 
-![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Port_Labels_2.PNG)
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Port_Labels_2.PNG" width="500">
+
 The aft-facing side of the truss on the port side
 
-![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Stbd_Labels_1.PNG)
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Stbd_Labels_1.PNG" width="500">
+
 The forward-facing side of the truss on the starboard side
 
-![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Stbd_Labels_2.PNG)
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Stbd_Labels_2.PNG" width="500">
+
 The aft-facing side of the truss on the starboard side
 
 And here is the full diagram of rotating stuff and their angle conventions
@@ -63,43 +67,64 @@ A basic overview of the wiring connections is shown below:
 
 ### 2A
 
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/IEA_1_Connections_Annotated.png" width="500"> 
 
+This image is from beneath the truss facing up (zenith in the ISS coordinate system). The screw terminal blocks on the IEA PCB should be "up" away from the radiator. So we are viewing these connections from the radiator side of the truss. The IEA PCB at the top of the image is the 4A IEA PCB and the bottom one is the 2A IEA PCB. In this image, I have hidden to the 4A connections from the slip ring for clarity. 
 
-M2 pwr inner => 2A IEA PCB Pin 1 [motor power] (light blue)
+So from the port SARJ slip ring, we will be making these connections:
 
-M2 pwr outer => 2A IEA PCB Pin 2 [motor power] (yellow)
+Yellow => 2A IEA PCB Pin 1 [Motor 2 power inner]
 
-3.3V         => 2A IEA PCB Pin 3 [encoder power] (red)
+Dark Blue => 2A IEA PCB Pin 2 [Motor 2 power outer]
 
-Ground       => 2A IEA PCB Pin 4 [encoder gnd] (black)
+Red => 2A IEA PCB Pin 3 [3.3V encoder power] (jumper to 4A Pin 3)
 
-Pin D3       => 2A IEA PCB Pin 5 [encoder 1] (brown)
+Black => 2A IEA PCB Pin 4 [Encoder ground] (jumper to 4A Pin 4)
 
-Pin D2       => 2A IEA PCB Pin 6 [encoder 2] (orange)
+Salmon => 2A IEA PCB Pin 5 [encoder 1 D2]
 
-4A PCB Pin 8 => 2A IEA PCB Pin 7 [neopixel data]
+Grey => 2A IEA PCB Pin 6 [encoder 2 D3]
+
+The white cable from the slip ring is not used and can be cut short or just left unconnected. 
+
+Additional connections:
+
+So there are a few extra connections we need to make. Both 2A and 4A PCBs share the 3.3V and Ground lines, so you will need to twist an extra length of cable (jumper) to the same Pin 3 and Pin 4 connections on the 4A PCB. We also need to connect the 2A Pin 7 to 4A Pin 8 (neopixel data flows into 4A and then out into 2A and then out into 4B and then out into 2B).
+
+Jumper => 2A IEA PCB Pin 7 [neopixel data jumper] (jumper to 4A Pin 8)
+Jumper => 2A IEA PCB Pin 8 [neopixel data jumper] (jumper to 4B Pin 7) this cable will need to go all the way to the P6 truss IEA PCBs
 
 ### 4A
 
-M1 pwr inner => 4A IEA PCB Pin 1 [motor power] (dark blue)
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/IEA_2_Connections_Annotated.png" width="500"> 
 
-M1 pwr outer => 4A IEA PCB Pin 2 [motor power] (salmon)
+This image is the same from the 2A section but the 2A board and wires are hidden for clarity.
 
-To reduce wires needed, both motor boards should share the same encoder power lines, so connect the IEA PCBs together at these pins:
+!VERY IMPORTANT! -> The pins will be oppositely numbered from the 2A board, so pin 1 is on the left in this view.
 
-2A PCB Pin 3 => 4A IEA PCB Pin 3 [encoder power] (red)
+Again from the port SARJ slip ring, the remaining wires will be making these connections:
 
-2A PCB Pin 4 => 4A IEA PCB Pin 4 [encoder gnd] (black)
+Light Blue => 4A IEA PCB Pin 1 [Motor 1 power inner]
 
-Pin D1       => 4A IEA PCB Pin 5 [encoder 1] (purple)
+Orange => 4A IEA PCB Pin 2 [Motor 1 power outer]
 
-Pin D0       => 4A IEA PCB Pin 6 [encoder 2] (green)
+Brown => 4A IEA PCB Pin 5 [encoder 1 D0]
 
-LED Data     => 4A IEA PCB Pin 7 [neopixel data] (grey)
+Purple => 4A IEA PCB Pin 6 [encoder 2 D1]
+
+Green => 4A IEA PCB Pin 7 [neopixel data in]
+
+Additional (non slip ring) connections:
+
+Jumper => 4A IEA PCB Pin 3 [3.3V encoder power] (jumper to 2A Pin 3)
+Jumper => 4A IEA PCB Pin 4 [Encoder ground] (jumper to 2A Pin 4)
+Jumper => 4A IEA PCB Pin 8 [Neopixel data out] (jumper to 2A Pin 7)
 
 ### Outboard Slip Ring
 
 ### 4B
+
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/IEA_3_Connections_Annotated.png" width="500"> 
 
 M3 pwr inner => 4B IEA PCB Pin 1 [motor power] (dark blue)
 
@@ -116,6 +141,8 @@ Pin D7       => 4B IEA PCB Pin 6 [encoder 2] (salmon)
 2A PCB Pin 8 => 4B IEA PCB Pin 7 [neopixel data] (this will cross between the outboard and inboard IEAs)
 
 ### 2B
+
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/IEA_4_Connections_Annotated.png" width="500"> 
 
 M4 pwr inner => 2B IEA PCB Pin 1 [motor power] (light blue)
 
