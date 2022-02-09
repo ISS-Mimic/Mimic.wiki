@@ -1,4 +1,7 @@
 ### Mimic Wire Map
+
+We have most of the wiring included in our Fusion 360 CAD model, with labels, which is much easier to follow here: [Fusion Public Link](https://a360.co/3LnjKcP). Unfortunately Fusion free license doesn't let us share a downloadable link. If you want a downloadable copy of the model, ask us on discord, or through email and we will find a way. Eventually we will host the model somewhere, it is the High Fidelity model though and still in work and only 50% finished or so.
+
 Mimic uses three microcontrollers to drive the 12 motors on the ISS model. Each of the 8 solar arrays are connected to the truss by a motor called the Beta Gimbal Assembly (BGA) which turns the array to track the sun. The entire outboard truss (each side has 4 arrays attached) is rotated by a motor called the Solar Alpha Rotary Joint (SARJ). The inboard radiators rotate about a joint called the Thermal Radiator Rotary Joint (TRRJ). 
 
 A fourth microcontroller is used to control any LEDs on the model (used on the IEAs in our version).
