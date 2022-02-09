@@ -63,6 +63,16 @@ A basic overview of the wiring connections is shown below:
 
 ## Port BGA Controller
 
+### Note on IEA Connections
+
+The IEA boards maintain color consistency throughout the build. 
+
+So 4A, 4B, 3A, and 3B will all have the same colors in the same pin connections. (Light Blue, Orange, Red Jumper, Black Jumper, Brown, Purple).
+
+2A, 2B, 1A, and 1B will also have the same colors in the same pin connections. (Yellow, Dark Blue, Red, Black, Salmon, Grey). 
+
+The white slip ring wire is never used. The green slip ring wire is only used on the inboard connections. Three or four jumpers are needed on each pair of IEA PCBs
+
 ### Inboard Slip Ring
 
 ### 2A
@@ -122,43 +132,69 @@ Jumper => 4A IEA PCB Pin 8 [Neopixel data out] (jumper to 2A Pin 7)
 
 ### Outboard Slip Ring
 
-### 4B
+### 2B
 
 <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/IEA_3_Connections_Annotated.png" width="500"> 
 
-M3 pwr inner => 4B IEA PCB Pin 1 [motor power] (dark blue)
+From the port outboard slip ring, we will be making these connections:
 
-M3 pwr outer => 4B IEA PCB Pin 2 [motor power] (yellow)
+Yellow => 2B IEA PCB Pin 1 [Motor 4 power inner]
 
-3.3V         => 4B IEA PCB Pin 3 [encoder power] (red)
+Dark Blue => 2B IEA PCB Pin 2 [Motor 4 power outer]
 
-Ground       => 4B IEA PCB Pin 4 [encoder gnd] (black)
+Red => 2B IEA PCB Pin 3 [3.3V encoder power] (jumper to 4B Pin 3)
 
-Pin D8       => 4B IEA PCB Pin 5 [encoder 1] (grey)
+Black => 2B IEA PCB Pin 4 [Encoder ground] (jumper to 4B Pin 4)
 
-Pin D7       => 4B IEA PCB Pin 6 [encoder 2] (salmon)
+Salmon => 2B IEA PCB Pin 5 [encoder 1 D12]
 
-2A PCB Pin 8 => 4B IEA PCB Pin 7 [neopixel data] (this will cross between the outboard and inboard IEAs)
+Grey => 2B IEA PCB Pin 6 [encoder 2 D11]
 
-### 2B
+Additional (non slip ring) connections:
+
+Jumper => 2B IEA PCB Pin 3 [3.3V encoder power] (jumper to 4B Pin 3)
+Jumper => 2B IEA PCB Pin 4 [Encoder ground] (jumper to 4B Pin 4)
+Jumper => 2B IEA PCB Pin 7 [Neopixel data out] (jumper to 4B Pin 8) 
+
+### 4B
 
 <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/IEA_4_Connections_Annotated.png" width="500"> 
 
-M4 pwr inner => 2B IEA PCB Pin 1 [motor power] (light blue)
+Again from the port outboard slip ring, the remaining wires will be making these connections:
 
-M4 pwr outer => 2B IEA PCB Pin 2 [motor power] (orange)
+Light Blue => 4B IEA PCB Pin 1 [Motor 3 power inner]
 
-To reduce wires needed, both motor boards should share the same encoder power lines, so connect the IEA PCBs together at these pins:
+Orange => 4B IEA PCB Pin 2 [Motor 3 power outer]
 
-4B PCB Pin 3 => 2B IEA PCB Pin 3 [encoder power] (red)
+Brown => 4B IEA PCB Pin 5 [encoder 1 D7]
 
-4B PCB Pin 4 => 2B IEA PCB Pin 4 [encoder gnd] (black)
+Purple => 4B IEA PCB Pin 6 [encoder 2 D8]
 
-Pin D12      => 2B IEA PCB Pin 5 [encoder 1] (purple)
+Additional (non slip ring) connections:
 
-Pin D11      => 2B IEA PCB Pin 6 [encoder 2] (green)
+Jumper => 4B IEA PCB Pin 3 [3.3V encoder power] (jumper to 2B Pin 3)
+Jumper => 4B IEA PCB Pin 4 [Encoder ground] (jumper to 2B Pin 4)
+Jumper => 4B IEA PCB Pin 7 [Neopixel data out] (jumper to 2A Pin 8) long jumper from P4
+Jumper => 4B IEA PCB Pin 8 [Neopixel data out] (jumper to 2B Pin 7)
 
-4B PCB Pin 8 => 2B IEA PCB Pin 7 [neopixel data] 
+## HDMI Breakout Boards
+
+Every single HDMI Breakout Board for the BGAs has the exact same connections, show below:
+
+<p align="center">
+  <img alt="Light" src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Pic.jpg" width="45%">
+&nbsp; &nbsp; &nbsp; &nbsp;
+  <img alt="Dark" src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Board_Connections_CAD.PNG" width="45%">
+</p>
+
+Facing the board, every HDMI Breakout Board should have the following connections:
+
+Right side, starting from bottom:
+Light Blue, Orange, Purple, Brown, Black, Red
+
+Left side, starting from bottom:
+Yellow, Dark Blue, Grey, Salmon, Green, White (white is never actually used, and green is only used on the inboard side, but no harm in connecting them anyway)
+
 
 ## Stbd BGA Controller
 
