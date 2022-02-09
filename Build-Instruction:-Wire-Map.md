@@ -102,6 +102,7 @@ Additional connections:
 So there are a few extra connections we need to make. Both 2A and 4A PCBs share the 3.3V and Ground lines, so you will need to twist an extra length of cable (jumper) to the same Pin 3 and Pin 4 connections on the 4A PCB. We also need to connect the 2A Pin 7 to 4A Pin 8 (neopixel data flows into 4A and then out into 2A and then out into 4B and then out into 2B).
 
 Jumper => 2A IEA PCB Pin 7 [neopixel data jumper] (jumper to 4A Pin 8)
+
 Jumper => 2A IEA PCB Pin 8 [neopixel data jumper] (jumper to 4B Pin 7) this cable will need to go all the way to the P6 truss IEA PCBs
 
 ### 4A
@@ -127,7 +128,9 @@ Green => 4A IEA PCB Pin 7 [neopixel data in]
 Additional (non slip ring) connections:
 
 Jumper => 4A IEA PCB Pin 3 [3.3V encoder power] (jumper to 2A Pin 3)
+
 Jumper => 4A IEA PCB Pin 4 [Encoder ground] (jumper to 2A Pin 4)
+
 Jumper => 4A IEA PCB Pin 8 [Neopixel data out] (jumper to 2A Pin 7)
 
 ### Outboard Slip Ring
@@ -153,7 +156,9 @@ Grey => 2B IEA PCB Pin 6 [encoder 2 D11]
 Additional (non slip ring) connections:
 
 Jumper => 2B IEA PCB Pin 3 [3.3V encoder power] (jumper to 4B Pin 3)
+
 Jumper => 2B IEA PCB Pin 4 [Encoder ground] (jumper to 4B Pin 4)
+
 Jumper => 2B IEA PCB Pin 7 [Neopixel data out] (jumper to 4B Pin 8) 
 
 ### 4B
@@ -173,8 +178,11 @@ Purple => 4B IEA PCB Pin 6 [encoder 2 D8]
 Additional (non slip ring) connections:
 
 Jumper => 4B IEA PCB Pin 3 [3.3V encoder power] (jumper to 2B Pin 3)
+
 Jumper => 4B IEA PCB Pin 4 [Encoder ground] (jumper to 2B Pin 4)
+
 Jumper => 4B IEA PCB Pin 7 [Neopixel data out] (jumper to 2A Pin 8) long jumper from P4
+
 Jumper => 4B IEA PCB Pin 8 [Neopixel data out] (jumper to 2B Pin 7)
 
 ## HDMI Breakout Boards
@@ -182,9 +190,9 @@ Jumper => 4B IEA PCB Pin 8 [Neopixel data out] (jumper to 2B Pin 7)
 Every single HDMI Breakout Board for the BGAs has the exact same connections, show below:
 
 <p align="center">
-  <img alt="Light" src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Pic.jpg" width="45%">
+  <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Pic.jpg" width="45%">
 &nbsp; &nbsp; &nbsp; &nbsp;
-  <img alt="Dark" src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Board_Connections_CAD.PNG" width="45%">
+  <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/HDMI_Breakout_Board_Connections_CAD.PNG" width="45%">
 </p>
 
 Facing the board, every HDMI Breakout Board should have the following connections:
