@@ -1,5 +1,5 @@
 ### Mimic Wire Map
-Mimic uses three microcontrollers to drive the 12 motors on the ISS model. Each of the 8 solar arrays are connected to the truss by a motor called the Beta Gimbal Assembly which turns the array to track the sun. The entire outboard truss (each side has 4 arrays attached) is rotated by a motor called the Solar Alpha Rotary Joint (SARJ). The inboard radiators rotate about a joint called the Thermal Radiator Rotary Joint (TRRJ). 
+Mimic uses three microcontrollers to drive the 12 motors on the ISS model. Each of the 8 solar arrays are connected to the truss by a motor called the Beta Gimbal Assembly (BGA) which turns the array to track the sun. The entire outboard truss (each side has 4 arrays attached) is rotated by a motor called the Solar Alpha Rotary Joint (SARJ). The inboard radiators rotate about a joint called the Thermal Radiator Rotary Joint (TRRJ). 
 
 A fourth microcontroller is used to control any LEDs on the model (used on the IEAs in our version).
 
@@ -7,11 +7,47 @@ All of the microcontrollers connect to a raspberry Pi which sends all the data t
 
 In our project, we use DC motors for all of the BGAs and SARJs and servo motors for the TRRJs. Each DC motor requires 6 connections: motor +/-, encoder +/-, and encoder data 1/2. The servos require 3 connections: power, ground, signal. 
 
-We typically use custom made printed circuit boards (PCBs) to reduce the number of wires involved in the model, making it look cleaner and reduce bad/loose connections which can impact motor performance. Our circuit boards ([Mimic HDMI Shield](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ISS_PCB/Mimic_Control_Boards/Mimic_HDMI_Shield.zip)) plug directly on top of the microcontrollers and route each signal to an HDMI cable which terminates at a custom breakout board ([Mimic HDMI Breakout](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ISS_PCB/Mimic_Control_Boards/Mimic_HDMI_Breakout_Board.zip)) before the slip ring. After the slip ring, the wires are connected to another PCB called the Integrated Equipment Assembly (IEA) PCB ([IEA PCB](https://github.com/ISS-Mimic/Mimic/blob/master/Printed_Circuit_Boards/ISS_PCB/Mimic_Control_Boards/Mimic_IEA_BGA_Board.zip)), which has places to solder LEDs to and a connector space for attaching the motors. 
+We typically use custom made printed circuit boards (PCBs) to reduce the number of wires involved in the model, making it look cleaner and reduce bad/loose connections which can affect performance.
 
-None of these PCBs are strictly required for the project, but they really help ease the construction process and reduce potential electrical problems. The zip files linked are gerber files, which can be uploaded to a PCB "fab shop" who will produce and ship the circuit boards. There are tons of fab shops available, the ones we use most frequently are [All PCB](allpcb.com), [Seeedstudio](seeedstudio.com), and [Oshpark](oshpark.com).
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Mimic_HDMI_Shield.jpg" width="200"> 
+
+Our HDMI shield circuit boards plug directly on top of the microcontrollers and route each signal to an HDMI cable which terminates at a custom HDMI breakout board before the slip ring:
+
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Mimic_HDMI_Breakout.jpg" width="200">
+
+After the slip ring, the wires are connected to another PCB called the Integrated Equipment Assembly (IEA) PCB , which has places to solder LEDs to and a connector space for attaching the motors. 
+
+<img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Mimic_IEA_PCB.jpg" width="200"> 
+
+Refer to the [Bill of Materials](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Bill-of-Materials)
+ and [How to Order PCBs](https://github.com/ISS-Mimic/Mimic/wiki/How-to-Order-PCBs) to order our custom PCBs.
+
+None of these PCBs are strictly required for the project, but they really help ease the construction process and reduce potential electrical problems. The zip files linked are gerber files, which can be uploaded to a PCB "fab shop" who will produce and ship the circuit boards. There are tons of fab shops available, the ones we use most frequently are [All PCB](allpcb.com), [JLCPCB](jlcpcb.com), [Seeedstudio](seeedstudio.com), and [Oshpark](oshpark.com).
 
 Regardless of using our custom PCBs, some motor shields will be required for all of the DC motors (one shield per microcontroller).
+
+## Solar Array Naming Convention
+Alright guys first we need to have a little convo about how the ISS Solar Arrays are named. It's... not the best naming scheme in the world. I've been working the ISS program for 10 years and I still can't get the names right. But here we go...
+
+The port (left side if you are behind the ISS facing the front) arrays all have even numbers (2 and 4). The starboard (right side if facing forward) arrays all have odd numbers (1 and 3). "Inboard" arrays (the arrays that are closer to the middle of the ISS) are labelled "A" and the "outboard" arrays (arrays that are on the opposite side from the inboard arrays) are labelled "B". Keep in mind that even though there are inboard and outboard arrays, they are all located on the "outboard truss". The entire part of the truss that rotates (P4,P5,P6 & S4,S5,S6) is considered the outboard truss. So array 2A is one of the port side inboard arrays. But it doesn't stop there, the 2 and 4 switch places on the same side of the truss. So 4A is the port, inboard, forward array and 4B is the port, outboard, aft facing array. Got it? No? Okay good you are one of us now. 
+
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Port_Labels_1.PNG)
+The forward-facing side of the truss on the port side (array IDs are in red)
+
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Port_Labels_2.PNG)
+The aft-facing side of the truss on the port side
+
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Stbd_Labels_1.PNG)
+The forward-facing side of the truss on the starboard side
+
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Stbd_Labels_2.PNG)
+The aft-facing side of the truss on the starboard side
+
+And here is the full diagram of rotating stuff and their angle conventions
+
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Angles.png)
+
+Okay now that you are an expect on the solar array naming IDs you should know that we will use those IDs a lot. They will refer not only to the solar array but also the motor (BGA) that drives the array and the IEA board (circuit board that the motor connects to). 
 
 A basic overview of the wiring connections is shown below:
 
@@ -26,6 +62,8 @@ A basic overview of the wiring connections is shown below:
 ### Inboard Slip Ring
 
 ### 2A
+
+
 
 M2 pwr inner => 2A IEA PCB Pin 1 [motor power] (light blue)
 
