@@ -94,9 +94,9 @@ Red => 2A IEA PCB Pin 3 [3.3V encoder power] (jumper to 4A Pin 3)
 
 Black => 2A IEA PCB Pin 4 [Encoder ground] (jumper to 4A Pin 4)
 
-Salmon => 2A IEA PCB Pin 5 [encoder 1 D2]
+Salmon => 2A IEA PCB Pin 5 [encoder 1 D3]
 
-Grey => 2A IEA PCB Pin 6 [encoder 2 D3]
+Grey => 2A IEA PCB Pin 6 [encoder 2 D2]
 
 The white cable from the slip ring is not used and can be cut short or just left unconnected. 
 
@@ -122,9 +122,9 @@ Light Blue => 4A IEA PCB Pin 1 [Motor 1 power inner]
 
 Orange => 4A IEA PCB Pin 2 [Motor 1 power outer]
 
-Brown => 4A IEA PCB Pin 5 [encoder 1 D0]
+Brown => 4A IEA PCB Pin 5 [encoder 1 D1]
 
-Purple => 4A IEA PCB Pin 6 [encoder 2 D1]
+Purple => 4A IEA PCB Pin 6 [encoder 2 D0]
 
 Green => 4A IEA PCB Pin 7 [neopixel data in]
 
