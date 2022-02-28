@@ -60,6 +60,8 @@ A basic overview of the wiring connections is shown below:
 
 ![Mimic Wire Map](https://raw.githubusercontent.com/ISS-Mimic/Mimic/main/Wiki/Images/Wire_Map.png)
 
+![Mimic Wiring Model](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Mimic_Wiring.png)
+
 # Wire Connection List
 
 "inner" and "outer" motor pins refer to pin location on the motor shield, inner pins are nearer the center of the board.
