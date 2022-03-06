@@ -1,12 +1,15 @@
 # The International Space Station
-https://upload.wikimedia.org/wikipedia/commons/0/0c/ISS_configuration_2019-08_en.svg
+
 ![](https://upload.wikimedia.org/wikipedia/commons/0/0c/ISS_configuration_2019-08_en.svg)
 
-## The Truss
-The Truss is the backbone of the ISS, connecting the power generating and thermal regulation systems to the living compartments. The outboard section of the truss rotations to allow the solar arrays to track the sun. The truss is numbered in segments based on their position to the center (Ex. S6 is Starboard 6, the 6th truss piece on the starboard side of the ISS. -- The truss numbering is... not really great due to design changes over the ISS program, there are no S2/P2 and the center piece is called S0).
+## Fidelity
+We are maintaining ~two ish versions of the 3D-printed ISS models. Low Fidelity (LoFi) and High Fidelity (HiFi). The Low Fidelity prints are easy to print and very strong, but they lack a lot of the design details that make the ISS unique.
 
-### S6/P6
-S6 and P6 need to connect to the outboard model supports (unfortunately we have to deal with gravity). The outboard sections also need to connect to the outboard slip ring to transfer motor power to the S6/P6 motors (too many circuits to pass everything through the inboard slip ring).
+The High Fidelity prints range from not too tricky to very difficult to print, and they sacrifice strength for aesthetics, meaning they can experience structural failure much more easily. But they look great and allow a lot more insight into the ISS design.
+
+In our [3D Printing Folder](https://github.com/ISS-Mimic/Mimic/tree/main/3D_Printing) we have every major ISS "element" broken out into separate folders. Each file will be named LoFi_something.stl or HiFi_something.stl to denote what fidelity that model is. So you can just go through every folder and print out all of the files for whichever build you want (can mix and match too). The HiFi build is still not anywhere close to complete, the current status can be seen at the [CAD model overhaul status](https://github.com/ISS-Mimic/Mimic/issues/300).
+
+## LoFi Print List:
 
 | Github Name | Posted? | Component | 3MF? | Converted to mm? | Posted? | Qty Needed | Notes | Color | Support? | # Walls | HiFi? | Blender Sourced? | F360? |
 |  ---- | ---- | ---- | ---- | ---- |  ---- | ---- | ---- | ---- | ---- |  ---- | ---- | ---- | ---- |
