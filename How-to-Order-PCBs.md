@@ -1,6 +1,6 @@
 If you have never ordered a PCB before the process may seem confusing, but just follow these steps and it should be fairly straightforward. 
 
-There are hundreds of PCB fabrication "fab shops" in the world, and they all function mostly using the same ordering process so you may use whichever fab shop you prefer. We like JLCPCB because they are pretty fast and extremely cheap.
+There are hundreds of PCB fabrication "fab shops" in the world, and they all function mostly using the same ordering process so you may use whichever fab shop you prefer.
 
 # Pre-Assembled PCB Ordering Instructions
 
