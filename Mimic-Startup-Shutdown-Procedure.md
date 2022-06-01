@@ -26,7 +26,7 @@ The current date/time should be echoed back, if not keep trying until it goes th
 
 Then navigate to the Mimic Project Folder and launch the Mimic GUI!
 
-`cd /Mimic/Pi/`
+`cd Mimic/Pi/`
 
 `python3 GUI.py`
 
