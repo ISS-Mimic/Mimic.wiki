@@ -1,12 +1,8 @@
 # Instructions for startup/shutdown of the Mimic Program/Model for demonstration
 
-Note: before shows - charge all 12 batteries for the motors and the battery pack for the Raspberry Pi
-
 ## Startup
-### 1. Plug in batteries
-![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/InkedIMG_20200122_170037_LI.jpg)
-
-Plug in all 12 batteries into the two battery packs on the starboard and port sides of the model (circled in red). Ensure that all the battery terminals are contacted the electrical terminals in the packs (sometimes a flap on the end of the battery blocks a good connection). The motor shields on the Arduinos should have an LED turn on (two of the shields are below another shield and won't be very visible).
+### 1. Assemble Mimic
+![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/InkedIMG_20200122_170037_LI.jpg
 
 ### 2. Connect the USB Cables
 ![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/InkedIMG_20200122_170051_LI.jpg)
