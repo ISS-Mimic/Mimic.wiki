@@ -54,5 +54,5 @@ Pressing the **back button** from the Mimic screen will stop the telemetry and t
 2. Press the Pi menu button (top left) and select "Shutdown..." and then "Shutdown" again
 3. Disconnect the Raspberry Pi power USB C cable
 4. Disconnect the USB cable from the Pi 
-5. Press button to turn off USB power hub 
+5. Press all buttons (4) on USB hub to turn off
 6. Turn rocker power switch to off
