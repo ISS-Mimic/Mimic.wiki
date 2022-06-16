@@ -1,18 +1,18 @@
 # Instructions for startup/shutdown of the Mimic Program/Model for demonstration
 
 ## Startup
-### 1. Assemble Mimic
-![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/InkedIMG_20200122_170037_LI.jpg
+### 1. Mimic assemble!
+![image](https://user-images.githubusercontent.com/58833710/173977650-4b5d0728-a8b9-4937-8b6c-e1f843e5c4cf.png)
 
-### 2. Connect the USB Cables
-![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/InkedIMG_20200122_170051_LI.jpg)
+### 2. Connect the USB Cables + switch power on
+![image](https://user-images.githubusercontent.com/58833710/173977093-117587c6-3dfe-4f3c-808b-f97f2fcad466.png)
 
-The three circled USB cables are the Arduino data cables which transmit the data from the Pi to the Arduinos telling them what angles to turn the motors to. These three cables must be plugged directly into the Raspberry Pi. The fourth blue USB cable just provides power to the TRRJs, so it can be plugged into any USB power port (the extra USB port on the Raspberry Pi power bank works if it will reach). When the three data cables are connected to the Pi, all of the SARJs and BGAs should automatically move 30 degrees (if they don't something is probably wrong/not connected/not receiving power).
+The circled USB cables are the Arduino data cables which transmit the data from the Pi to the Arduinos telling them what angles to turn the motors to, plus provide power to Pi and to the TRRJs. Once data cables are connected to the Pi, all of the SARJs and BGAs should automatically move 30 degrees (if they don't something is probably wrong/not connected/not receiving power).
 
 ### 3. Start the Mimic Graphical User Interface (GUI)
-Plug in the Pi to the power bank. Once the Pi turns on, connect the wifi (can touch the upper right corner wifi icon, if travelling it is usually best to tether the wifi to a cell phone - not much data usage).
+Once the Pi turns on, connect the wifi (can touch the upper right corner wifi icon, if travelling it is usually best to tether the wifi to a cell phone - not much data usage).
 
-Once the Pi is connected to the internet, open a terminal by clicking the terminal icon or pressing Ctrl+Alt+T
+Once the Pi is connected to the internet, open a terminal by clicking the terminal icon or pressing **Ctrl+Alt+T**
 
 When the terminal window opens, set the clock to the current time (not strictly necessary, but some stuff won't work if not set) using the following command:
 
@@ -52,7 +52,7 @@ Pressing the **back button** from the Mimic screen will stop the telemetry and t
 ## Shutdown
 1. Exit Mimic by pressing the back button until you reach the Main Screen and then press **EXIT**
 2. Press the Pi menu button (top left) and select "Shutdown..." and then "Shutdown" again
-3. Disconnect the Raspberry Pi power from the USB power back (or it will continue to drain)
-4. Disconnect all of the USB cables from the Pi and TRRJ power from the power bank
-5. Pop out one of the AA batteries from each of the two battery packs (the switch is finicky and could drain the batteries even if off). 
-6. Once back in the IC, remove all of the batteries and place them in the charger and connect the micro-USB to charge the Pi battery pack.
+3. Disconnect the Raspberry Pi power USB C cable
+4. Disconnect the USB cable from the Pi 
+5. Press button to turn off USB power hub 
+6. Turn rocker power switch to off
