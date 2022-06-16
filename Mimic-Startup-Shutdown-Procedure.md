@@ -7,7 +7,7 @@
 ### 2. Connect the USB Cables + switch power on
 ![image](https://user-images.githubusercontent.com/58833710/173977093-117587c6-3dfe-4f3c-808b-f97f2fcad466.png)
 
-The circled USB cables are the Arduino data cables which transmit the data from the Pi to the Arduinos telling them what angles to turn the motors to, plus provide power to Pi and to the TRRJs. Once data cables are connected to the Pi, all of the SARJs and BGAs should automatically move 30 degrees (if they don't something is probably wrong/not connected/not receiving power).
+The circled USB cables are the Arduino data cable which transmit the data from the Pi to the Arduinos telling them what angles to turn the motors to, plus cables to provide power to Pi and to the TRRJs. Once data cables are connected to the Pi, all of the SARJs and BGAs should automatically move 30 degrees (if they don't something is probably wrong/not connected/not receiving power).
 
 ### 3. Start the Mimic Graphical User Interface (GUI)
 Once the Pi turns on, connect the wifi (can touch the upper right corner wifi icon, if travelling it is usually best to tether the wifi to a cell phone - not much data usage).
