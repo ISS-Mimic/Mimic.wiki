@@ -18,7 +18,7 @@ Other hardware than listed below may be used, but only the following hardware is
 
 ## The easiest method to install the Mimic program is to simply copy our pre-configured Raspberry Pi Image from [here](https://sourceforge.net/projects/iss-mimic/files/).
 
-The image was created on a 4GB Raspberry Pi 4. The Image should be installed on a 16GB or larger Class 10 MicroSD Card.
+The image was created on a 4GB Raspberry Pi 4. The Image should be installed on a 8GB or larger Class 10 MicroSD Card.
 
 Using an SD card etching program ([the Raspberry Pi Imager is great](https://www.raspberrypi.org/downloads/)), you can either select our pre-configured image or plan to install their default Raspbian image and set things up from scratch (details below). Select which SD card to install it on. Once it has finished writing to the SD card, you can eject it and then plug it into the Pi. If you used our pre-configured image, everything should be all setup once this is done! It takes about 15 minutes to do this but will vary depending on your hardware.
 
@@ -48,71 +48,26 @@ Note: The default password for Raspbian images is raspberry. The username is pi.
 
 ```bash
     cd ~/Mimic
-    python3 setup.py
+    python setup.py
 ```
  
-### 1.) Update existing packages
+### Manual Install
+This assumes you are starting from a fresh build of the latest rasbian OS, these steps may not work if you are using an older build
 
-This may take about 15 minutes (or more) if you've never updated your Pi before.
-
-Open a terminal window and enter these commands:
+### 1.) Install vim and Sqlite3
 ```bash
-    sudo apt update
-    sudo apt -y upgrade
-    sudo reboot
-```
-### 2.) Check if Python3 is installed (should be if it's a standard Raspbian image)
-```bash
-    python3 --version
-```
-If not:
-```bash
-    apt -y install python3
-```
-
-### 3.) Install vim, Node JS and Sqlite3
-```bash
-    apt -y install vim nodejs sqlite3
-```
-### 4.) Run this curl command to install npm with the right version
-```bash
-curl https://www.npmjs.com/install.sh | sudo sh
-```
-### 5.) Install Lightstreamer and dependencies in the home directory
-```bash
-    npm install lightstreamer-client
+    sudo apt -y install vim sqlite3
 ```
 ### 6.) Clone our git repository.
 ```bash
     cd ~
     git clone https://github.com/ISS-Mimic/Mimic.git/
 ```
-### 7.) Finish setting up SQLite3
 
-```bash
-    npm install sqlite3
-``` 
-
-### 8.) Install Python libraries
-```bash
-    pip3 install ephem pytz matplotlib autobahn twisted pyudev
-```
-
-### 9.) Install python3-mpltoolkits.basemap and numpy
-```bash
-    apt -y install python3-mpltoolkits.basemap --fix-missing
-    apt -y install python3-numpy
-```
- 
-### 10.) Install Kivy
+### 2.) Install Kivy
 See their page for more info, but if you follow their instructions, make sure to replace all python commands with python 3: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
 
-```bash
-sudo apt -y install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev pkg-config libgl1-mesa-dev libgles2-mesa-dev python3-setuptools libgstreamer1.0-dev git-core gstreamer1.0-plugins-bad gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-ugly gstreamer1.0-omx gstreamer1.0-alsa python3-dev libmtdev-dev xclip xsel libjpeg-dev
-python3 -m pip install --upgrade --user pip setuptools
-python3 -m pip install --upgrade --user Cython==0.29.10 pillow
-python3 -m pip install --user kivy
-```
+python -m pip install "kivy[base,media]"
 
 Once Kivy is installed, you need to run Kivy so that it finishes its setup. You can run one of the example projects mentioned on their page. Or you can just import it into python once to make it work.
 
@@ -126,6 +81,32 @@ Once you've run Kivy, you need to edit the Kivy config file it created to make i
 mouse = mouse
 mtdev_%(name)s = probesysfs,provider=mtdev
 hid_%(name)s = probesysfs,provider=hidinput
+```
+### 3.) Install python stuff to make kivy work
+
+maybe pip install --upgrade pip wheel setuptools
+maybe sudo apt-get install python3-sdl2 
+
+
+
+### 1.) Update existing packages
+
+Open a terminal window and enter these commands:
+```bash
+    sudo apt update
+    sudo apt -y upgrade
+    sudo reboot
+```
+
+### 8.) Install Python libraries
+```bash
+    pip install ephem pytz matplotlib autobahn twisted pyudev
+    autobahn causes problems with cryptography module
+```
+
+### 9.) Install python3-mpltoolkits.basemap and numpy
+```bash
+    sudo apt -y install python3-numpy python3-mpltoolkits.basemap --fix-missing
 ```
 
 ## Run the Program!
