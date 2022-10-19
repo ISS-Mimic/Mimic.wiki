@@ -54,9 +54,13 @@ Note: The default password for Raspbian images is raspberry. The username is pi.
 ### Manual Install
 This assumes you are starting from a fresh build of the latest rasbian OS, these steps may not work if you are using an older build
 
-### 1.) Install vim and Sqlite3
+### 1.) Update existing packages
+
+Open a terminal window and enter these commands:
 ```bash
-    sudo apt -y install vim sqlite3
+    sudo apt update
+    sudo apt -y upgrade
+    sudo reboot
 ```
 ### 6.) Clone our git repository.
 ```bash
@@ -64,10 +68,17 @@ This assumes you are starting from a fresh build of the latest rasbian OS, these
     git clone https://github.com/ISS-Mimic/Mimic.git/
 ```
 
-### 2.) Install Kivy
-See their page for more info, but if you follow their instructions, make sure to replace all python commands with python 3: [Kivy Raspberry Pi Setup](https://kivy.org/docs/installation/installation-rpi.html)
+### 1.) Install vim and Sqlite3
+```bash
+    sudo apt -y install vim sqlite3
+```
 
+### 2.) Install Kivy
+This should be the only command needed to install kivy but it changes occasionally:
+
+```bash
 python -m pip install "kivy[base,media]"
+```
 
 Once Kivy is installed, you need to run Kivy so that it finishes its setup. You can run one of the example projects mentioned on their page. Or you can just import it into python once to make it work.
 
@@ -87,27 +98,17 @@ hid_%(name)s = probesysfs,provider=hidinput
 maybe pip install --upgrade pip wheel setuptools
 maybe sudo apt-get install python3-sdl2 
 
-
-
-### 1.) Update existing packages
-
-Open a terminal window and enter these commands:
-```bash
-    sudo apt update
-    sudo apt -y upgrade
-    sudo reboot
-```
-
 ### 8.) Install Python libraries
 ```bash
-    pip install ephem pytz matplotlib autobahn twisted pyudev
-    autobahn causes problems with cryptography module
+    pip install ephem pytz matplotlib pyudev
+    autobahn and maybe twisted cause problems with cryptography module autobahn twisted
 ```
 
 ### 9.) Install python3-mpltoolkits.basemap and numpy
 ```bash
     sudo apt -y install python3-numpy python3-mpltoolkits.basemap --fix-missing
 ```
+maybe numpy isnt needed?
 
 ## Run the Program!
 Before running the program you should make sure you have the latest version of the code
