@@ -100,7 +100,7 @@ sudo apt-get install python3-sdl2
 
 ### 6.) Install Python libraries
 ```bash
-    pip install ephem pytz matplotlib pyudev   
+    pip install ephem pytz matplotlib pyudev lightstreamer-client-lib 
 ``` 
 autobahn and maybe twisted cause problems with cryptography module autobahn twisted
 
