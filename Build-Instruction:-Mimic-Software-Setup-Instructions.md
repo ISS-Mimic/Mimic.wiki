@@ -62,18 +62,18 @@ Open a terminal window and enter these commands:
     sudo apt -y upgrade
     sudo reboot
 ```
-### 6.) Clone our git repository.
+### 2.) Clone our git repository.
 ```bash
     cd ~
     git clone https://github.com/ISS-Mimic/Mimic.git/
 ```
 
-### 1.) Install vim and Sqlite3
+### 3.) Install vim and Sqlite3
 ```bash
     sudo apt -y install vim sqlite3
 ```
 
-### 2.) Install Kivy
+### 4.) Install Kivy
 This should be the only command needed to install kivy but it changes occasionally:
 
 ```bash
@@ -83,7 +83,7 @@ python -m pip install "kivy[base,media]"
 Once Kivy is installed, you need to run Kivy so that it finishes its setup. You can run one of the example projects mentioned on their page. Or you can just import it into python once to make it work.
 
 ```bash
-python3 -c "import kivy"
+python -c "import kivy"
 ```
 
 Once you've run Kivy, you need to edit the Kivy config file it created to make it look nice on the Pi Touchscreen. Replace the Kivy config file (~/.kivy/config.ini) with the one we have (or copy the changes listed) [Kivy Config File](https://github.com/ISS-Mimic/Mimic/blob/master/Pi/config.ini). As explained on their page, you need to make sure these 3 lines are in the [input] section:
@@ -93,20 +93,20 @@ mouse = mouse
 mtdev_%(name)s = probesysfs,provider=mtdev
 hid_%(name)s = probesysfs,provider=hidinput
 ```
-### 3.) Install python stuff to make kivy work
-
-maybe pip install --upgrade pip wheel setuptools
-maybe sudo apt-get install python3-sdl2 
-
-### 8.) Install Python libraries
+### 5.) Install stuff to make kivy work
 ```bash
-    pip install ephem pytz matplotlib pyudev
-    autobahn and maybe twisted cause problems with cryptography module autobahn twisted
+sudo apt-get install python3-sdl2 
 ```
 
-### 9.) Install python3-mpltoolkits.basemap and numpy
+### 6.) Install Python libraries
 ```bash
-    sudo apt -y install python3-numpy python3-mpltoolkits.basemap --fix-missing
+    pip install ephem pytz matplotlib pyudev   
+``` 
+autobahn and maybe twisted cause problems with cryptography module autobahn twisted
+
+### 7.) Install python3-mpltoolkits.basemap and numpy
+```bash
+    sudo apt -y install python3-mpltoolkits.basemap --fix-missing
 ```
 maybe numpy isnt needed?
 
