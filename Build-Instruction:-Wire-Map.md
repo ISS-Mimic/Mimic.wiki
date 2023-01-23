@@ -213,7 +213,7 @@ Yellow, Dark Blue, Grey, Salmon, Green, White (white is never actually used, and
 
 ### Inboard Slip Ring
 
-### 3A (previously labeled 1A)
+### 1A
 
 M1 pwr inner => 1A IEA PCB Pin 1 [motor power] (light blue)
 
@@ -231,7 +231,7 @@ Pin D2       => 1A IEA PCB Pin 6 [encoder 2] (orange)
 
 3A Pin 8 (neopixel) => 3B IEA PCB Pin 7 (neopixel input).  *** Note: Would prefer 3A Pin8 to 1B Pin 7, for cleaner wiring on the truss ***
 
-### 1A (previously labeled 3A)
+### 3A
 
 M2 pwr inner => 3A IEA PCB Pin 1 [motor power] (dark blue)
 
@@ -251,7 +251,7 @@ LED Data     => 3A IEA PCB Pin 7 [neopixel data] (grey)
 
 ### Outboard Slip Ring
 
-### 1B (previously labeled 3B)
+### 1B
 
 M4 pwr inner => 1B IEA PCB Pin 1 [motor power] (dark blue)
 
@@ -267,7 +267,7 @@ Pin D7       => 1B IEA PCB Pin 6 [encoder 2] (salmon)
 
 1A PCB Pin 8 => 1B IEA PCB Pin 7 [neopixel data] (this will cross between the outboard and inboard IEAs)
 
-### 3B (previously labeled 1B)
+### 3B
 
 M3 pwr inner => 3B IEA PCB Pin 1 [motor power] (light blue)
 
