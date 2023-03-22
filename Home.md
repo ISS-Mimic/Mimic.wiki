@@ -1,4 +1,4 @@
-Welcome to the Mimic wiki!  Please Standby - we are revamping our wiki interface.
+Welcome to the Mimic wiki!  
 
 # What is ISS MIMIC?
 ## ISS MIMIC is a 1:100 scale articulating model of the International Space Station that runs off of live data streaming from the real ISS.
