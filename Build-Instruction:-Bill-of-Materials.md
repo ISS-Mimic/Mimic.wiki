@@ -53,10 +53,12 @@
 | Bamboo Skewers for attaching module halves| 1 | $4.99 | $4.99 | [Amazon](https://smile.amazon.com/Appetiser-Cocktail-Chocolate-Fountain-Barbecue/dp/B07MY7XVB1/) | HOPELF 6" Natural Bamboo Skewers, Φ=4mm (100 pcs) | <img src="https://m.media-amazon.com/images/I/61MhlR2cAtL._AC_SL1500_.jpg" width="200"> |
 | Cyanoacrylate Glue | 1 | $7.99 | $7.99 | [Amazon](https://smile.amazon.com/Gorilla-105801-Super-1-Pack-Clear/dp/B08QR2XRKD) | Gorilla Super Glue Gel (any "superglue" should work) | <img src="https://m.media-amazon.com/images/I/81kAtvCkeBS._AC_SL1500_.jpg" width="200"> |
 | Metallic Gold Vinyl for Solar Arrays | 2 | $10.90 | $21.80 | [Amazon](https://www.amazon.com/gp/product/B07XZ3XY42/) | (Not Required - Aesthetic Purposes Only) Metallic Gold Vinyl (12"x6') | <img src="https://images-na.ssl-images-amazon.com/images/I/61XFjfy35XL._AC_SL1500_.jpg" width="200">
+| Ultraviolet Blue Vinyl for Solar Arrays | 2 | $13.19 | $26.38 | [Amazon](https://www.amazon.com/gp/product/B07QYXHM9H/?th=1) | (Not Required - Aesthetic Purposes Only) Ultraviolet Blue Vinyl (12"x 48") | ![image](https://github.com/ISS-Mimic/Mimic/assets/58833710/6a3dd56d-9eb3-4495-8b58-9b9101e909ea)
+| Metallic Champagne Gold Vinyl for Solar Arrays | 2 | $12.29 | $24.58 | [Amazon](https://www.amazon.com/gp/product/B088TMQ3Q6/?th=1) | (Not Required - Aesthetic Purposes Only) Ultraviolet Blue Vinyl (12"x 48") | ![image](https://github.com/ISS-Mimic/Mimic/assets/58833710/acfa16c5-2f17-4bac-9d11-94584da22d7e)
 
 |  **Subtotal** | 
 | :---: |
-|$111.63|
+|$162.59|
 
 ### Frame
 
