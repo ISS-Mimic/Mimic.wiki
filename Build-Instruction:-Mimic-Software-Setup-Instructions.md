@@ -11,17 +11,10 @@ Other hardware than listed below may be used, but only the following hardware is
 
 ## Software (this tutorial covers installing all of this, and it takes about half an hour ish)
 * Python 3 (installed on Raspbian by default)
+* Various python libraries
 * Kivy (Python graphical library)
 
-# Option 1 - Pre-configured Raspberry Pi Mimic Image
-
-## The easiest method to install the Mimic program is to simply copy our pre-configured Raspberry Pi Image from [here](https://sourceforge.net/projects/iss-mimic/files/).
-
-The Image should be installed on a 8GB or larger Class 10 MicroSD Card.
-
-Using an SD card etching program ([the Raspberry Pi Imager is great](https://www.raspberrypi.org/downloads/)), you can either select our pre-configured image or plan to install their default Raspbian image and set things up from scratch (details below). Select which SD card to install it on. Once it has finished writing to the SD card, you can eject it and then plug it into the Pi. If you used our pre-configured image, everything should be all setup once this is done! It takes about 15 minutes to do this but will vary depending on your hardware.
-
-# Option 2 - Setup the project from scratch
+# Option 1 - Setup the project from scratch using our setup script (easiest method) or manually entering commands
 
 ## Some Basics
 It's really best to try these steps on a fresh Raspbian install.
@@ -37,7 +30,7 @@ The setup commands are all done from a terminal. Once you have powered on the pi
 
 ### Setup script
 
-**If you want to use our setup script, you can avoid having to run most of the setup steps yourself manually. It will even set up Kivy for you.**
+**If you want to use our setup script, you can avoid having to run most of the setup steps yourself manually. It will even set up Kivy for you.** - Please let us know if this script doesn't work.
 
 **If you want to use our script, first clone the repo, then enter the Mimic directory and simply run the setup.py script. If the setup fails, you can try re-running the script or manually running the command that failed"
 
@@ -47,6 +40,8 @@ The setup commands are all done from a terminal. Once you have powered on the pi
     python setup.py
 ```
  
+That should be it! The setup script will take a few minutes at least, but once it finished (with no errors) everything should be properly setup and mimic should be ready to run - skip to step 
+
 ### Manual Install
 This assumes you are starting from a fresh build of the latest rasbian OS, these steps may not work if you are using an older build.
 
@@ -118,3 +113,13 @@ Now is finally the time to launch the main program! From ~/Mimic/Pi, run the fol
     cd ~/Mimic/Pi/
     python GUI.py
 ```
+
+# Option 2 - Pre-configured Raspberry Pi Mimic Image
+
+## You can download our pre-configured raspi image [here](https://sourceforge.net/projects/iss-mimic/files/).
+
+This is easy to install, but it gets out of date easily and might not work on all Pis. We make no guarantees that the image will work, the setup.py script in Option 1 is kept up to date however.
+
+The Image should be installed on a 8GB or larger Class 10 MicroSD Card.
+
+Using an SD card etching program ([the Raspberry Pi Imager is great](https://www.raspberrypi.org/downloads/)), you can either select our pre-configured image or plan to install their default Raspbian image and set things up from scratch (details below). Select which SD card to install it on. Once it has finished writing to the SD card, you can eject it and then plug it into the Pi. If you used our pre-configured image, everything should be all setup once this is done! It takes about 15 minutes to do this but will vary depending on your hardware.
