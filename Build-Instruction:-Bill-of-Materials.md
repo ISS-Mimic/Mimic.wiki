@@ -44,7 +44,7 @@
 
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
-| 3D Printer PLA Filament | 1 | $24.99 | $24.99 | [Amazon](https://www.amazon.com/gp/product/B09DKNYBK6/) | 3D printer filament, Polymaker Silk Silver - be sure to get the proper diameter filament for your printer | <img src="https://m.media-amazon.com/images/I/818EKQc6qEL._AC_SX679_.jpg" width="200">
+| 3D Printer PLA Filament | 1 | $24.99 | $24.99 | [Amazon](https://www.amazon.com/gp/product/B09DKNYBK6/) [Alt White](https://www.amazon.com/gp/product/B099K1TCFM/) [Alt Black](https://www.amazon.com/gp/product/B099JXQN6K/) | 3D printer filament, Polymaker Silk Silver - be sure to get the proper diameter filament for your printer| <img src="https://m.media-amazon.com/images/I/818EKQc6qEL._AC_SX679_.jpg" width="200">
 | Ring Magnets for Module Connecting - lightweight | 60 | $0.52 | $31.20 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R841) | ½”OD x 1/4”ID x 1/16”thick ring magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/R841one.jpg" width="200">
 | Ring Magnets for Module Connecting - Heavyweight | 10 | $1.04 | $10.40 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=R842-N52) | ½”OD x 1/4”ID x 1/8” thick ring magnets| <img src="https://www.kjmagnetics.com/prodimages2/1280/R842-N52one.jpg" width="200">
 | Cylinder Magnets for TBD | 2 | $1.40 | $2.80 | [KJ Magnetics](https://www.kjmagnetics.com/proddetail.asp?prod=D12-N52) | 1/16”diam x 1/8” thick cylinder magnets | <img src="https://www.kjmagnetics.com/prodimages2/1280/D12-N52one.jpg" width="200">
