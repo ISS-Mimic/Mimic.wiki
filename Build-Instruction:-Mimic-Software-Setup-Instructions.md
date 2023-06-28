@@ -10,7 +10,7 @@ Other hardware than listed below may be used, but only the following hardware is
 * USB Battery Pack with at least 2A output - for portable setups - optional
 
 ## Software (this tutorial covers installing all of this, and it takes about half an hour ish)
-* Python 3 (installed on Raspbian by default)
+* Python 3.9 (installed on Raspbian by default)
 * Various python libraries
 * Kivy (Python graphical library)
 
