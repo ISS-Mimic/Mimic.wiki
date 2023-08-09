@@ -60,17 +60,33 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 ## 2021
 
+### 11/18/21 - Seabrook Middle School STEM Night
+
+### SEEC 2021???
 
 ## 2020
 
+### 11/x/20 - Estefannie makes our signature video!
+
+### x/x/20 - PIRB Build
+
+### 1/29/20 - STEM Club at Clear Lake High School
 
 ## 2019
 
+### 11/12-xx/19 - Visit to ISS MER for Historic All Female EVA
+
+### 9/4/19 - Brookside Intermediate in Seabrook
+
 ### 5/10-12/19 - Comicpalooza in Houston
+
+### 4/2x/-2x/29 - FIRST Robotics World Championships in Houston
+
+### 4/15/19 - Summer of STEM Presentation at Space Center Houston
 
 ### x/x/19 - ISS Live Telemetry is back on line!!!
 
-### 3/28/19 - Met with NASA to bring ISS Live Telemetry back on line
+### 3/28/19 - 1st Meeting with NASA to bring ISS Live Telemetry back on line
 
 ### 2/15/2019 - First Public Appearance of ISS MIMIC at Ball High School
 
