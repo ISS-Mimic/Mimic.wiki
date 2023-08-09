@@ -76,6 +76,8 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 ### 11/12-xx/19 - Visit to ISS MER for Historic All Female EVA
 
+### 9/16/19 - ISS Live Telemetry is back on line!!!
+
 ### 9/4/19 - Brookside Intermediate in Seabrook
 
 ### 5/10-12/19 - Comicpalooza in Houston
@@ -83,8 +85,6 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ### 4/2x/-2x/29 - FIRST Robotics World Championships in Houston
 
 ### 4/15/19 - Summer of STEM Presentation at Space Center Houston
-
-### x/x/19 - ISS Live Telemetry is back on line!!!
 
 ### 3/28/19 - 1st Meeting with NASA to bring ISS Live Telemetry back on line
 
