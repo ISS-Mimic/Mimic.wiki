@@ -68,7 +68,9 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 ### 5/10-12/19 - Comicpalooza in Houston
 
-### 3/x/19 - Met with NASA to bring ISS Live Telemetry back on line
+### x/x/19 - ISS Live Telemetry is back on line!!!
+
+### 3/28/19 - Met with NASA to bring ISS Live Telemetry back on line
 
 ### 2/15/2019 - First Public Appearance of ISS MIMIC at Ball High School
 
