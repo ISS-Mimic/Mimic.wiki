@@ -1,0 +1,79 @@
+**--- 2023 ---**
+
+**8/3/23 - Visited Joel Telling (3D Printing Nerd)'s YouTube studio!** 
+
+Video link coming soon
+
+**7/31-8/3 - ISSRDC (International Space Station Research and Development Conference) hosted by ISS National Lab in Seattle**
+
+The conference is held annually by ISS National Lab.  We made lots of new xxx.
+
+**7/x/23 - Awarded ISS Mimic grant from ISS National Lab** 
+
+This will fund educators, buy materials, and print parts for less privelaged schools.
+
+**7/x/23 - Open Sauce in San Fransisco**
+
+xxxxxxxxxxxx
+
+**7/12-14/23 - International Aerospace Academy Summer Institute**
+
+Teachers from Mexico and Puerto Rico had the opportunity to build Mini Mimics at Freeman Library.  
+
+**6/10/23 - ISS MIMIC Docking Party Ribbon Cutting at Freeman Library**
+
+
+**March 2023 - Mini MIMIC was born. ** 
+--- shots of early build ---
+This is a 1/200th scale articulating model of ISS (half the size of MIMIC) that also runs off the live ISS telemetry and the same MIMIC GUI and RaspPi/Arduino software.  LEDs coming soon!!!
+
+**5/25-27/23 - Comicpalooza in Houston**
+
+**3/x/23 - Makerspace Night at Brookside Intermediate**
+
+**4/x-x/23 - FIRST Robotics World Championship in Houston**
+
+**3/x-x/23 - Moon2Mars Festival at Space Center Houston**
+
+**2/x-x/23 - Space Exploration Educator's Conference (SEEC) at Space Center Houston**
+
+Completely "sold out" Interactive Session where participants built a mini articulating solar array and received a kit to take home.  Collaborated with xxx and Freeman Library.
+
+**9/13/22-1/31/23 - Freeman Library Community Build**
+---group photo plus build schedule---
+The local community came together for 11 sessions to build an ISS MIMIC that will live in the lobby of the Freeman Library and stay connected to ISS.
+
+
+**--- 2022 ---**
+
+**11/x/22 - Makerspace Night at Brookside Intermediate in Seabrook**
+
+**7/15-17/22 - Comicpalooza in Houston**
+
+
+**6/9-11/22 - Moon2Mars Festival 2022 at Space Center Houston**
+
+**4/x-x/22 - FIRST Robotics World Championship in Houston**
+
+**2/x-x/22 - Space Exploration Educator's Conference (SEEC) at Space Center Houston**
+
+
+**--- 2021 ---**
+
+
+**--- 2020 ---**
+
+
+**--- 2019 ---**
+
+**5/10-12/19 - Comicpalooza in Houston**
+
+**2/15/2019 - First Public Appearance of ISS MIMIC at Ball High School**
+
+Took part in the Students in Aerospace Course
+
+
+
+
+
+
