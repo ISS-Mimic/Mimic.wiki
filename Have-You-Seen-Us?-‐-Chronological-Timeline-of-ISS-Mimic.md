@@ -1,6 +1,6 @@
-# 2023
+## # --- 2023 ---
 
-## 8/3/23 - Visited Joel Telling (3D Printing Nerd)'s YouTube studio! 
+### ## 8/3/23 - Visited Joel Telling (3D Printing Nerd)'s YouTube studio! 
 
 Video link coming soon
 
