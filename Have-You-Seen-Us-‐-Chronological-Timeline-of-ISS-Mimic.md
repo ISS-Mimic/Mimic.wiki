@@ -75,7 +75,9 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ### Q&A with the ISS MIMIC Team - RaspPi Article
 [RaspPi Q&A Article](https://www.raspberrypi.com/news/qa-with-nasa-engineers-behind-raspberry-pi-powered-iss-mimic/)
 
-### 11/x/20 - Estefannie makes our signature video!
+### 11/2/20 - Estefannie makes our signature video!
+
+YouTube Link: [ISS Mimic Video by Estefannie](https://www.youtube.com/embed/W9iZBjzOEEQ?autoplay=1&auto_play=true)
 
 ### RAspberryPi Article Introducing ISS MIMIC
 [FirstRaspPi Article](https://www.raspberrypi.com/news/iss-mimic-a-raspberry-pi-powered-international-space-station-model-that-syncs-with-the-real-thing/)
