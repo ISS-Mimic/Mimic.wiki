@@ -95,7 +95,8 @@ YouTube Link: [ISS Mimic video by Estefannie](https://www.youtube.com/embed/W9iZ
 [FirstRaspPi Article](https://www.raspberrypi.com/news/iss-mimic-a-raspberry-pi-powered-international-space-station-model-that-syncs-with-the-real-thing/)
 
 ### STELLAR Rotary Award Nominee
-
+![Stellar Nominee 2020](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/StellerNominee2020.jpg)
+![Stellar Nominee 2020 Closeup](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/StellerNomineeCloseup.jpg)
 ### x/x/20 - PIRB Build
 
 ###SEEC Space Exploration Educators Conference 2020 at Space Center Houston
