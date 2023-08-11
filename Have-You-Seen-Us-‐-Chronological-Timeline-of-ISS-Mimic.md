@@ -14,7 +14,7 @@ The conference is held annually by ISS National Lab.  We made lots of new xxx.
 This will fund educators, buy materials, and print parts for less privelaged schools.
 
 ### 7/x/23 - Open Sauce in San Fransisco
-
+![Open Sauce 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/OpenSauce.jpg)
 xxxxxxxxxxxx
 
 ### 7/12-14/23 - International Aerospace Academy Summer Institute
@@ -66,6 +66,7 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ### 4/x-x/22 - FIRST Robotics World Championship in Houston
 
 ### 2/x-x/22 - Space Exploration Educator's Conference (SEEC) at Space Center Houston
+![SEEC 2022](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2022.jpg)
 ![2022SEECvirtualPresentationIntroducing MIMIC LITE](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2022SEECvirtualLITE.jpg)
 
 ## 2021
@@ -94,6 +95,9 @@ YouTube Link: [ISS Mimic video by Estefannie](https://www.youtube.com/embed/W9iZ
 ### STELLAR Rotary Award Nominee
 
 ### x/x/20 - PIRB Build
+
+###SEEC Space Exploration Educators Conference 2020 at Space Center Houston
+![SEEC 2020](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2020.jpg)
 
 ### 1/29/20 - STEM Club at Clear Lake High School
 
