@@ -86,6 +86,7 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ### 4/2x/-2x/29 - FIRST Robotics World Championships in Houston
 
 ### 4/15/19 - Summer of STEM Presentation at Space Center Houston
+![Summer of STEM at Space Center Houston](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SCH%20SummerOfSTEM.jpg)
 
 ### 3/28/19 - 1st Meeting with NASA to bring ISS Live Telemetry back on line
 
