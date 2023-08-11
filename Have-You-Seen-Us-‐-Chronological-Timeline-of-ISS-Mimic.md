@@ -41,7 +41,8 @@ This is a 1/200th scale articulating model of ISS (half the size of MIMIC) that 
 ![Moon2Mars Festival 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Moon2Mars2023.jpg)
 
 ### 2/x-x/23 - Space Exploration Educator's Conference (SEEC) at Space Center Houston
-
+![SEEC 2023 Day 1 Class](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2023Day1Class.jpg)
+![SEEC 2023 Day 2 Cafeteria](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2023Day2Cafeteria.jpg)
 Completely "sold out" Interactive Session where participants built a mini articulating solar array and received a kit to take home.  Collaborated with xxx and Freeman Library.
 
 ### 9/13/22-1/31/23 - Freeman Library Community Build
