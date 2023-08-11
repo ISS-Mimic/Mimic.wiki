@@ -79,7 +79,7 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 YouTube Link: [ISS Mimic Video by Estefannie](https://www.youtube.com/embed/W9iZBjzOEEQ?autoplay=1&auto_play=true)
 
-### RAspberryPi Article Introducing ISS MIMIC
+### RaspberryPi Article Introducing ISS MIMIC
 [FirstRaspPi Article](https://www.raspberrypi.com/news/iss-mimic-a-raspberry-pi-powered-international-space-station-model-that-syncs-with-the-real-thing/)
 
 ### STELLAR Rotary Award Nominee
