@@ -97,6 +97,8 @@ YouTube Link: [ISS Mimic video by Estefannie](https://www.youtube.com/embed/W9iZ
 ### 9/4/19 - Brookside Intermediate in Seabrook
 
 ### 5/10-12/19 - Comicpalooza in Houston
+![A visitor stopped by at Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2019Comicpalooza.jpg)
+![ISS Mimic at Comicpalooza 2019](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2019ComicpaloozaCloseup.jpg)
 
 ### 4/2x/-2x/29 - FIRST Robotics World Championships in Houston
 
