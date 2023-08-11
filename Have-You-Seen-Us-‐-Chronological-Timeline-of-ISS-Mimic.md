@@ -22,7 +22,8 @@ xxxxxxxxxxxx
 Teachers from Mexico and Puerto Rico had the opportunity to build Mini Mimics at Freeman Library.  
 
 ### 6/10/23 - ISS MIMIC Docking Party Ribbon Cutting at Freeman Library
-
+![Docking Party Treats](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/DockingPartyTreats.jpg)
+![Docking Party Ribbon Cutting](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/DockingPartyRibbonCutting.jpg)
 
 ### March 2023 - Mini MIMIC was born. 
 --- shots of early build ---
