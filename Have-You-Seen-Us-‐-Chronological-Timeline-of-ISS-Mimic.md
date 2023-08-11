@@ -77,6 +77,9 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 ### 11/x/20 - Estefannie makes our signature video!
 
+### RAspberryPi Article Introducing ISS MIMIC
+[FirstRaspPi Article](https://www.raspberrypi.com/news/iss-mimic-a-raspberry-pi-powered-international-space-station-model-that-syncs-with-the-real-thing/)
+
 ### STELLAR Rotary Award Nominee
 
 ### x/x/20 - PIRB Build
