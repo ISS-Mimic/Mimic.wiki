@@ -58,7 +58,7 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ### 4/x-x/22 - FIRST Robotics World Championship in Houston
 
 ### 2/x-x/22 - Space Exploration Educator's Conference (SEEC) at Space Center Houston
-
+![2022SEECvirtualPresentationIntroducing MIMIC LITE](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2022SEECvirtualLITE.jpg)
 
 ## 2021
 
