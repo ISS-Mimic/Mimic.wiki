@@ -24,6 +24,7 @@ Teachers from Mexico and Puerto Rico had the opportunity to build Mini Mimics at
 ### 6/10/23 - ISS MIMIC Docking Party Ribbon Cutting at Freeman Library
 ![Docking Party Treats](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/DockingPartyTreats.jpg)
 ![Docking Party Ribbon Cutting](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/DockingPartyRibbonCutting.jpg)
+![ISS Mimic at Freeman with Plaque](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MIMICatFreemanLibraryWothPlacque.jpg)
 
 ### March 2023 - Mini MIMIC was born. 
 --- shots of early build ---
@@ -76,6 +77,7 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ## 2020
 
 ### Q&A with the ISS MIMIC Team - RaspPi Article
+![ISS MIMIC Team](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/ISSmimicTeamVideoScreenshot.png)
 [RaspPi Q&A Article](https://www.raspberrypi.com/news/qa-with-nasa-engineers-behind-raspberry-pi-powered-iss-mimic/)
 
 ### 11/2/20 - Estefannie makes our signature video!
