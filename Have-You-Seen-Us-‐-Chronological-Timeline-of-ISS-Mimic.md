@@ -42,7 +42,7 @@ Completely "sold out" Interactive Session where participants built a mini articu
 ### 9/13/22-1/31/23 - Freeman Library Community Build
 ---group photo plus build schedule---
 The local community came together for 11 sessions to build an ISS MIMIC that will live in the lobby of the Freeman Library and stay connected to ISS.
-
+![Community Build Complete](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/FreemanLibraryCommunityBuild.png)
 
 ## 2022
 
