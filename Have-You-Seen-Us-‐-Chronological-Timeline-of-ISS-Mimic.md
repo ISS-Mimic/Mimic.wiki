@@ -72,6 +72,9 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 ## 2020
 
+### Q&A with the ISS MIMIC Team - RaspPi Article
+[RaspPi Q&A Article](https://www.raspberrypi.com/news/qa-with-nasa-engineers-behind-raspberry-pi-powered-iss-mimic/)
+
 ### 11/x/20 - Estefannie makes our signature video!
 
 ### STELLAR Rotary Award Nominee
