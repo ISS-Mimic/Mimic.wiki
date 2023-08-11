@@ -40,9 +40,9 @@ This is a 1/200th scale articulating model of ISS (half the size of MIMIC) that 
 Completely "sold out" Interactive Session where participants built a mini articulating solar array and received a kit to take home.  Collaborated with xxx and Freeman Library.
 
 ### 9/13/22-1/31/23 - Freeman Library Community Build
----group photo plus build schedule---
+![Community Build Complete](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/FreemanLibraryCommunityBuild.png) ![Community Build Schedule](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/FreemanLibraryCommunityBuildSchedule.png)
 The local community came together for 11 sessions to build an ISS MIMIC that will live in the lobby of the Freeman Library and stay connected to ISS.
-![Community Build Complete](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/FreemanLibraryCommunityBuild.png)
+
 
 ## 2022
 
