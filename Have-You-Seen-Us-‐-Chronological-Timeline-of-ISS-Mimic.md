@@ -38,6 +38,7 @@ This is a 1/200th scale articulating model of ISS (half the size of MIMIC) that 
 ![FIRST Robotics World Championships 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/FIRSTrobotics2023.jpg)
 
 ### 3/x-x/23 - Moon2Mars Festival at Space Center Houston
+![Moon2Mars Festival 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Moon2Mars2023.jpg)
 
 ### 2/x-x/23 - Space Exploration Educator's Conference (SEEC) at Space Center Houston
 
@@ -57,7 +58,10 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 ![Comicpalooza 2022 Booth](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Comicpalooza2022Booth.jpg)
 ![Comicpalooza 2022](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Comicpalooza2023.jpg)
+
 ### 6/9-11/22 - Moon2Mars Festival 2022 at Space Center Houston
+![Moon2Mars 2022 Booth](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Moon2MArs2022Booth.jpg)
+![Moon2MArs Festival 2022](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Moon2MarsFest2022.jpg)
 
 ### 4/x-x/22 - FIRST Robotics World Championship in Houston
 
