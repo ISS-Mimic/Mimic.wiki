@@ -7,7 +7,7 @@ Video link coming soon
 
 ### 7/31-8/3 - ISSRDC (International Space Station Research and Development Conference) hosted by ISS National Lab in Seattle
 ![ISS Mimic at ISSRDC 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/ISSmimicISSRDC.jpg)
-The conference is held annually by ISS National Lab.  We made lots of new xxx.
+The conference is held annually by ISS National Lab.  We made lots of new contacts and friends.
 
 ### 7/x/23 - Awarded ISS Mimic grant from ISS National Lab
 
