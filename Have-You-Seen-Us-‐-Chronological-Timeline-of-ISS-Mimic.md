@@ -40,7 +40,7 @@ This is a 1/200th scale articulating model of ISS (half the size of MIMIC) that 
 ### 3/x-x/23 - Moon2Mars Festival at Space Center Houston
 ![Moon2Mars Festival 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Moon2Mars2023.jpg)
 
-### 2/x-x/23 - Space Exploration Educator's Conference (SEEC) at Space Center Houston
+### 2/9-10/23 - Space Exploration Educator's Conference (SEEC) at Space Center Houston
 ![SEEC 2023 Day 1 Class](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2023Day1Class.jpg)
 ![SEEC 2023 Day 2 Cafeteria](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2023Day2Cafeteria.jpg)
 Completely "sold out" Interactive Session where participants built a mini articulating solar array and received a kit to take home.  Collaborated with xxx and Freeman Library.
@@ -73,6 +73,7 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ## 2021
 
 ### 11/18/21 - Seabrook Middle School STEM Night
+![Spartan STEM Night at Seabrook Intermediate](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SpartanSTEMnightSeabrookIntermediate2021.jpg)
 
 ### SEEC 2021???
 
