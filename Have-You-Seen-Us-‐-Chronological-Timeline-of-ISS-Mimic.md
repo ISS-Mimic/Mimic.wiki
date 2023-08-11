@@ -1,6 +1,7 @@
 ## 2023
 
 ### 8/3/23 - Visited Joel Telling (3D Printing Nerd)'s YouTube studio! 
+![ISS MIMIC in YouTuber 3D Printing Nerd (Joel Telling) Studio](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/JoelTelling3DprintingNerdStudio.png)
 
 Video link coming soon
 
