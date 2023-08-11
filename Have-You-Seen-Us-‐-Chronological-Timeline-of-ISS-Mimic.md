@@ -66,6 +66,10 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 ### SEEC 2021???
 
+### 1/25/21 - We made the Raspberry Pi blog!!!
+
+[RaspPi Article](https://www.raspberrypi.com/news/meet-team-behind-the-mini-raspberry-pi-powered-iss/)
+
 ## 2020
 
 ### 11/x/20 - Estefannie makes our signature video!
