@@ -70,6 +70,8 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 
 ### 11/x/20 - Estefannie makes our signature video!
 
+### STELLAR Rotary Award Nominee
+
 ### x/x/20 - PIRB Build
 
 ### 1/29/20 - STEM Club at Clear Lake High School
