@@ -51,8 +51,9 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ### 11/x/22 - Makerspace Night at Brookside Intermediate in Seabrook
 
 ### 7/15-17/22 - Comicpalooza in Houston
-![Comicpalooza 2022 Booth](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Comicpalooza2022Booth.jpg)
 
+![Comicpalooza 2022 Booth](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Comicpalooza2022Booth.jpg)
+![Comicpalooza 2022](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Comicpalooza2023.jpg)
 ### 6/9-11/22 - Moon2Mars Festival 2022 at Space Center Houston
 
 ### 4/x-x/22 - FIRST Robotics World Championship in Houston
