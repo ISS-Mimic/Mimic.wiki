@@ -57,7 +57,7 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 ### 7/15-17/22 - Comicpalooza in Houston
 
 ![Comicpalooza 2022 Booth](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Comicpalooza2022Booth.jpg)
-![Comicpalooza 2022](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Comicpalooza2023.jpg)
+![SEEC 2022](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2022.jpg)
 
 ### 6/9-11/22 - Moon2Mars Festival 2022 at Space Center Houston
 ![Moon2Mars 2022 Booth](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Moon2MArs2022Booth.jpg)
