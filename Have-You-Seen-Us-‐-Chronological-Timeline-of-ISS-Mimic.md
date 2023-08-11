@@ -34,6 +34,7 @@ This is a 1/200th scale articulating model of ISS (half the size of MIMIC) that 
 ### 3/x/23 - Makerspace Night at Brookside Intermediate
 
 ### 4/x-x/23 - FIRST Robotics World Championship in Houston
+![FIRST Robotics World Championships 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/FIRSTrobotics2023.jpg)
 
 ### 3/x-x/23 - Moon2Mars Festival at Space Center Houston
 
@@ -78,7 +79,7 @@ The local community came together for 11 sessions to build an ISS MIMIC that wil
 [RaspPi Q&A Article](https://www.raspberrypi.com/news/qa-with-nasa-engineers-behind-raspberry-pi-powered-iss-mimic/)
 
 ### 11/2/20 - Estefannie makes our signature video!
-
+![ISS Mimic Video Screenshot](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/EstefannieVideoMIMICscreenshot.jpg)
 YouTube Link: [ISS Mimic video by Estefannie](https://www.youtube.com/embed/W9iZBjzOEEQ)
 
 ### RaspberryPi Article Introducing ISS MIMIC
@@ -103,6 +104,7 @@ YouTube Link: [ISS Mimic video by Estefannie](https://www.youtube.com/embed/W9iZ
 ![ISS Mimic at Comicpalooza 2019](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2019ComicpaloozaCloseup.jpg)
 
 ### 4/2x/-2x/29 - FIRST Robotics World Championships in Houston
+![Early MIMIC at FIRST Robotics](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/FIRSTroboticsEarlyMIMIC.png)
 
 ### 4/15/19 - Summer of STEM Presentation at Space Center Houston
 ![Summer of STEM at Space Center Houston](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SCH%20SummerOfSTEM.jpg)
