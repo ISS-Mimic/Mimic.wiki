@@ -1,5 +1,3 @@
-This is our total Bill of Materials - we try to keep it up to date but let us know if anything if out of stock or links are broken. This should be everything you need to build a big ISS mimic (not including tools)
-
 ### Raspberry Pi / Mimic Control Unit
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
@@ -22,7 +20,7 @@ This is our total Bill of Materials - we try to keep it up to date but let us kn
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
 | --- | :--: | :--: | :--: | --- | --- | --- |
 | 175 RPM Micro Gear Motor w/Encoder | 10 | $19.99 | $199.9 | [Amazon](https://www.amazon.com/175-RPM-Micro-Gearmotor-Encoder/dp/B0195C9GSU) | Motor for SARJs + BGAs | <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/DCmotor.png" width="200">
-| Motor mount screws | 1 | $10.91 | $10.91 | [McMasterCarr](https://www.mcmaster.com/92010A781/) | Mounts motors in place. M1.6x5mm (really 4mm) flat head hex screw (100 pack). Total of 20 screws required. | <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/mmc_screw.png" width="200">
+| Motor mount screws | 1 | $9.54 | $9.54 | [McMasterCarr](https://www.mcmaster.com/92010A779/) | Mounts motors in place. M1.6x4mm flat head hex screw (100 pack). Total of 20 screws required. | <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/mmc_screw.png" width="200">
 | Couplers to Mount Solar Arrays on the motors | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/Befenybay-Connector-Copper-Flexible-Coupling/dp/B07VFFJBVH/) | (8 Pcs) 3mm to 3mm Brass Connector Copper | <img src="https://images-na.ssl-images-amazon.com/images/I/71Gfh5ie8ML._AC_SX679_.jpg" width="200">
 | Replacement Set Screws for Solar Array Couplers | 1 | $3.5 | $3.5 | [McMaster](https://www.mcmaster.com/92605A100/) | M3 x 6mm Long Stainless Steel Flat-Tip Set Screw (Pkg of 25) | <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/mmc_setscrew.png" width="200">
 | Pinion Gear to work with printed SARJ Ring | 2 | $9.7 | $19.4 | [Amazon](https://www.amazon.com/Traxxas-3942X-Hardened-12-Tooth-Pinion/dp/B078KFCN72) | Traxxas 3942X 12-T Pinion Gear, 32P | <img src="https://m.media-amazon.com/images/I/41lWRhK7rWS._AC_SL1400_.jpg" width="200">
@@ -40,7 +38,7 @@ This is our total Bill of Materials - we try to keep it up to date but let us kn
 
 |  **Subtotal** | 
 | :---: |
-| $645.8 | 
+| $644.43 | 
 
 ### Modelling (3D Printing/Module Connections/Aesthetics)
 |  **Part** | **Quantity** | **Cost Per Unit** | **Total Cost** | **URL** | **Notes** | **Image** |
@@ -172,6 +170,18 @@ DIY Assembled PCBs Cost Purchased from JLCPCB (assuming HDMI connectors from Dig
 
 |  **Total w/ DIY PCBs** | **Total w/ Professionally Assembled PCBs** |**Notes** |
 | :---: | :---: | :---: |
-| $1527.12 | $1479.89 | Not including taxes or shipping in most cases
+| $1525.75 | $1478.52 | Not including taxes or shipping in most cases
 
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. You can get this cost down by removing the optional components, and skipping out on the PCBs (just get the wires where they need to go)
+
+### Required Tools
+3D Printer
+Small Phillips Head Screw Driver
+Soldering Iron (if assembling boards)
+
+### Useful Tools
+Deburring Tool for cleaning up 3d prints
+Drill bits for opening up plastic holes
+Multimeter for debugging
+Paint Pens / Airbrush for aesthetics
+Caffeine
