@@ -62,7 +62,31 @@ A basic overview of the wiring connections is shown below:
 
 ![Mimic Wiring Model](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/Mimic_Wiring.png)
 
-# Wire Connection List
+And here is the overall wiring schematic:
+
+![image](https://github.com/ISS-Mimic/Mimic/assets/23327384/8ff5f789-66e7-48b8-987f-9a803e0b24c7)
+
+And here is the Port and Starboard BGA controller wiring diagram (same on each side):
+
+![image](https://github.com/ISS-Mimic/Mimic/assets/23327384/ed8a24f9-4416-4d23-837e-b1a3cab97570)
+
+The diagram shows all the data connections, but if you use the Mimic Shield you only need to install the 8 wires between the Mimic Shield and the Motor Shield (shown at top of diagram), the two wires coming off the Mimic Shield to the Neopixel Controller, and the 4 external cables (two HDMI cables, one micro USB cable to the Metro M0, power cable to the Motor Shield)
+
+The SARJ/TRRJ motor controller is the same and the BGA controllers except no Neopixel/Ground wires and fewer connections to the Motor Shield:
+
+![image](https://github.com/ISS-Mimic/Mimic/assets/23327384/7da397ca-55cb-4b5b-92cd-e147b83bbb46)
+
+At the top of the model and inside the outboard truss, these are the wiring connections for the Port Outboard Truss:
+
+![image](https://github.com/ISS-Mimic/Mimic/assets/23327384/fe8b6263-4f4c-4b89-8530-6ef1692d3061)
+
+And on the Starboard Outboard Truss (no difference between Port and Starboard wiring):
+
+![image](https://github.com/ISS-Mimic/Mimic/assets/23327384/89c9e377-f813-43ad-9fe6-c05ab69077ad)
+
+Here is a [link](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/ISS_Mimic_Wiring_Diagram.pdf) to the wiring diagram.
+
+# Wire Connection List - (rely more on the above diagrams, the following connections may be outdated)
 
 "inner" and "outer" motor pins refer to pin location on the motor shield, inner pins are nearer the center of the board.
 
