@@ -34,9 +34,15 @@ The C&T Screen takes you to an overview of the active antennas.  You can click e
 The Robotics screen shows an overview where you can click into detailed pages for the MT and MBS, SSRMS, and SPDM.  MT/MBS screen shows the current position of the MT and has an animated graphic that moves while it is actually translating!  The SSRMS and SPDM screens show all the joint angles, whether the end effectors have a captive payload, and what base they are operating on.
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ROBO.jpg)
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/MT MBS.jpg)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/MTandMBS.jpg)
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/SSRMS.jpg)
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/SPDM.jpg)
+
+The ECLSS screen provides an overview of basic cabin temps and pressures.  You can click into Water Recovery, Thermal Control, and more coming soon.  On the Water Recovery screen, you can see how full the urine tank is on the WHC, and how much waste water and clean water the crew has.  You can also see the when the water processor is working.  On the thermal screen you can see cooling loop temperatures.
+
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ECLSS.jpg)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/WRM.jpg)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/IATCS.jpg)
 
 An EVA overview screen illustrates where the various airlocks are and you can enter into US or Russian Segment EVA screens.  When an EVA is in progress, the applicable button will flash.  The EVA button on the MIMIC screen also flashes.  US screen of an EVA not in progress is shown below the overview screen.
 
