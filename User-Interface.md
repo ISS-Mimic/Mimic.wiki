@@ -31,13 +31,7 @@ The C&T Screen takes you to an overview of the active antennas.  You can click e
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171605_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171610_800x480_scrot.png)
-
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171615_800x480_scrot.png)
-
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171620_800x480_scrot.png)
-
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171626_800x480_scrot.png)
+An EVA overview screen illustrates where the various airlocks are and you can enter into US or Russian Segment EVA screens.  US screen of an EVA not in progress is shown below.
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171656_800x480_scrot.png)
 
