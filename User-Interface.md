@@ -20,6 +20,10 @@ Another popular screen is the EPS screen.  This leads to a summary of the the so
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171550_800x480_scrot.png)
 
 
+The ISS screen shows the current configuration of ISS and is clickable.  With the addition of LEDs, clicking on a module will light up that module on the model.  It also supports a simple PCB version of the module stack (what we call all the modules put together).
+
+![Screen](ttps://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ISS.jpg)
+![Screen](ttps://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ISSwithLab.jpg)
 
 The C&T Screen takes you to an overview of the active antennas.  You can click each antenna for data for each type: SGANT, Ku-Band, and UHF.
 
@@ -27,11 +31,7 @@ The C&T Screen takes you to an overview of the active antennas.  You can click e
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/Ku-Band.jpg)
 
-
-
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171605_800x480_scrot.png)
-
-An EVA overview screen illustrates where the various airlocks are and you can enter into US or Russian Segment EVA screens.  US screen of an EVA not in progress is shown below.
+An EVA overview screen illustrates where the various airlocks are and you can enter into US or Russian Segment EVA screens.  When an EVA is in progress, the applicable button will flash.  The EVA button on the MIMIC screen also flashes.  US screen of an EVA not in progress is shown below the overview screen.
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171656_800x480_scrot.png)
 
