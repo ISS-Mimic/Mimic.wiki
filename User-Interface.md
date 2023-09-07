@@ -7,7 +7,7 @@ The program is intended to provide useful insights into the ISS activities, even
 
 ![Mimic Program Main Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/MainScreen.jpg)
 
-This is the main screen for the Mimic Program. There are six buttons: Control, Light I Up (future LED control), Mimic, Simulate Orbit, Settings, and Exit.
+This is the main screen for the Mimic Program. There are six buttons: Control, Light It Up (future LED control), Mimic, Simulate Orbit, Settings, and Exit.
 
 <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/MIMIC.jpg">
 
