@@ -7,11 +7,17 @@ The program is intended to provide useful insights into the ISS activities, even
 
 ![Mimic Program Main Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/MainScreen.jpg)
 
-This is the main screen for the Mimic Program. There are six buttons: Control, Light It Up (future LED control), Mimic, Simulate Orbit, Settings, and Exit.
+This is the main screen for the Mimic Program. There are six buttons: Control, Light It Up (future LED control), Mimic, Simulate Orbit, Settings, and Exit.  Clicking the MIMIC button gives you the MIMIC screen which allows you to start the telemetry and transmit the data to the model.  You may also select sub screens with more detailed info on them.
 
 <img src="https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/MIMIC.jpg">
 
+One of the most popular is the Orbit screen where you can see the current orbit and position of ISS.
+
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/OrbitScreen.jpg)
+
+Another popular screen is the EPS screen.  This leads to a summary of the the solar arrays and SARJ angles.  You can watch the solar arrays soaking up the sun and charging (bright colors) or discharging (muted/shadowed colors).  You can also tell if we are in day or night by a bright or shadowed Sun up top.
+
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/CandT.jpg)
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/CandT.jpg)
 
