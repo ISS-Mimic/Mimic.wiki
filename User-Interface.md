@@ -13,7 +13,7 @@ This is the main screen for the Mimic Program. There are five buttons: Control, 
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171544_800x480_scrot.png)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171550_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/OrbitScreen.jpg)
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171600_800x480_scrot.png)
 
