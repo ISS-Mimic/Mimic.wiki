@@ -5,7 +5,7 @@ The program is intended to provide useful insights into the ISS activities, even
 
 ## Mimic Program Main Screen
 
-![Mimic Program Main Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171513_800x480_scrot.png)
+![Mimic Program Main Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/MainScreen.jpg)
 
 This is the main screen for the Mimic Program. There are five buttons: Control, Mimic, Settings, Simulate Orbit, and Exit.
 
