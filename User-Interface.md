@@ -25,11 +25,18 @@ The ISS screen shows the current configuration of ISS and is clickable.  With th
 ![Screen](ttps://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ISS.jpg)
 ![Screen](ttps://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ISSwithLab.jpg)
 
-The C&T Screen takes you to an overview of the active antennas.  You can click each antenna for data for each type: SGANT, Ku-Band, and UHF.
+The C&T Screen takes you to an overview of the active antennas.  You can click each antenna for data for each type: SGANT, Ku-Band, and UHF.  The SGANT is the very antenna that send us our live data!
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/CandT.jpg)
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/Ku-Band.jpg)
+
+The Robotics screen shows an overview where you can click into detailed pages for the MT and MBS, SSRMS, and SPDM.  MT/MBS screen shows the current position of the MT and has an animated graphic that moves while it is actually translating!  The SSRMS and SPDM screens show all the joint angles, whether the end effectors have a captive payload, and what base they are operating on.
+
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ROBO.jpg)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/MTandMBS.jpg)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/SSRMS.jpg)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/SPDM.jpg)
 
 An EVA overview screen illustrates where the various airlocks are and you can enter into US or Russian Segment EVA screens.  When an EVA is in progress, the applicable button will flash.  The EVA button on the MIMIC screen also flashes.  US screen of an EVA not in progress is shown below the overview screen.
 
