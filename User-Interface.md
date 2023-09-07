@@ -25,7 +25,7 @@ The C&T Screen takes you to an overview of the active antennas.  You can click e
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/CandT.jpg)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171600_800x480_scrot.png)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/Ku-Band.jpg)
 
 
 
