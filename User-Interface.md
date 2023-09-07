@@ -22,8 +22,8 @@ Another popular screen is the EPS screen.  This leads to a summary of the the so
 
 The ISS screen shows the current configuration of ISS and is clickable.  With the addition of LEDs, clicking on a module will light up that module on the model.  It also supports a simple PCB version of the module stack (what we call all the modules put together).
 
-![Screen](ttps://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ISS.jpg)
-![Screen](ttps://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ISSwithLab.jpg)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ISS.jpg)
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/ISSwithLab.jpg)
 
 The C&T Screen takes you to an overview of the active antennas.  You can click each antenna for data for each type: SGANT, Ku-Band, and UHF.  The SGANT is the very antenna that send us our live data!
 
