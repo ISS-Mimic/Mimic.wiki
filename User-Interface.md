@@ -15,11 +15,16 @@ One of the most popular is the Orbit screen where you can see the current orbit 
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/OrbitScreen.jpg)
 
-Another popular screen is the EPS screen.  This leads to a summary of the the solar arrays and SARJ angles.  You can watch the solar arrays soaking up the sun and charging (bright colors) or discharging (muted/shadowed colors).  You can also tell if we are in day or night by a bright or shadowed Sun up top.
+Another popular screen is the EPS screen.  This leads to a summary of the the solar arrays and SARJ angles.  You can watch the solar arrays soaking up the sun and charging (bright colors) or discharging (muted/shadowed colors).  You can also tell if we are in day or night by a bright or shadowed Sun up top. (night image shown here)
+
+![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171550_800x480_scrot.png)
+
+
+
+The C&T Screen takes you to an overview of the active antennas.  You can click each antenna for data for each type: SGANT, Ku-Band, and UHF.
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/CandT.jpg)
 
-![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/CandT.jpg)
 
 ![Screen](https://github.com/ISS-Mimic/Mimic/blob/main/Pi/ProgramImages/2020-02-04-171600_800x480_scrot.png)
 
