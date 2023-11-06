@@ -12,7 +12,7 @@ Other hardware than listed below may be used, but only the following hardware is
 ## Software (this tutorial covers installing all of this, and it takes about half an hour ish)
 * Python 3.9 (installed on Raspbian by default)
 * Various python libraries
-* Kivy (Python graphical library)
+* Kivy 2.1 (Python graphical library)
 
 # Option 1 - Setup the project from scratch using our setup script (easiest method) or manually entering commands
 
@@ -35,7 +35,7 @@ The setup commands are all done from a terminal. Once you have powered on the pi
 **If you want to use our script, first clone the repo, then enter the Mimic directory and simply run the setup.py script. If the setup fails, you can try re-running the script or manually running the command that failed"
 
 ```bash
-    git clone https://github.com/ISS-Mimic/Mimic.git/
+    git clone --depth 1 https://github.com/ISS-Mimic/Mimic.git/ 
     cd ~/Mimic
     python setup.py
 ```
