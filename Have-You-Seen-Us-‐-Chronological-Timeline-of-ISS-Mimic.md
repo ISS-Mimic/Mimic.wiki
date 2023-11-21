@@ -1,9 +1,26 @@
 ## 2023
 
+### 11/19/23 - Houston Public Library Star Party
+
+### 11/3/23 - Tech Fest Live at Post Houston
+
+### 10/20-22/23 - Maiker Faire Bay Area in San Francisco
+
+### 10/14/23 - JSC Open House
+picture with JSC Director
+
+### 10/4/23 - Hack-A-Day Chat
+
+### 9/26/23 - Raspberry Pint Talk with UK
+
+### 9/21/23 - UHCL Student Visit to Boeing BAB
+
+### 8/14/23 - Odyssey Academy NASA In-flight Downlink 
+
 ### 8/3/23 - Visited Joel Telling (3D Printing Nerd)'s YouTube studio! 
 ![ISS MIMIC in YouTuber 3D Printing Nerd (Joel Telling) Studio](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/JoelTelling3DprintingNerdStudio.png)
 
-Video link coming soon
+Video link (https://www.youtube.com/watch?v=OSEbtBuCkoE)
 
 ### 7/31-8/3 - ISSRDC (International Space Station Research and Development Conference) hosted by ISS National Lab in Seattle
 ![ISS Mimic at ISSRDC 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/ISSmimicISSRDC.jpg)
@@ -16,6 +33,7 @@ This will fund educators, buy materials, and print parts for less privelaged sch
 ### 7/x/23 - Open Sauce in San Fransisco
 ![Open Sauce 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/OpenSauce.jpg)
 xxxxxxxxxxxx
+Sam's Interview from Open Sauce: https://www.instagram.com/reel/Cv9MDExxxMu/?igshid=NjZiM2M3MzIxNA==
 
 ### 7/12-14/23 - International Aerospace Academy Summer Institute
 
