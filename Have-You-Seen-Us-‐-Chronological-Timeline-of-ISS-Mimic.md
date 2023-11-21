@@ -1,28 +1,28 @@
 ## 2023
 
 ### 11/19/23 - Houston Public Library Star Party
-add
+add words/photo
 
 ### 11/3/23 - Tech Fest Live at Post Houston
-add
+add words/photo
 
 ### 10/20-22/23 - Maiker Faire Bay Area in San Francisco
-add
+add words/photo
 
 ### 10/14/23 - JSC Open House
 picture with JSC Director
 
 ### 10/4/23 - Hack-A-Day Chat
-add
+add words/photo
 
 ### 9/26/23 - Raspberry Pint Talk with UK
-add
+add words/photo
 
 ### 9/21/23 - UHCL Student Visit to Boeing BAB
-add
+add words/photo
 
 ### 8/14/23 - Odyssey Academy NASA In-flight Downlink 
-add
+add words/photo
 
 ### 8/3/23 - Visited Joel Telling (3D Printing Nerd)'s YouTube studio! 
 ![ISS MIMIC in YouTuber 3D Printing Nerd (Joel Telling) Studio](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/JoelTelling3DprintingNerdStudio.png)
