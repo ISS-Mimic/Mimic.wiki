@@ -54,7 +54,7 @@ And here is the full diagram of rotating stuff and their angle conventions
 
 ![](https://github.com/ISS-Mimic/Mimic/blob/main/Wiki/Images/ISS_Angles.png)
 
-Okay now that you are an expect on the solar array naming IDs you should know that we will use those IDs a lot. They will refer not only to the solar array but also the motor (BGA) that drives the array and the IEA board (circuit board that the motor connects to). 
+Okay now that you are an expert on the solar array naming IDs you should know that we will use those IDs a lot. They will refer not only to the solar array but also the motor (BGA) that drives the array and the IEA board (circuit board that the motor connects to). 
 
 A basic overview of the wiring connections is shown below:
 
