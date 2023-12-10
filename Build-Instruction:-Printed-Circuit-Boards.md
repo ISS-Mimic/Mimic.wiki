@@ -14,4 +14,3 @@ The three custom PCBs we use are:
 
 3. HDMI Shield
 
-Our project is sponsored by [PCBWay](https://www.pcbway.com/) and we highly recommend them as our primary choice PCB manufacturer. They provide excellent PCBs and rapid production. Our PCBs are also listed on their website for quick purchase.
