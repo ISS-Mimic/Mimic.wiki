@@ -1,5 +1,5 @@
   * [Mimic Project Introduction](./Mimic-Project-Introduction)
-  * [Have You Seen Us... Chronological Timeline of ISS MIMIC](./Have-You-Seen-Us...-Chronological-Timeline-of-ISS-MIMIC)
+  * [Have You Seen Us... Chronological Timeline of ISS MIMIC](./Have-You-Seen-Us-%E2%80%90-Chronological-Timeline-of-ISS-Mimic)
   * [International Space Station](./International-Space-Station)
   * [ISS Telemetry](./ISS-Telemetry)
   * [Build Instruction](./Build-Instruction)
