@@ -1,6 +1,14 @@
+## 2024
+
+### 2/8-9/24 - Space Exploration Educator Conference 2024
+add words/photo
+
 ## 2023
 
 ### 11/19/23 - Houston Public Library Star Party
+add words/photo
+
+### 11/8/23 - National STEM Day at Space Center Houston
 add words/photo
 
 ### 11/3/23 - Tech Fest Live at Post Houston
