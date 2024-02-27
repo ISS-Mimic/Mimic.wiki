@@ -4,13 +4,13 @@
 ![South Africa Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfrica.jpg)
 ![South Africa Students](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfricaStudents.jpg)
 
-### 2/14/24 - EIGHT minis have left the country!  2 to Mexico, 1 to Columbia, 3 to Brazil, 1 to Canada, and 1 to South Africa (8,600 miles away)!
+### 2/14/24 - EIGHT Mini Mimic kits have left the country!  2 to Mexico, 1 to Columbia, 3 to Brazil, 1 to Canada, and 1 to South Africa (8,600 miles away)!
 
 ### 2/8-9/24 - Space Exploration Educator Conference 2024
 Amy presented two Mini MIMIC sessions at SEEC this year - one was in Spanish!
 ![Mini Mimic Session at SEEC 2024 at Space Center Houston](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024Session.jpg)
 And our own Amy Medina won the Cheri Brinley Educator of the Year Award!
-![Amy Medina wins Cheri Brinley Educator of the Year Award](hhttps://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024AmyAward.jpg)
+![Amy Medina wins Cheri Brinley Educator of the Year Award](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024AmyAward.jpg)
 
 ## 2023
 
