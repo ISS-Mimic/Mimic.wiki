@@ -1,7 +1,10 @@
 ## 2024
 
 ### 2/8-9/24 - Space Exploration Educator Conference 2024
-add words/photo
+Amy presented a Mini MIMIC session and EIGHT minis have left the country!  2 to Mexico, 1 to Columbia, 3 to Brazil, 1 to Canada, and 1 to South Africa (8,600 miles away)!
+
+And our own Amy Medina won the Cheri Brinley Educator of the Year Award!
+both photos here
 
 ## 2023
 
