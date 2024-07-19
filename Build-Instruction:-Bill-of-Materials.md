@@ -175,13 +175,13 @@ DIY Assembled PCBs Cost Purchased from JLCPCB (assuming HDMI connectors from Dig
 One of the main project goals is to drive down the cost. Of course, there is nothing special about an extruded aluminum frame and you could use something cheaper to support the model. You can get this cost down by removing the optional components, and skipping out on the PCBs (just get the wires where they need to go)
 
 ### Required Tools
-3D Printer
-Small Phillips Head Screw Driver
-Soldering Iron (if assembling boards)
+- 3D Printer
+- Small Phillips Head Screw Driver
+- Soldering Iron (if assembling boards)
 
 ### Useful Tools
-Deburring Tool for cleaning up 3d prints
-Drill bits for opening up plastic holes
-Multimeter for debugging
-Paint Pens / Airbrush for aesthetics
-Caffeine
+- Deburring Tool for cleaning up 3d prints
+- Drill bits for opening up plastic holes
+- Multimeter for debugging
+- Paint Pens / Airbrush for aesthetics
+- Caffeine
