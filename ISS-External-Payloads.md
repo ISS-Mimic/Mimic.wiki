@@ -48,6 +48,15 @@
 | S3 Truss | ELC-4 | FRAM-5 | ExamplePayload1 | ORU | This payload performs research on microgravity effects. |
 | S3 Truss | ELC-4 | Direct Mount | HRSR | ORU | Spare HRS Radiator |
 
+## ESP-1
+| **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
+|--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
+| US Lab | ELC-1 | FRAM-1 | ExamplePayload1 | ORU | This payload performs research on microgravity effects. |
+| US Lab | ELC-1 | FRAM-2 | ExamplePayload1 | ORU | This payload performs research on microgravity effects. |
+
+
+
+
 
 
 *Feel free to edit this table as new payloads are added or descriptions are updated.*
