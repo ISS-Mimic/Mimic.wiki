@@ -51,9 +51,20 @@
 ## ESP-1
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
-| US Lab | ELC-1 | FRAM-1 | ExamplePayload1 | ORU | This payload performs research on microgravity effects. |
-| US Lab | ELC-1 | FRAM-2 | ExamplePayload1 | ORU | This payload performs research on microgravity effects. |
+| US Lab | ESP-1 | FRAM-1 | Failed PFCS "Leaky" | ORU | Forward FRAM, Failed Pump Flow Control System |
+| US Lab | ESP-1 | FRAM-2 | Spare DCSU | ORU | Aft FRAM, Spare Direct Current Switching Unit |
 
+## ESP-2
+| **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
+|--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
+| US Lab | ESP-2 | FRAM-1 | Failed PFCS "Leaky" | ORU | Forward FRAM, Failed Pump Flow Control System |
+| US Lab | ESP-2 | FRAM-2 | Spare DCSU | ORU | Aft FRAM, Spare Direct Current Switching Unit |
+
+## ESP-3
+| **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
+|--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
+| US Lab | ESP-1 | FRAM-1 | Failed PFCS "Leaky" | ORU | Forward FRAM, Failed Pump Flow Control System |
+| US Lab | ESP-1 | FRAM-2 | Spare DCSU | ORU | Aft FRAM, Spare Direct Current Switching Unit |
 
 
 
