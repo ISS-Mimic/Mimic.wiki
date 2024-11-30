@@ -57,8 +57,8 @@
 ## ESP-2
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
-| US Lab | ESP-2 | FRAM-1 | Failed PFCS "Leaky" | ORU | Forward FRAM, Failed Pump Flow Control System |
-| US Lab | ESP-2 | FRAM-2 | Spare DCSU | ORU | Aft FRAM, Spare Direct Current Switching Unit |
+| US Airlock | ESP-2 | FRAM-1 | Failed PFCS "Leaky" | ORU | Forward FRAM, Failed Pump Flow Control System |
+| US Airlock | ESP-2 | FRAM-2 | Spare DCSU | ORU | Aft FRAM, Spare Direct Current Switching Unit |
 
 ## ESP-3
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
