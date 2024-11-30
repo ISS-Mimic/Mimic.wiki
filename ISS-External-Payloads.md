@@ -63,8 +63,8 @@
 ## ESP-3
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
-| US Lab | ESP-1 | FRAM-1 | Failed PFCS "Leaky" | ORU | Forward FRAM, Failed Pump Flow Control System |
-| US Lab | ESP-1 | FRAM-2 | Spare DCSU | ORU | Aft FRAM, Spare Direct Current Switching Unit |
+| S3 Truss | ESP-3 | FRAM-1 | Example | ORU | Example |
+| S3 Truss | ESP-3 | FRAM-2 | Example | ORU | Example |
 
 
 
