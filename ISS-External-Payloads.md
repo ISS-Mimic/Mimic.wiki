@@ -76,6 +76,18 @@
 | S3 Truss | ESP-3 | FRAM-5 | SGANT | ORU | Spare Space to Ground Antenna Assembly (Ku-Band Antenna) |
 | S3 Truss | ESP-3 | FRAM-6 | Empty BCDU FSE | ORU | Flight Support Equipment from used Battery Charge/Discharge Unit |
 
+## P6 Long Spacer
+| **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
+|--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
+| P6 Truss | Long Spacer | Site 1 | PFCS? | ORU | Spare PFCS? |
+| P6 Truss | Long Spacer | Site 2 | PFCS? | ORU | Space PFCS? |
+
+## S6 Long Spacer
+| **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
+|--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
+| S6 Truss | Long Spacer | Site 1 | BCDU? | ORU | Spare BCDU? |
+| S6 Truss | Long Spacer | Site 2 | BCDU? | ORU | Space BCDU? |
+
 ## AMS
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
@@ -92,25 +104,34 @@
 ## Columbus Bartolomeo
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
-| Columbus | Bartolomeo | Site 1A | Example | Payload | Description |
-| Columbus | Bartolomeo | Site 1A | Example | Payload | Description |
-| Columbus | Bartolomeo | Site 1A | Example | Payload | Description |
-| Columbus | Bartolomeo | Site 1A | Example | Payload | Description |
-| Columbus | Bartolomeo | Site 1A | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 1A | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 1B | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 2A | Argus 1-1? | Payload | Description |
+| Columbus | Bartolomeo | Slot 2B | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 3 | m-NLP | Payload | Description |
+| Columbus | Bartolomeo | Slot 4 | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 5A | Argus 2-1? | Payload | Description |
+| Columbus | Bartolomeo | Slot 5B | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 6A | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 6B | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 7 | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 8 | Example | Payload | Description |
 
-1A
-1B
-2A
-2B
-3
-4
-5A
-5B
-6A
-6B
-7
-8
-
-
+## JEM-EF
+| **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
+|--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
+| JEM | EF | EFU-1 | MAXI | Payload | Description |
+| JEM | EF | EFU-2 | STP-H8 | Payload | Site Empty |
+| JEM | EF | EFU-3 | OCO-3 | Payload | Description |
+| JEM | EF | EFU-4 | NREP+ASTRID | Payload | Description |
+| JEM | EF | EFU-5 | EFU Adapter+SeCRETS | Payload | Description |
+| JEM | EF | EFU-6 | GEDI | Payload | Description |
+| JEM | EF | EFU-7 | STP-H9 | Payload | Description |
+| JEM | EF | EFU-8 | HISUI | Payload | Description |
+| JEM | EF | EFU-9 | CALET | Payload | Description |
+| JEM | EF | EFU-10 | ECOSTRESS | Payload | Description |
+| JEM | EF | EFU-11 | i-SEEP 2 | Payload | Description |
+| JEM | EF | EFU-12 | Empty | Payload | Description |
+| JEM JLP | EF | EFU-13 | CREAM | Payload | Description |
 
 *Feel free to edit this table as new payloads are added or descriptions are updated.*
