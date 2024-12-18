@@ -109,7 +109,7 @@
 | Columbus | Bartolomeo | Slot 2A | Argus 1-1? | Payload | Description |
 | Columbus | Bartolomeo | Slot 2B | Example | Payload | Description |
 | Columbus | Bartolomeo | Slot 3 | m-NLP | Payload | Description |
-| Columbus | Bartolomeo | Slot 4 | Example | Payload | Description |
+| Columbus | Bartolomeo | Slot 4 | EMA | Payload | Euro Material Ageing |
 | Columbus | Bartolomeo | Slot 5A | Argus 2-1? | Payload | Description |
 | Columbus | Bartolomeo | Slot 5B | Example | Payload | Description |
 | Columbus | Bartolomeo | Slot 6A | Example | Payload | Description |
