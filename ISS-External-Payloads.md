@@ -106,12 +106,12 @@
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
 | Columbus | Bartolomeo | Slot 1A | Payload | Example | Description |
 | Columbus | Bartolomeo | Slot 1B | Payload | Example | Description |
-| Columbus | Bartolomeo | Slot 2A | Payload | Argus 1-1? | Description |
-| Columbus | Bartolomeo | Slot 2B | Payload | Argus 1-1? | Description |
+| Columbus | Bartolomeo | Slot 2A | Payload | Argus 1-1 | Description |
+| Columbus | Bartolomeo | Slot 2B | Payload | Argus 1-1 | Description |
 | Columbus | Bartolomeo | Slot 3 | Payload | m-NLP | Description |
 | Columbus | Bartolomeo | Slot 4 | Payload | EMA | Euro Material Ageing |
-| Columbus | Bartolomeo | Slot 5A | Payload | Argus 2-1?| Description |
-| Columbus | Bartolomeo | Slot 5B | Payload | Example | Description |
+| Columbus | Bartolomeo | Slot 5A | Payload | Argus 2-1 | Description |
+| Columbus | Bartolomeo | Slot 5B | Payload | Argus 2-1 | Description |
 | Columbus | Bartolomeo | Slot 6A | Payload | Example | Description |
 | Columbus | Bartolomeo | Slot 6B | Payload | Example | Description |
 | Columbus | Bartolomeo | Slot 7 | Payload | Example | Description |
@@ -120,18 +120,18 @@
 ## JEM-EF
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
-| JEM | EF | EFU-1 | MAXI | Payload | Description |
-| JEM | EF | EFU-2 | STP-H8 | Payload | Site Empty |
-| JEM | EF | EFU-3 | OCO-3 | Payload | Description |
-| JEM | EF | EFU-4 | NREP+ASTRID | Payload | Description |
-| JEM | EF | EFU-5 | EFU Adapter+SeCRETS | Payload | Description |
-| JEM | EF | EFU-6 | GEDI | Payload | Description |
-| JEM | EF | EFU-7 | STP-H9 | Payload | Description |
-| JEM | EF | EFU-8 | HISUI | Payload | Description |
-| JEM | EF | EFU-9 | CALET | Payload | Description |
-| JEM | EF | EFU-10 | ECOSTRESS | Payload | Description |
-| JEM | EF | EFU-11 | i-SEEP 2 | Payload | Description |
-| JEM | EF | EFU-12 | Empty | Payload | Description |
-| JEM JLP | EF | EFU-13 | CREAM | Payload | Description |
+| JEM | EF | EFU-1 | Payload | MAXI | Description |
+| JEM | EF | EFU-2 | Payload | STP-H8 | Site Empty |
+| JEM | EF | EFU-3 | Payload | OCO-3 | Description |
+| JEM | EF | EFU-4 | Payload | NREP+ASTRID | Description |
+| JEM | EF | EFU-5 | Payload | EFU Adapter+SeCRETS | Description |
+| JEM | EF | EFU-6 | Payload | GEDI | Description |
+| JEM | EF | EFU-7 | Payload | STP-H9 | Description |
+| JEM | EF | EFU-8 | Payload | HISUI | Description |
+| JEM | EF | EFU-9 | Payload | CALET | Description |
+| JEM | EF | EFU-10 | Payload | ECOSTRESS | Description |
+| JEM | EF | EFU-11 | Payload | i-SEEP 2 | Description |
+| JEM | EF | EFU-12 | Payload | Empty | Description |
+| JEM JLP | EF | EFU-13 | Payload | CREAM | Description |
 
 *Feel free to edit this table as new payloads are added or descriptions are updated.*
