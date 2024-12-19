@@ -32,7 +32,7 @@ Huge credit to Yellowstone10 who's work enabled us to compile this table, massiv
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
 | P3 Truss | ELC-3 | FRAM-1 | ORU | ExamplePayload1 | This payload performs research on microgravity effects. |
 | P3 Truss | ELC-3 | FRAM-2 | ORU | ExamplePayload1 | This payload performs research on microgravity effects. |
-| P3 Truss | ELC-3 | FRAM-3 | Payload | ExamplePayload1 | This payload performs research on microgravity effects. |
+| P3 Truss | ELC-3 | FRAM-3 | CODEX| ExamplePayload1 | This payload performs research on microgravity effects. |
 | P3 Truss | ELC-3 | FRAM-4 | ORU | ExamplePayload1 | This payload performs research on microgravity effects. |
 | P3 Truss | ELC-3 | FRAM-5 | Payload | ExamplePayload1 | This payload performs research on microgravity effects. |
 | P3 Truss | ELC-3 | FRAM-6 | ORU | ExamplePayload1 | This payload performs research on microgravity effects. |
