@@ -107,12 +107,12 @@ Huge credit to Yellowstone10 who's work enabled us to compile this table, massiv
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
 | Columbus | Bartolomeo | Slot 1A | Payload | Example | Description |
 | Columbus | Bartolomeo | Slot 1B | Payload | Example | Description |
-| Columbus | Bartolomeo | Slot 2A | Payload | Argus 1-1 | Description |
-| Columbus | Bartolomeo | Slot 2B | Payload | Argus 1-1 | Description |
-| Columbus | Bartolomeo | Slot 3 | Payload | m-NLP | Description |
-| Columbus | Bartolomeo | Slot 4 | Payload | EMA | Euro Material Ageing |
-| Columbus | Bartolomeo | Slot 5A | Payload | Argus 2-1 | Description |
-| Columbus | Bartolomeo | Slot 5B | Payload | Argus 2-1 | Description |
+| Columbus | Bartolomeo | Slot 2A | Payload | Argus 1-1 | Multi-payload adapter for the Bartolomeo platform |
+| Columbus | Bartolomeo | Slot 2B | Payload | Argus 1-1 | Multi-payload adapter for the Bartolomeo platform |
+| Columbus | Bartolomeo | Slot 3 | Payload | m-NLP | Multi-Needle Langmuir Probe - measures characteristics of plasma in Earth's ionosphere |
+| Columbus | Bartolomeo | Slot 4 | Payload | EMA | Euro Material Ageing - exposing material samples to space environment |
+| Columbus | Bartolomeo | Slot 5A | Payload | Argus 2-1 | Multi-payload adapter for the Bartolomeo platform |
+| Columbus | Bartolomeo | Slot 5B | Payload | Argus 2-1 | Multi-payload adapter for the Bartolomeo platform |
 | Columbus | Bartolomeo | Slot 6A | Payload | Example | Description |
 | Columbus | Bartolomeo | Slot 6B | Payload | Example | Description |
 | Columbus | Bartolomeo | Slot 7 | Payload | Example | Description |
