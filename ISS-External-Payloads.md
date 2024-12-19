@@ -1,5 +1,6 @@
-# ISS External Payloads
+Huge credit to Yellowstone10 who's work enabled us to compile this table, massive thanks to the original source https://forum.nasaspaceflight.com/index.php?topic=59137.0
 
+# ISS External Payloads
 
 ## ELC-1
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Notes** |
