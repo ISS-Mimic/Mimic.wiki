@@ -131,7 +131,7 @@ Huge credit to Yellowstone10 who's work enabled us to compile this table, massiv
 | JEM | EF | EFU-8 | Payload | HISUI | Hyperspectral Imaging Suite - performs hyperspectral remote sensing/imaging for resource utilization |
 | JEM | EF | EFU-9 | Payload | CALET | Calorimetric Electron Telescope - observes high-energy cosmic ray electrons and gamma rays |
 | JEM | EF | EFU-10 | Payload | ECOSTRESS | Ecosystem Spaceborne Thermal Radiator Experiment on Space Satin - measures temperature of plants to understand plant stress |
-| JEM | EF | EFU-11 | Payload | i-SEEP 2 | Description |
+| JEM | EF | EFU-11 | Payload | i-SEEP 2 | IVA-replaceable Small Exposed Experiment Platform - hardware adapter that interfaces between the EF and exposed payloads (through Kibo’s airlock allowing for more frequent installation and return of experimental devices) |
 | JEM | EF | EFU-12 | Payload | Empty | Description |
 | JEM JLP | EF | EFU-13 | Payload | CREAM | Cosmic Ray Energetics and Mass - Detect high-energy cosmic ray particles |
 
