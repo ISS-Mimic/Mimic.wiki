@@ -97,7 +97,7 @@ Huge credit to Yellowstone10 who's work enabled us to compile this table, massiv
 ## Columbus External Payload Facility
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
-| Columbus | EPF | SOZ | Payload | STP-H7 | Description |
+| Columbus | EPF | SOZ | Payload | STP-H7 | Space Test Program - Houston 7 |
 | Columbus | EPF | SOX | Payload | Empty | Site Empty |
 | Columbus | EPF | SDX | Payload | ASIM | Description |
 | Columbus | EPF | SDN | Payload | Empty | Description |
@@ -122,17 +122,17 @@ Huge credit to Yellowstone10 who's work enabled us to compile this table, massiv
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
 | JEM | EF | EFU-1 | Payload | MAXI | Description |
-| JEM | EF | EFU-2 | Payload | STP-H8 | Site Empty |
-| JEM | EF | EFU-3 | Payload | OCO-3 | Description |
-| JEM | EF | EFU-4 | Payload | NREP+ASTRID | Description |
+| JEM | EF | EFU-2 | Payload | STP-H8 | Space Test Program - Houston 8 |
+| JEM | EF | EFU-3 | Payload | OCO-3 | Orbiting Carbon Observatory 3 - measures distribution of carbon dioxide in Earth's atmosphere |
+| JEM | EF | EFU-4 | Payload | NREP+ASTRID | NanoRacks External Platform and xxx |
 | JEM | EF | EFU-5 | Payload | EFU Adapter+SeCRETS | Description |
-| JEM | EF | EFU-6 | Payload | GEDI | Description |
-| JEM | EF | EFU-7 | Payload | STP-H9 | Description |
+| JEM | EF | EFU-6 | Payload | GEDI | Global Ecosystem Dynamics Investigation - performs LIDAR measurements of the vertical distribution of vegetation in forests |
+| JEM | EF | EFU-7 | Payload | STP-H9 | Space Test Program - Houston 9 |
 | JEM | EF | EFU-8 | Payload | HISUI | Description |
-| JEM | EF | EFU-9 | Payload | CALET | Description |
-| JEM | EF | EFU-10 | Payload | ECOSTRESS | Description |
+| JEM | EF | EFU-9 | Payload | CALET | Calorimetric Electron Telescope - observes high-energy cosmic ray electrons and gamma rays |
+| JEM | EF | EFU-10 | Payload | ECOSTRESS | Ecosystem Spaceborne Thermal Radiator Experiment on Space Satin - measures temperature of plants to understand plant stress |
 | JEM | EF | EFU-11 | Payload | i-SEEP 2 | Description |
 | JEM | EF | EFU-12 | Payload | Empty | Description |
-| JEM JLP | EF | EFU-13 | Payload | CREAM | Description |
+| JEM JLP | EF | EFU-13 | Payload | CREAM | Cosmic Ray Energetics and Mass - Detect high-energy cosmic ray particles |
 
 *Feel free to edit this table as new payloads are added or descriptions are updated.*
