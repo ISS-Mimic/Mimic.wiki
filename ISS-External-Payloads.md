@@ -121,11 +121,11 @@ Huge credit to Yellowstone10 who's work enabled us to compile this table, massiv
 ## JEM-EF
 | **ISS Element** | **Location** |**Site** | **Payload or ORU** | **Payload Name**     | **Description** |
 |--------------|----------------------|---------|--------------------|----------------------|------------------------------------|
-| JEM | EF | EFU-1 | Payload | MAXI | Description |
+| JEM | EF | EFU-1 | Payload | MAXI | Monitor of All-Sky X-Ray Image - x-ray telescope with slit cameras to measure the entire sky |
 | JEM | EF | EFU-2 | Payload | STP-H8 | Space Test Program - Houston 8 |
 | JEM | EF | EFU-3 | Payload | OCO-3 | Orbiting Carbon Observatory 3 - measures distribution of carbon dioxide in Earth's atmosphere |
-| JEM | EF | EFU-4 | Payload | NREP+ASTRID | NanoRacks External Platform and xxx |
-| JEM | EF | EFU-5 | Payload | EFU Adapter+SeCRETS | Description |
+| JEM | EF | EFU-4 | Payload | NREP+ASTRID+OPTICA+ENCORE | NanoRacks External Platform with Advanced STARCS Technology for Resilience ISS Demonstration and Onboard Programmable Technology for Image Compression and Analysis and Evaluation of NewSpace Component Operation in a Relevant Environment |
+| JEM | EF | EFU-5 | Payload | EFU Adapter+SeCRETS | Secure Laser Communications between ISS and Ground Station - demonstrates secret key (random number) sharing by a physical layer scamgraphic protocol using optical communication between outer space and the ground |
 | JEM | EF | EFU-6 | Payload | GEDI | Global Ecosystem Dynamics Investigation - performs LIDAR measurements of the vertical distribution of vegetation in forests |
 | JEM | EF | EFU-7 | Payload | STP-H9 | Space Test Program - Houston 9 |
 | JEM | EF | EFU-8 | Payload | HISUI | Hyperspectral Imaging Suite - performs hyperspectral remote sensing/imaging for resource utilization |
