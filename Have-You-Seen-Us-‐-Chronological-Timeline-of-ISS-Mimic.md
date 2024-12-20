@@ -2,6 +2,8 @@
 
 
 ### 12/6/24 - First college built EduMimic completed at Houston Community College!
+As a part of the LSAMP Program, HCC was the first college to build their own EduMimic. 
+[More on LSAMP](https://new.nsf.gov/funding/opportunities/lsamp-louis-stokes-alliances-minority-participation )
 ![HCC EduMimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024HCCeduMimic.png)
 
 ### 11/19/24 - STEMliner Visits Space Center Houston
