@@ -34,20 +34,23 @@ We joined our ISS Above friend at his table and had the POTUS in the same room a
 ![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 8/3-4/24 - Astronaut Days at Space Center Houston
-![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+[Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 7/xx/24 - ISS Mimic Summer Institute
-![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+[Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### 6/27/24 - Space Port Area Conference for Educators
+[Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 05/24-26/24 - Comicpalooza
-![Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+[Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 3/14-1624 - Moon 2 Mars Festival
-![Moon 2 Mars](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+[Moon 2 Mars](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 2/16/24 - Mini Mimic Build in South Africa has STARTED!!!
-![South Africa Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfrica.jpg)
-![South Africa Students](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfricaStudents.jpg)
+[South Africa Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfrica.jpg)
+[South Africa Students](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfricaStudents.jpg)
 
 ### 2/14/24 - EIGHT Mini Mimic kits have left the country!  2 to Mexico, 1 to Columbia, 3 to Brazil, 1 to Canada, and 1 to South Africa (8,600 miles away)!
 
