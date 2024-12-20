@@ -14,6 +14,9 @@ MIMIC with Amy presenting a Summary of her ZeroG Flights
 An overnight two day hackathon where one Mimicker had a team and Mimic was also present.
 ![JSC Hackathon](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
+### 11/1/24 - New Worlds Conference at Space Center Houston
+![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
 ### 10/28/24 - Brookside Intermediate Fall Festival - Trunk or Treat MakerSpace
 ![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
@@ -31,6 +34,9 @@ We joined our ISS Above friend at his table and had the POTUS in the same room a
 
 ### 8/3-4/24 - Astronaut Days at Space Center Houston
 ![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### 7/xx/24 - ISS Mimic Summer Institute
+![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 05/24-26/24 - Comicpalooza
 ![Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
