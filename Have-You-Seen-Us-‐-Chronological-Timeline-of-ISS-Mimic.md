@@ -2,7 +2,7 @@
 
 
 ### 12/6/24 - First college built EduMimic completed at Houston Community College!
-![HCC EduMimic](https://xxx)
+![HCC EduMimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024HCCeduMimic.png)
 
 ### 2/16/24 - Mini Mimic Build in South Africa has STARTED!!!
 ![South Africa Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfrica.jpg)
