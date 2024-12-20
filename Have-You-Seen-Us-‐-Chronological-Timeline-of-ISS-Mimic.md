@@ -39,7 +39,7 @@ We joined our ISS Above friend at his table and had the POTUS in the same room a
 ### 7/xx/24 - ISS Mimic Summer Institute
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
-### 6/27/24 - Space Port Area Conference for Educators
+### 6/27/24 - Space Port Area Conference for Educators at KSC
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 05/24-26/24 - Comicpalooza
