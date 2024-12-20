@@ -4,6 +4,29 @@
 ### 12/6/24 - First college built EduMimic completed at Houston Community College!
 ![HCC EduMimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024HCCeduMimic.png)
 
+### 11/19/24 - STEMliner Visits Space Center Houston
+MIMIC with Amy presenting a Summary of her ZeroG Flights
+![STEMliner](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### 11//16-17/24 - JSC Hackathon
+An overnight two day hackathon where one Mimicker had a team and Mimic was also present.
+![JSC Hackathon](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### xx/xx/24 - Event Name
+![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### xx/xx/24 - Event Name
+![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### 8/3-4/24 - Astronaut Days at Space Center Houston
+![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### 05/24-26/24 - Comicpalooza
+![Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### 3/14-1624 - Moon 2 Mars Festival
+![Moon 2 Mars](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
 ### 2/16/24 - Mini Mimic Build in South Africa has STARTED!!!
 ![South Africa Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfrica.jpg)
 ![South Africa Students](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfricaStudents.jpg)
