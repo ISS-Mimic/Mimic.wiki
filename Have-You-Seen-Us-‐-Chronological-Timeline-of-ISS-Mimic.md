@@ -23,7 +23,8 @@ An overnight two day hackathon where one Mimicker had a team and Mimic was also 
 ### 9/15-19/24 - Annual National HBCU Week Conference in Philly (with ISS Above)
 We joined our ISS Above friend at his table and had the POTUS in the same room as Mimic!
 [Conference Website](https://sites.ed.gov/whhbcu/2024-annual-national-hbcu-week-conference/recorded-content/)
-![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![Notice POTUS in upper right corner!](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024BryanMimicDougTakingPhotoOfPOTUS.png)
+![We joined ISS Above for the conference.](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024BryanMimicDougTakingPhotoOfPOTUS.png)
 
 ### 8/xx/24 - ISS Research and Development Conference
 ![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
