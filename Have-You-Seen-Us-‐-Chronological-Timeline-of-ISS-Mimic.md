@@ -14,11 +14,14 @@ MIMIC with Amy presenting a Summary of her ZeroG Flights
 An overnight two day hackathon where one Mimicker had a team and Mimic was also present.
 ![JSC Hackathon](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
-### xx/xx/24 - Event Name
+### 10/28/24 - Brookside Fall Festival - Trunk or Treat MakerSpace
 ![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
-### xx/xx/24 - Event Name
+### 9/15-18/24 - HBCU xxx in Philly with ISS Above
 ![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+### 8/xx/24 - ISS Research and Development Conference
+![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 8/3-4/24 - Astronaut Days at Space Center Houston
 ![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
