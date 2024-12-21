@@ -34,7 +34,8 @@ We joined our ISS Above friend at his table and had the POTUS in the same room a
 ![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 8/3-4/24 - Astronaut Days at Space Center Houston
-![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024AstronautDaysMimic.jpg)
+![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024AstronautDaysSpaceChimes.jpg)
 
 ### 7/xx/24 - ISS Mimic Summer Institute
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
@@ -42,8 +43,9 @@ We joined our ISS Above friend at his table and had the POTUS in the same room a
 ### 6/27/24 - Space Port Area Conference for Educators at KSC
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
-### 05/24-26/24 - Comicpalooza
-![Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+### 5/24-26/24 - Comicpalooza
+![Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Comicpalooza.jpg)
+![Our Favorite Visitor](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024ComicpaloozaVisitor.jpg)
 
 ### 3/14-1624 - Moon 2 Mars Festival
 ![Moon 2 Mars](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
