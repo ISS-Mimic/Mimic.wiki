@@ -38,7 +38,7 @@ We joined our ISS Above friend at his table and had the POTUS in the same room a
 ![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024ISSRDC.jpg)
 
 ### 8/3-4/24 - Astronaut Days at Space Center Houston
-Space Chimes make their debut!
+Space Chimes in the dark!
 ![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024AstronautDaysMimic.jpg)
 ![Space Chimes and Space Debris](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024AstronautDaysSpaceChimes.jpg)
 
@@ -49,7 +49,9 @@ Space Chimes make their debut!
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024SpacePortAreaConferenceForEducators.jpg)
 
 ### 5/24-26/24 - Comicpalooza
+Space Chimes make their debut!
 ![Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Comicpalooza.jpg)
+Our favorite visitor!
 ![Our Favorite Visitor](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024ComicpaloozaVisitor.jpg)
 
 ### 3/14-1624 - Moon 2 Mars Festival
