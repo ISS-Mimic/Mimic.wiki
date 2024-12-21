@@ -17,6 +17,8 @@ An overnight two day hackathon where one Mimicker had a team and Mimic was also 
 ![JSC Hackathon](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 11/1/24 - New Worlds Conference at Space Center Houston
+ISS Mimic was thrilled to be part of the New Worlds Conference at Space Center Houston! This groundbreaking event brings together visionaries, scientists, and space enthusiasts from around the world to discuss the future of space exploration and settlement. We showcased how ISS Mimic is inspiring the next generation of space explorers by connecting students with real-world space science! 🚀
+Let’s make space accessible and inspiring for all!
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024NewWorldsConference.jpg)
 
 ### 10/28/24 - Brookside Intermediate Fall Festival - Trunk or Treat MakerSpace
