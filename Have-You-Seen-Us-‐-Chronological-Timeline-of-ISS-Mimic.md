@@ -25,7 +25,7 @@ Let’s make space accessible and inspiring for all!
 ![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 10/19/24 - India
-![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![India](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 9/15-19/24 - Annual National HBCU Week Conference in Philly (with ISS Above)
 We joined our ISS Above friend at his table and had the POTUS in the same room as Mimic!  
