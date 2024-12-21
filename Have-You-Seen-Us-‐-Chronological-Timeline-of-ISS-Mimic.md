@@ -17,7 +17,7 @@ An overnight two day hackathon where one Mimicker had a team and Mimic was also 
 ![JSC Hackathon](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 11/1/24 - New Worlds Conference at Space Center Houston
-![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024NewWorldsConference.jpg)
 
 ### 10/28/24 - Brookside Intermediate Fall Festival - Trunk or Treat MakerSpace
 ![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
