@@ -31,24 +31,28 @@ We joined our ISS Above friend at his table and had the POTUS in the same room a
 ![We joined ISS Above for the conference.](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024MimicAndISSabove.png)
 
 ### 8/xx/24 - ISS Research and Development Conference
-![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024ISSRDC.jpg)
 
 ### 8/3-4/24 - Astronaut Days at Space Center Houston
+Space Chimes make their debut!
 ![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024AstronautDaysMimic.jpg)
-![Astronaut Days](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024AstronautDaysSpaceChimes.jpg)
+![Space Chimes and Space Debris](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024AstronautDaysSpaceChimes.jpg)
 
 ### 7/xx/24 - ISS Mimic Summer Institute
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 6/27/24 - Space Port Area Conference for Educators at KSC
-![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024SpacePortAreaConferenceForEducators.jpg)
 
 ### 5/24-26/24 - Comicpalooza
 ![Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Comicpalooza.jpg)
 ![Our Favorite Visitor](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024ComicpaloozaVisitor.jpg)
 
 ### 3/14-1624 - Moon 2 Mars Festival
-![Moon 2 Mars](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+Full booth with SASA Mimic
+![Moon 2 Mars Booth with SASA](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Moon2MarsWithSASA.jpg)
+Mini Mimic
+![Moon 2 Mars Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Moon2MarsMiniMimic.jpg)
 
 ### 2/16/24 - Mini Mimic Build in South Africa has STARTED!!!
 ![South Africa Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfrica.jpg)
