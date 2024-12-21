@@ -8,7 +8,7 @@ As a part of the LSAMP Program, HCC was the first college to build their own Edu
 
 ### 11/19/24 - STEMliner Visits Space Center Houston
 MIMIC with Amy presenting a Summary of her ZeroG Flights
-![STEMliner](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![STEMliner](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024STEMliner.jpeg)
 
 ### 11//16-17/24 - JSC Hackathon
 An overnight two day hackathon where one Mimicker had a team and Mimic was also present.
