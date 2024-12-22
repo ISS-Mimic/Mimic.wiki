@@ -34,7 +34,7 @@ We joined our ISS Above friend at his table and had the POTUS in the same room a
 ![Notice POTUS in upper right corner!](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024BryanMimicDougTakingPhotoOfPOTUS.png)
 ![We joined ISS Above for the conference.](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024MimicAndISSabove.png)
 
-### 8/xx/24 - ISS Research and Development Conference
+### 8/28-31/24 - ISS Research and Development Conference
 ![ISSRDC](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024ISSRDC.jpg)
 
 ### 8/3-4/24 - Astronaut Days at Space Center Houston
@@ -43,6 +43,7 @@ Space Chimes in the dark!
 ![Space Chimes and Space Debris](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024AstronautDaysSpaceChimes.jpg)
 
 ### 7/xx/24 - ISS Mimic Summer Institute
+Kudos to the amazing team of Mimickers that put together the beta training. Despite all adversities including the hurricane, loss of power, and voltage issues, this training was conducted against all odds demonstrating the resilience of the trainers and teachers. After all, we are in the city where failure is not an option.  The best teacher is experience.  Watching beta selected testers in the process of building, testing, and recommending improvements for our bilingual building guides. Paving the way to lead forward. 
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 
 ### 6/27/24 - Space Port Area Conference for Educators at KSC
