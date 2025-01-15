@@ -3,6 +3,7 @@
 ### 12/31/24 - ISS Mimic shoutout FROM SPACE!!!
 xxx
 ![ISS Mimic Shoutout From Space](https://www.facebook.com/watch/?v=1666787814194978&ref=sharing)
+[See the Video](https://www.facebook.com/watch/?v=1666787814194978&ref=sharing)
 
 ### 12/6/24 - First college built EduMimic completed at Houston Community College!
 As a part of the LSAMP Program, HCC was the first college to build their own EduMimic. 
