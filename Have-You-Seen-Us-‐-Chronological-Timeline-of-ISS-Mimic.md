@@ -1,5 +1,9 @@
 ## 2024
 
+### Highlight from 2024
+ISS Mimic named ISS National Lab Educational Outreach Highlight of the Year!!!
+[Link to Article](https://issnationallab.org/press-releases/2024-iss-national-lab-scientific-results/)
+
 ### 12/31/24 - ISS Mimic shout-out FROM SPACE!!!
 Students building ISS Mimic got a shout-out from Suni Williams - who is currently IN SPACE!!!
 ![ISS Mimic Shout-out From Space](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/ISSmimicShoutoutFromSpace.png)
