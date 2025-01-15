@@ -1,9 +1,9 @@
 ## 2024
 
 ### 12/31/24 - ISS Mimic shout-out FROM SPACE!!!
-Students building ISS Mimic got a shout-out from Suni Williams - who is IN SPACE!!!
+Students building ISS Mimic got a shout-out from Suni Williams - who is currently IN SPACE!!!
 ![ISS Mimic Shout-out From Space](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/ISSmimicShoutoutFromSpace.png)
-[See the Video](https://www.facebook.com/watch/?v=1666787814194978&ref=sharing)
+![See the Video](https://www.facebook.com/watch/?v=1666787814194978&ref=sharing)
 
 ### 12/6/24 - First college built EduMimic completed at Houston Community College!
 As a part of the LSAMP Program, HCC was the first college to build their own EduMimic. 
