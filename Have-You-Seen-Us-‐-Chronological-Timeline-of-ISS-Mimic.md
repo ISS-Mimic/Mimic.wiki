@@ -138,8 +138,8 @@ Teachers from Mexico and Puerto Rico had the opportunity to build Mini Mimics at
 ![ISS Mimic at Freeman with Plaque](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MIMICatFreemanLibraryWothPlacque.jpg)
 
 ### March 2023 - Mini MIMIC was born. 
---- shots of early build ---
-This is a 1/200th scale articulating model of ISS (half the size of MIMIC) that also runs off the live ISS telemetry and the same MIMIC GUI and RaspPi/Arduino software.  LEDs coming soon!!!
+Created for educators - this is a 1/200th scale articulating model of ISS (half the size of MIMIC) that also runs off the live ISS telemetry and the same MIMIC GUI and RaspPi/Arduino software.  LEDs coming soon!!!
+![Photos of early building](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.jpg)
 
 ### 5/25-27/23 - Comicpalooza in Houston
 
