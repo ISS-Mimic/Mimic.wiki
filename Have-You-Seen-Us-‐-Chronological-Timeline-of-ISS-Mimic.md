@@ -90,7 +90,7 @@ add words/photo
 add words/photo
 
 ### 11/3/23 - Tech Fest Live at Post Houston
-add words/photo
+Tech Fest Live connects the youth of today for a better tomorrow through technology opportunities. They create a learning space that encourages creativity, growth, and critical thinking. 
 
 ### 10/20-22/23 - Maiker Faire Bay Area in San Francisco
 add words/photo
@@ -100,12 +100,15 @@ Time Lapse Video Link (https://photos.app.goo.gl/ZYDKFm6bcnbQ6CEB9)
 
 ### 10/14/23 - JSC Open House
 ![JSC Open House with JSC Director](https://)
+You Tube video of Amy & Javier during the eclipse (https://www.youtube.com/live/NvDOCf2fAEs?si=5VmW3IW9arG7aGN3&t=4201)
 
 ### 10/4/23 - Hack-A-Day Chat
-add words/photo
+Mimic hosted a Hack Chat!
+Article Link (https://hackaday.com/2023/10/06/iss-mimic-brings-space-station-down-to-earth/)
 
 ### 9/26/23 - Raspberry Pint Talk with UK
-add words/photo
+Raspberry Pi Maker group form London - Mimic joined virtually.
+Video Recording (https://www.youtube.com/watch?v=6fLa5TsMusI&t=1135s)
 
 ### 9/21/23 - UHCL Student Visit to Boeing BAB
 add words/photo
