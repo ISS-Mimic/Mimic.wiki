@@ -108,7 +108,8 @@ add words/photo
 add words/photo
 
 ### 8/14/23 - Odyssey Academy NASA In-flight Downlink 
-add words/photo
+Space Station Crew answers Galveston Texas student questions from space!
+![Odyssey Academy Overview](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023OdysseyAcademy.png)
 
 ### 8/3/23 - Visited Joel Telling (3D Printing Nerd)'s YouTube studio! 
 ![ISS MIMIC in YouTuber 3D Printing Nerd (Joel Telling) Studio](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/JoelTelling3DprintingNerdStudio.png)
@@ -130,6 +131,7 @@ Sam's Interview from Open Sauce: https://www.instagram.com/reel/Cv9MDExxxMu/?igs
 
 ### 7/12-14/23 - International Aerospace Academy Summer Institute
 Native Spanish-speaking educators from Houston, Puerto Rico, and Mexico helped Team MIMIC finalize the design and build guide for Mini MIMIC.
+![Summer Institute Overview](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023SummerInstitute.png)
 
 Teachers from Mexico and Puerto Rico had the opportunity to build Mini Mimics at Freeman Library.  
 
