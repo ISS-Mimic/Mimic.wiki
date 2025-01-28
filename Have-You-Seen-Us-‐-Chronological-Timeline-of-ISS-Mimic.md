@@ -129,6 +129,7 @@ xxxxxxxxxxxx
 Sam's Interview from Open Sauce: https://www.instagram.com/reel/Cv9MDExxxMu/?igshid=NjZiM2M3MzIxNA==
 
 ### 7/12-14/23 - International Aerospace Academy Summer Institute
+Native Spanish-speaking educators from Houston, Puerto Rico, and Mexico helped Team MIMIC finalize the design and build guide for Mini MIMIC.
 
 Teachers from Mexico and Puerto Rico had the opportunity to build Mini Mimics at Freeman Library.  
 
@@ -137,9 +138,9 @@ Teachers from Mexico and Puerto Rico had the opportunity to build Mini Mimics at
 ![Docking Party Ribbon Cutting](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/DockingPartyRibbonCutting.jpg)
 ![ISS Mimic at Freeman with Plaque](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MIMICatFreemanLibraryWothPlacque.jpg)
 
-### March 2023 - Mini MIMIC was born. 
+### March 2023 - Mini MIMIC was born
 Created for educators - this is a 1/200th scale articulating model of ISS (half the size of MIMIC) that also runs off the live ISS telemetry and the same MIMIC GUI and RaspPi/Arduino software.  LEDs coming soon!!!
-![Photos of early building](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.jpg)
+![Add Photos of early building](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.jpg)
 
 ### 5/25-27/23 - Comicpalooza in Houston
 
