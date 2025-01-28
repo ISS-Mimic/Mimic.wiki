@@ -143,10 +143,10 @@ This is a 1/200th scale articulating model of ISS (half the size of MIMIC) that 
 
 ### 5/25-27/23 - Comicpalooza in Houston
 
-### 3/x/23 - Makerspace Night at Brookside Intermediate
-
 ### 4/x-x/23 - FIRST Robotics World Championship in Houston
 ![FIRST Robotics World Championships 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/FIRSTrobotics2023.jpg)
+
+### 3/x/23 - Makerspace Night at Brookside Intermediate
 
 ### 3/x-x/23 - Moon2Mars Festival at Space Center Houston
 ![Moon2Mars Festival 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/Moon2Mars2023.jpg)
