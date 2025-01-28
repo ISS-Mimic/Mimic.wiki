@@ -94,9 +94,12 @@ add words/photo
 
 ### 10/20-22/23 - Maiker Faire Bay Area in San Francisco
 add words/photo
+Time Lapse Video Link (https://photos.app.goo.gl/ZYDKFm6bcnbQ6CEB9)
+![Maker Faire Bay Area](https://)
+![Editor's Choice](https://)
 
 ### 10/14/23 - JSC Open House
-add picture with JSC Director
+![JSC Open House with JSC Director](https://)
 
 ### 10/4/23 - Hack-A-Day Chat
 add words/photo
