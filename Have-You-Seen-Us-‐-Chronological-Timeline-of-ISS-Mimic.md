@@ -63,7 +63,7 @@ Space Chimes make their debut!
 Our favorite visitor!
 ![Our Favorite Visitor](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024ComicpaloozaVisitor.jpg)
 
-### 3/14-1624 - Moon 2 Mars Festival
+### 3/14-16/24 - Moon 2 Mars Festival
 Full booth with SASA Mimic
 ![Moon 2 Mars Booth with SASA](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Moon2MarsWithSASA.jpg)
 Mini Mimic
@@ -96,7 +96,7 @@ add words/photo
 add words/photo
 
 ### 10/14/23 - JSC Open House
-picture with JSC Director
+add picture with JSC Director
 
 ### 10/4/23 - Hack-A-Day Chat
 add words/photo
@@ -122,18 +122,16 @@ The conference is held annually by ISS National Lab.  We made lots of new contac
 
 ### 7/x/23 - Awarded ISS Mimic grant from ISS National Lab
 
-This will fund educators, buy materials, and print parts for less privelaged schools.
+This will fund educators, buy materials, and print parts for less privileged schools.
 
 ### 7/x/23 - Open Sauce in San Fransisco
 ![Open Sauce 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/OpenSauce.jpg)
-xxxxxxxxxxxx
+MIMIC attended Open Sauce for the first time!
 Sam's Interview from Open Sauce: https://www.instagram.com/reel/Cv9MDExxxMu/?igshid=NjZiM2M3MzIxNA==
 
 ### 7/12-14/23 - International Aerospace Academy Summer Institute
-Native Spanish-speaking educators from Houston, Puerto Rico, and Mexico helped Team MIMIC finalize the design and build guide for Mini MIMIC.
+Native Spanish-speaking educators from Houston, Puerto Rico, and Mexico had the opportunity to build Mini Mimics at Freeman Library which helped Team MIMIC finalize the design and build guide for Mini MIMIC.
 ![Summer Institute Overview](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023SummerInstitute.png)
-
-Teachers from Mexico and Puerto Rico had the opportunity to build Mini Mimics at Freeman Library.  
 
 ### 6/10/23 - ISS MIMIC Docking Party Ribbon Cutting at Freeman Library
 ![Docking Party Treats](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/DockingPartyTreats.jpg)
