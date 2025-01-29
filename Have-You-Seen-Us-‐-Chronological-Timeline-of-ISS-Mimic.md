@@ -127,6 +127,22 @@ Time Lapse Video Link (https://photos.app.goo.gl/ZYDKFm6bcnbQ6CEB9)
 ![JSC Open House with JSC Director](https://)
 You Tube video of Amy & Javier during the eclipse (https://www.youtube.com/live/NvDOCf2fAEs?si=5VmW3IW9arG7aGN3&t=4201)
 
+![image](https://github.com/user-attachments/assets/890fdc35-7f94-4343-9bb3-651b28eabfea)
+![image](https://github.com/user-attachments/assets/11d3fb0b-4c4d-4769-8e2e-8221e5a131a5)
+![image](https://github.com/user-attachments/assets/9fb4f790-d0c3-47a3-a1b1-7d0621ae07d8)
+![image](https://github.com/user-attachments/assets/99007e53-4f9c-4447-ac3b-a448f77d117a)
+![image](https://github.com/user-attachments/assets/b7b1a9d6-b9aa-4771-89a0-eb029d6736dd)
+![image](https://github.com/user-attachments/assets/44efbc69-b3fc-4515-a569-a50b303a3ebd)
+![image](https://github.com/user-attachments/assets/760822fe-177a-4783-a8f8-3f6a00ccf6ab)
+![image](https://github.com/user-attachments/assets/e0846ade-abec-458d-999d-4dd50e83f035)
+
+
+
+
+
+
+
+
 ### 10/4/23 - Hack-A-Day Chat
 Mimic hosted a Hack Chat!
 Article Link (https://hackaday.com/2023/10/06/iss-mimic-brings-space-station-down-to-earth/)
