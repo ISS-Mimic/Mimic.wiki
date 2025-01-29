@@ -28,7 +28,6 @@ MIMIC with Amy presenting a summary of her ZeroG Flights, which showcased studen
 
 ### 11/16-17/24 - JSC Hackathon
 An overnight two day hackathon at Space Center Houston - Mimic was showcased and apparently inspired others. :)
-![JSC Hackathon](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 ![image](https://github.com/user-attachments/assets/1294e327-5b68-48ba-9b85-f832075021b2)
 
 
@@ -38,10 +37,10 @@ Let’s make space accessible and inspiring for all!
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024NewWorldsConference.jpg)
 
 ### 10/28/24 - Brookside Intermediate Fall Festival - Trunk or Treat MakerSpace
-//![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
 ![image](https://github.com/user-attachments/assets/1f7c1f45-5fda-4346-b093-44efed0da1d0)
 
 And not to brag, but....
+
 ![image](https://github.com/user-attachments/assets/829e26d7-a0fc-4ff6-b7d1-8e7ff7c687b4)
 
 
