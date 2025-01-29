@@ -12,20 +12,25 @@ Students building ISS Mimic got a shout-out from Suni Williams - who is currentl
 ![ISS Mimic Shout-out From Space](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/ISSmimicShoutoutFromSpace.png)
 [See the Video](https://www.facebook.com/watch/?v=1666787814194978&ref=sharing)
 
-### 12/6/24 - First college built EduMimic completed at Houston Community College!
+### 12/6/24 - First community college built EduMimic completed at Houston Community College!
 As a part of the LSAMP Program, HCC was the first college to build their own EduMimic. 
 [More on LSAMP](https://new.nsf.gov/funding/opportunities/lsamp-louis-stokes-alliances-minority-participation )
 ![HCC EduMimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024HCCeduMimic.png)
+And later these awesome students made a visit to Space Center Houston, escorted by a Mimic lead.
+![image](https://github.com/user-attachments/assets/0a63f96a-98e8-4f7d-be45-998450a0ab81)
+
 
 ### 11/19/24 - STEMliner Visits Space Center Houston
-MIMIC with Amy presenting a Summary of her ZeroG Flights
+MIMIC with Amy presenting a summary of her ZeroG Flights, which showcased student experiments using sensors and microcontrollers (and gratuitous LEDs!)
 ![Amy presenting her ZeroG flights](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024STEMlinerAmy.jpg)
 ![STEMliner](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024STEMliner.jpeg)
 
 
-### 11//16-17/24 - JSC Hackathon
-An overnight two day hackathon where one Mimicker had a team and Mimic was also present.
+### 11/16-17/24 - JSC Hackathon
+An overnight two day hackathon at Space Center Houston - Mimic was showcased and apparently inspired others. :)
 ![JSC Hackathon](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![image](https://github.com/user-attachments/assets/1294e327-5b68-48ba-9b85-f832075021b2)
+
 
 ### 11/1/24 - New Worlds Conference at Space Center Houston
 ISS Mimic was thrilled to be part of the New Worlds Conference at Space Center Houston! This groundbreaking event brings together visionaries, scientists, and space enthusiasts from around the world to discuss the future of space exploration and settlement. We showcased how ISS Mimic is inspiring the next generation of space explorers by connecting students with real-world space science! 🚀
@@ -33,7 +38,13 @@ Let’s make space accessible and inspiring for all!
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024NewWorldsConference.jpg)
 
 ### 10/28/24 - Brookside Intermediate Fall Festival - Trunk or Treat MakerSpace
-![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+//![Photo Title](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+![image](https://github.com/user-attachments/assets/1f7c1f45-5fda-4346-b093-44efed0da1d0)
+
+And not to brag, but....
+![image](https://github.com/user-attachments/assets/829e26d7-a0fc-4ff6-b7d1-8e7ff7c687b4)
+
+
 
 ### 10/19/24 - India
 ![India](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
@@ -56,6 +67,9 @@ Space Chimes in the dark!
 ### 7/xx/24 - ISS Mimic Summer Institute
 Kudos to the amazing team of Mimickers that put together the beta training. Despite all adversities including the hurricane, loss of power, and voltage issues, this training was conducted against all odds demonstrating the resilience of the trainers and teachers. After all, we are in the city where failure is not an option.  The best teacher is experience.  Watching beta selected testers in the process of building, testing, and recommending improvements for our bilingual building guides. Paving the way to lead forward. 
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/xxx.png)
+
+![image](https://github.com/user-attachments/assets/3f8a9485-192c-4552-8c9f-6c576c4d41dc)
+
 
 ### 6/27/24 - Space Port Area Conference for Educators at KSC
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024SpacePortAreaConferenceForEducators.jpg)
@@ -135,9 +149,9 @@ The conference is held annually by ISS National Lab.  We made lots of new contac
 
 This will fund educators, buy materials, and print parts for less privileged schools.
 
-### 7/x/23 - Open Sauce in San Fransisco
+### 7/15-16/23 - Open Sauce in San Francisco
 ![Open Sauce 2023](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/OpenSauce.jpg)
-MIMIC attended Open Sauce for the first time!
+MIMIC was invited to Exhibit at the first-ever Open Sauce!
 Sam's Interview from Open Sauce: https://www.instagram.com/reel/Cv9MDExxxMu/?igshid=NjZiM2M3MzIxNA==
 
 ### 7/12-14/23 - International Aerospace Academy Summer Institute
