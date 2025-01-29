@@ -85,7 +85,7 @@ Full booth with SASA Mimic
 Mini Mimic
 ![Moon 2 Mars Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Moon2MarsMiniMimic.jpg)
 
-### 2/24/24 - Engineers In Real Life for Clear Creek ISD, hosted and Univ of Houston-Clear Lake
+### 2/24/24 - Engineers In Real Life for Clear Creek ISD, hosted at Univ of Houston-Clear Lake
 ![image](https://github.com/user-attachments/assets/86167b8e-22ae-45fe-b39d-076bbf0c0cf7)
 
 ### 2/16/24 - Mini Mimic Build in South Africa has STARTED!!!
