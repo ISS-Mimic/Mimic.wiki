@@ -95,7 +95,7 @@ Mini Mimic
 ### 2/14/24 - EIGHT Mini Mimic kits have left the country!  2 to Mexico, 1 to Columbia, 3 to Brazil, 1 to Canada, and 1 to South Africa (8,600 miles away)!
 
 ### 2/8-9/24 - Space Exploration Educator Conference 2024
-Amy presented two Mini MIMIC sessions at SEEC this year - one was in Spanish!
+Amy, Javier and the them presented two ISS MIMIC sessions at SEEC this year - one was in Spanish!
 ![Mini Mimic Session at SEEC 2024 at Space Center Houston](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024Session.jpg)
 ![image](https://github.com/user-attachments/assets/f0a8d457-8765-43d3-b625-1ffd7b1101a4)
 
@@ -135,11 +135,6 @@ You Tube video of Amy & Javier during the eclipse (https://www.youtube.com/live/
 ![image](https://github.com/user-attachments/assets/44efbc69-b3fc-4515-a569-a50b303a3ebd)
 ![image](https://github.com/user-attachments/assets/760822fe-177a-4783-a8f8-3f6a00ccf6ab)
 ![image](https://github.com/user-attachments/assets/e0846ade-abec-458d-999d-4dd50e83f035)
-
-
-
-
-
 
 
 
