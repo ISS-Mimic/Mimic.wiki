@@ -74,7 +74,7 @@ Kudos to the amazing team of Mimickers that put together the beta training. Desp
 ![Photo Name](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024SpacePortAreaConferenceForEducators.jpg)
 
 ### 5/24-26/24 - Comicpalooza
-Space Chimes make their debut!
+One of our fav annual events -- Nerds, Cosplayers, and Makers unite!  Space Chimes (audible tones and color changes based on real-time tracking of space debris flying over) makes its debut!
 ![Comicpalooza](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Comicpalooza.jpg)
 Our favorite visitor!
 ![Our Favorite Visitor](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024ComicpaloozaVisitor.jpg)
@@ -106,6 +106,8 @@ add words/photo
 Space Center Houston specifically invited 500 students to take part.  Mimic joined in on the fun.  Astronaut Megan McArthur reminded everyone that mistakes aren't bad.  In fact, we expect mistakes while building a Mimic - and certainly have made a lot ourselves.
 ![   ]()
 ![Astronaut Megan McArthur](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023STEMdayAstroMeganMcArthur.jpg)
+![image](https://github.com/user-attachments/assets/9a152cc3-897e-47fc-85da-fe18418b2e99)
+
 
 ### 11/3/23 - Tech Fest Live at Post Houston
 Tech Fest Live connects the youth of today for a better tomorrow through technology opportunities. They create a learning space that encourages creativity, growth, and critical thinking. 
