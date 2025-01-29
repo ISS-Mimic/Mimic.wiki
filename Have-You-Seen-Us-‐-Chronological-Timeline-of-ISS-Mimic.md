@@ -87,7 +87,8 @@ And our own Amy Medina won the Cheri Brinley Educator of the Year Award!
 add words/photo
 
 ### 11/8/23 - National STEM Day at Space Center Houston
-Space Center Houston specifically invited 500 students to take part.  Mimic joined in on the fun.
+Space Center Houston specifically invited 500 students to take part.  Mimic joined in on the fun.  Astronaut Megan McArthur reminded everyone that mistakes aren't bad.  In fact, we expect mistakes while building a Mimic - and certainly have made a lot ourselves.
+![Astronaut Megan McArthur](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023STEMdayAstroMeganMcArthur.jpg)
 
 ### 11/3/23 - Tech Fest Live at Post Houston
 Tech Fest Live connects the youth of today for a better tomorrow through technology opportunities. They create a learning space that encourages creativity, growth, and critical thinking. 
