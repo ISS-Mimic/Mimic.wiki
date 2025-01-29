@@ -94,8 +94,8 @@ Space Center Houston specifically invited 500 students to take part.  Mimic join
 ### 11/3/23 - Tech Fest Live at Post Houston
 Tech Fest Live connects the youth of today for a better tomorrow through technology opportunities. They create a learning space that encourages creativity, growth, and critical thinking. 
 
-### 10/20-22/23 - Maiker Faire Bay Area in San Francisco
-add words/photo
+### 10/20-22/23 - Maker Faire Bay Area in San Francisco
+We were pleasantly surprised to win the "Make Magazine Editors' Choice Award"! 
 Time Lapse Video Link (https://photos.app.goo.gl/ZYDKFm6bcnbQ6CEB9)
 ![Maker Faire Bay Area](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023MakerFaireBayAreaSF.png)
 ![Editor's Choice](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023MakerFaireBayAreaEditorsChoice.png)
