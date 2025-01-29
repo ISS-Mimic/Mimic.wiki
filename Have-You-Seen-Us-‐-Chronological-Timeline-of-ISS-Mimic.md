@@ -85,6 +85,9 @@ Full booth with SASA Mimic
 Mini Mimic
 ![Moon 2 Mars Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2024Moon2MarsMiniMimic.jpg)
 
+### 2/24/24 - Engineers In Real Life for Clear Creek ISD, hosted and Univ of Houston-Clear Lake
+![image](https://github.com/user-attachments/assets/86167b8e-22ae-45fe-b39d-076bbf0c0cf7)
+
 ### 2/16/24 - Mini Mimic Build in South Africa has STARTED!!!
 ![South Africa Mini Mimic](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfrica.jpg)
 ![South Africa Students](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/MiniMIMICstartedInSouthAfricaStudents.jpg)
@@ -94,6 +97,8 @@ Mini Mimic
 ### 2/8-9/24 - Space Exploration Educator Conference 2024
 Amy presented two Mini MIMIC sessions at SEEC this year - one was in Spanish!
 ![Mini Mimic Session at SEEC 2024 at Space Center Houston](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024Session.jpg)
+![image](https://github.com/user-attachments/assets/f0a8d457-8765-43d3-b625-1ffd7b1101a4)
+
 And our own Amy Medina won the Cheri Brinley Educator of the Year Award!
 ![Amy Medina wins Cheri Brinley Educator of the Year Award](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024AmyAward.jpg)
 
