@@ -95,8 +95,8 @@ Tech Fest Live connects the youth of today for a better tomorrow through technol
 ### 10/20-22/23 - Maiker Faire Bay Area in San Francisco
 add words/photo
 Time Lapse Video Link (https://photos.app.goo.gl/ZYDKFm6bcnbQ6CEB9)
-![Maker Faire Bay Area](https://)
-![Editor's Choice](https://)
+![Maker Faire Bay Area](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023MakerFaireBayAreaSF.png)
+![Editor's Choice](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023MakerFaireBayAreaEditorsChoice.png)
 
 ### 10/14/23 - JSC Open House
 ![JSC Open House with JSC Director](https://)
