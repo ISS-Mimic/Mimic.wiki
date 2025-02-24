@@ -124,9 +124,9 @@ Time Lapse Video Link (https://photos.app.goo.gl/ZYDKFm6bcnbQ6CEB9)
 ![Editor's Choice](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023MakerFaireBayAreaEditorsChoice.png)
 
 ### 10/14/23 - JSC Open House
-![JSC Open House with JSC Director Vanessa Wyche plus JSC Director of External Relations Arturo Sanchez!!](https://)
 You Tube video of Amy & Javier during the eclipse (https://www.youtube.com/live/NvDOCf2fAEs?si=5VmW3IW9arG7aGN3&t=4201)
 
+Mimic team photos w/ JSC Director Vanessa Wyche plus JSC Director of External Relations Arturo Sanchez, beneath Saturn V!
 ![image](https://github.com/user-attachments/assets/890fdc35-7f94-4343-9bb3-651b28eabfea)
 ![image](https://github.com/user-attachments/assets/11d3fb0b-4c4d-4769-8e2e-8221e5a131a5)
 ![image](https://github.com/user-attachments/assets/9fb4f790-d0c3-47a3-a1b1-7d0621ae07d8)
