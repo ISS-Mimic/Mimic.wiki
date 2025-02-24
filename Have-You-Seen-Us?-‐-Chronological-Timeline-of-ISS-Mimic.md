@@ -124,7 +124,7 @@ Time Lapse Video Link (https://photos.app.goo.gl/ZYDKFm6bcnbQ6CEB9)
 ![Editor's Choice](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/2023MakerFaireBayAreaEditorsChoice.png)
 
 ### 10/14/23 - JSC Open House
-![JSC Open House with JSC Director](https://)
+![JSC Open House with JSC Director Vanessa Wyche plus JSC Director of External Relations Arturo Sanchez!!](https://)
 You Tube video of Amy & Javier during the eclipse (https://www.youtube.com/live/NvDOCf2fAEs?si=5VmW3IW9arG7aGN3&t=4201)
 
 ![image](https://github.com/user-attachments/assets/890fdc35-7f94-4343-9bb3-651b28eabfea)
