@@ -99,8 +99,8 @@ Amy, Javier and the them presented two ISS MIMIC sessions at SEEC this year - on
 ![Mini Mimic Session at SEEC 2024 at Space Center Houston](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024Session.jpg)
 ![image](https://github.com/user-attachments/assets/f0a8d457-8765-43d3-b625-1ffd7b1101a4)
 
-And our own Amy Medina won the Cheri Brinley Educator of the Year Award!
-![Amy Medina wins Cheri Brinley Educator of the Year Award](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024AmyAward.jpg)
+And our own Amy Medina won the Cherri Brinley Educator of the Year Award!
+![Amy Medina wins Cherri Brinley Educator of the Year Award](https://github.com/ISS-Mimic/Mimic/blob/main/Event_Pictures/SEEC2024AmyAward.jpg)
 
 ## 2023
 
