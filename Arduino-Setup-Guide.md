@@ -29,9 +29,30 @@ and is recommended by most tutorials.)*
 Open **Tools ▸ Library Manager** and install anything your sketches
 `#include`. Typical ISS-Mimic builds need:
 
-* **Servo by Arduino**  
-* **Adafruit NeoPixel**
-* **Encoder**  
+## 📚 **Complete third-party library checklist (all sketches under `Arduino/`, *excluding* `MIMIC_Extras`)**
+
+Install each of the libraries in the table below once via **Tools ▸ Library Manager** (or `arduino-cli lib install …`).  
+Anything **not** listed ships with the Arduino IDE or the Adafruit SAMD core already (e.g. `Wire.h`, `SPI.h`, `Servo.h`, `String.h`, `string.h`, etc.) and therefore needs **no** manual action.
+
+| Sketch folder(s) that pull it in | Library to install | Notes |
+|---------------------------------|--------------------|-------|
+| `LED Controller` | **Adafruit NeoPixel** | LED ring/strip status lighting |
+| `Port_BGA`, `Starboard_BGA`, `SARJ_TRRJ` | **Encoder** (by Paul Stoffregen) | Reads the quadrature shaft encoders on the BGAs |
+| `Port_BGA`, `Starboard_BGA`, `SARJ_TRRJ` | **Adafruit Motor Shield v2 Library**<br>(brings in `utility/Adafruit_MS_PWMServoDriver.h`) | Drives the dual-stepper TB6612 FETs on the Motor Shield |
+
+> **Quick one-liner (CLI users)**  
+> ```bash
+> arduino-cli lib install \
+>   "Adafruit NeoPixel" \
+>   Encoder \
+>   "Adafruit Motor Shield V2 Library" \
+> ```
+
+### Why isn’t `string.h` in the table?
+`<string.h>` is part of the standard C library baked into every Arduino core, so nothing extra is needed.
+
+With the above libraries installed, every `.ino` in the active folders will compile cleanly on a fresh Arduino IDE setup.
+
 
 ---
 
