@@ -24,12 +24,7 @@ and is recommended by most tutorials.)*
 
 ---
 
-## 3  Install common libraries once
-
-Open **Tools ▸ Library Manager** and install anything your sketches
-`#include`. Typical ISS-Mimic builds need:
-
-## 📚 **Complete third-party library checklist (all sketches under `Arduino/`, *excluding* `MIMIC_Extras`)**
+## 📚 3 **Install common libraries once**
 
 Install each of the libraries in the table below once via **Tools ▸ Library Manager** (or `arduino-cli lib install …`).  
 Anything **not** listed ships with the Arduino IDE or the Adafruit SAMD core already (e.g. `Wire.h`, `SPI.h`, `Servo.h`, `String.h`, `string.h`, etc.) and therefore needs **no** manual action.
