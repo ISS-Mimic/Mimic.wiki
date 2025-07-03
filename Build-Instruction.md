@@ -1,61 +1,105 @@
-Groupings of Build Instruction - this is in work.  Each one of these will be a tab with detailed instruction on that tab.  But still trying to figure out the best way to organize.
+# 🛰️ ISS Mimic Project – Full Build Guide (WORK IN PROGRESS)
 
-### 3D Print Components
-- list of all components that need to be printed and how many needed (see table on the [3D Printed Parts](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-3D-Printed-Parts) tab of the Wiki).  Links in that table will take you directly to the necessary print files.
-- any print specifics like color (or black and white for Soyuz and Progress) are included in the table
-- finishing instruction for magnet insertion (link TBD)
+Welcome to the official build guide for the ISS Mimic Project! This guide is intended to walk you through the entire process of building your own fully functional ISS Mimic, from sourcing parts to wiring and final testing.
 
-### Pi Setup
-- Install Raspberry Pi on touchscreen 
-- Install touchscreen in case
-- Connect Keyboard (dongle if using our recommended keyboard)
-- Connect to battery and power up Pi
-- To load the software on the Pi, go to the [Software Setup page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Mimic-Software-Setup-Instructions)
+---
 
-### Support Structure
-The support frame is required due to that pesky gravity we have on earth.  To minimize the visual aspect of the frame, we used black components that are as small as possible.  We want to the focus to be the ISS model.  
+## 📋 Table of Contents
 
-The frame is constructed primarily from T-slot aluminum.  This was selected due to relative low cost, simple construction, standard components (open-source friendly), and modularity. Note that you are free to create an alternative frame design with the materials of your choosing.  The most important aspect is the interface to the ISS model.  We’d love to have a variant that can hang from the ceiling. 
-The components required are as listed in the Bill-of-Materials, here: https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Bill-of-Materials#Frame
+1. [Bill of Materials (BOM)](#1-🧾-bill-of-materials-bom)
+2. [Raspberry Pi Setup](#2-🖥️-raspberry-pi-setup)
+3. [Microcontroller Connection & Flashing](#3-🔌-microcontroller-connection--flashing)
+4. [Frame Assembly](#4-🧱-frame-assembly)
+5. [3D Printing](#5-🖨️-3d-printing)
+6. [Painting & Finishing](#6-🎨-painting--finishing)
+7. [Print Assembly](#7-🧩-print-assembly)
+8. [Wiring](#8-🔧-wiring)
+9. [Final Testing](#9-✅-final-testing)
 
-Frame Build Summary
-- Build Base (2040 Base, six Frame Supports, L-brackets, and T-plates)
-- Add Vertical Supports (4 Vertical Supports, L-brackets)
-- Add module stack Support Rods (3 Support Rod Bases, 3 Rubber Feet, 3 Support Rods, L-brackets)
-- Install Rubber Feet on Frame Supports (6 Rubber Feet)
-- Install End Caps on 2040 Base (2 End Caps)
+---
 
-Frame Build Instruction [page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Frame) 
+## 1. 🧾 Bill of Materials (BOM)
 
-### Arduino set-up/Controllers/Motors _(Sam and Bryan)_
-- need an expanded breakdown here and its own page 
+Before you begin, ensure you have purchased all required components. A complete list is provided on our wiki:
 
-### Install motors in components _(Sam and Bryan)_
-- mount motor in truss print (screw and don't jam magnet)
-- include wiring notes/sequences (especially for use inclusion of PCBs)
+🔗 [Bill of Materials](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Bill-of-Materials)
 
-### Assembly (putting truss together, assembling modules)
-- sequence of assembly (support structure, truss, modules stack)
-- map of where all modules go
+---
 
-### Wiring _(Sam and Bryan)_
-- Refer to the [wire map](https://github.com/ISS-Mimic/Mimic/wiki/Wire-Map)
+## 2. 🖥️ Raspberry Pi Setup
 
-### Build Articulating implements - Solar Arrays 
-- print solar arrays 
-- paint solar arrays (Sam)
-- cut vinyl for solar arrays and prep for application - See Vinyl Instruction [on this page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-3D-Printed-Solar-Array-Build)
-- apply vinyl to solar arrays  - See Vinyl Instruction [on this page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-3D-Printed-Solar-Array-Build)
+Set up the Raspberry Pi with the required operating system, software packages, and Mimic-specific configurations:
 
-* Note: if your 3D printer is not big enough or you choose not purchase printed arrays from Re:3d, then see Alternate Solar Array Build [page](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction%3A-Alternate-Solar-Array-Build)
+🔗 [Mimic Software Setup Instructions](https://github.com/ISS-Mimic/Mimic/wiki/Build-Instruction:-Mimic-Software-Setup-Instructions)
 
-### Install articulating implements - Solar Arrays 
-- install solar arrays on BGA motors
+---
 
-### Install articulating implements - radiators
-- install radiators on truss
-- install HRSR on servo motor
+## 3. 🔌 Microcontroller Connection & Flashing
 
-Embellishments for Realism
-- decals
-- wraps
+- Plug all Arduino microcontrollers into a **powered USB hub**
+- Connect the USB hub to the Raspberry Pi
+- Run the `autoflasher.py` script to install/update firmware on each microcontroller
+
+📌 Ensure all boards are correctly identified before flashing.
+
+---
+
+## 4. 🧱 Frame Assembly
+
+Build the support structure that will hold all printed and electronic components. This should be done **before** printing to ensure size compatibility and alignment.
+
+🛠 *Tools required: screwdriver, brackets, base plate, etc.*
+
+---
+
+## 5. 🖨️ 3D Printing
+
+Start printing the components according to the project checklist.
+
+🔗 [3D Printing Checklist](#) *(Insert actual link to printing checklist)*
+
+✅ Use recommended materials and settings for optimal results.
+
+---
+
+## 6. 🎨 Painting & Finishing
+
+Once parts are printed, paint them as desired. Recommended steps:
+
+- Prime first
+- Apply base colors
+- Add details or decals
+
+Use acrylics or enamel based on plastic type.
+
+---
+
+## 7. 🧩 Print Assembly
+
+Assemble the 3D printed parts together. Some wiring steps (e.g., LED or servo insertions) may need to be done during this phase.
+
+🧠 Take your time—some sub-assemblies can be fragile.
+
+---
+
+## 8. 🔧 Wiring
+
+Follow the wire map to connect all electronics correctly:
+
+🔗 [Mimic Wire Map](#) *(Insert actual link to wiring diagram/map)*
+
+🛠 *Tools: soldering iron, wire cutters, heat shrink, etc.*
+
+---
+
+## 9. ✅ Final Testing
+
+Power up the system and run initial diagnostics:
+
+- Verify all servos respond
+- Test all lights
+- Validate data flow between Pi and Arduinos
+
+Use the Mimic UI for testing and calibration.
+
+---
