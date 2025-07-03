@@ -9,7 +9,7 @@ Other hardware than listed below may be used, but only the following hardware is
 * Touchscreen Case - optional, but really nice to have
 * USB Battery Pack with at least 2A output - for portable setups - optional
 
-## Software (this tutorial covers installing all of this, and it takes about half an hour ish)
+## Software (these will all be installed automatically by the setup script)
 * Python 3.9 (installed on Raspbian by default)
 * Various python libraries
 * Kivy 2.1 (Python graphical library)
