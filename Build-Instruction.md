@@ -1,6 +1,6 @@
 # 🛰️ ISS Mimic Project – Full Build Guide (WORK IN PROGRESS)
 
-Welcome to the official build guide for the ISS Mimic Project! This guide is intended to walk you through the entire process of building your own fully functional ISS Mimic, from sourcing parts to wiring and final testing.
+Welcome to the official build guide for the ISS Mimic Project! This guide is intended to walk you through the entire process of building your own fully functional ISS Mimic, from sourcing parts to wiring and final testing. This guide is for the high fidelity 1% scale Mimic, for Mini Mimic or Edu Mimic refer to...
 
 ---
 
