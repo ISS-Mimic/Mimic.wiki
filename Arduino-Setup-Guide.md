@@ -1,4 +1,4 @@
-# Flashing the Adafruit **Metro M0** Boards  
+# Flashing the Arduino and Adafruit **Metro M0** Boards
 ---
 
 ## 1  Install the Arduino IDE
