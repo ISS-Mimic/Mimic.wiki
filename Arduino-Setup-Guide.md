@@ -31,14 +31,14 @@ Anything **not** listed ships with the Arduino IDE or the Adafruit SAMD core alr
 
 | Sketch folder(s) that pull it in | Library to install | Notes |
 |---------------------------------|--------------------|-------|
-| `LED Controller` | **Adafruit NeoPixel** | LED ring/strip status lighting |
+| `LED Controller` | **FastLED 3.6.0** | Needs to be version 3.6.0 or it might not compile on Metro M0s (other boards might work) |
 | `Port_BGA`, `Starboard_BGA`, `SARJ_TRRJ` | **Encoder** (by Paul Stoffregen) | Reads the quadrature shaft encoders on the BGAs |
 | `Port_BGA`, `Starboard_BGA`, `SARJ_TRRJ` | **Adafruit Motor Shield v2 Library**<br>(brings in `utility/Adafruit_MS_PWMServoDriver.h`) | Drives the dual-stepper TB6612 FETs on the Motor Shield |
 
 > **Quick one-liner (CLI users)**  
 > ```bash
 > arduino-cli lib install \
->   "Adafruit NeoPixel" \
+>   "FastLED@3.6.0" \
 >   Encoder \
 >   "Adafruit Motor Shield V2 Library" \
 > ```
