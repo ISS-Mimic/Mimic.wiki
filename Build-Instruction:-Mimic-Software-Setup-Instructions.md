@@ -20,7 +20,7 @@ It's really best to try these steps on a fresh Raspbian install.
 If you are new to Unix-like operating systems it might be useful to familiarize yourself with basic [Unix commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html).
 
 ## Operating System Installation
-Follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.org/documentation/installation/installing-images/) to install Raspbian. If you use the Imager on their site, you don't need to download the Raspbian image separately. It takes about 15 minutes to do this but will vary depending on your hardware.
+Follow these instructions [from the Raspberry Pi Foundation](https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/getting-started/install.adoc) to install the Raspberry Pi OS on your SD card.
 
 ## Setting up the Pi for the Mimic project
 
@@ -30,7 +30,7 @@ The setup commands are all done from a terminal. Once you have powered on the pi
 
 **Our setup script does all the work for you. It will even set up Kivy and config all the settings.** - Please let us know if this script doesn't work.
 
-**To use the setup script, first clone the repo, then enter the Mimic directory and simply run the setup.py script. If the setup fails, you can try re-running the script or manually running the command that failed"
+**To use the setup script, first clone the repo, then enter the Mimic directory and simply run the setup.py script. If the setup fails, you can try re-running the script or manually running the command that failed**
 
 ```bash
     git clone --depth 1 https://github.com/ISS-Mimic/Mimic.git/ 
