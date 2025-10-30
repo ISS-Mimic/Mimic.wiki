@@ -7,6 +7,8 @@
 
 
 ## Software
+* If problems with the software occur, errors should be listed in the mimic.log file in the ~/Mimic/Pi/Logs folder. Reach out on discord with the error
+message if needed. If no error messages, run in debug mode to print out everything: python GUI --debug
 
 ## Telemetry
 ### Stale Telemetry
