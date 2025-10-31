@@ -20,9 +20,12 @@ It's really best to try these steps on a fresh Raspbian install.
 If you are new to Unix-like operating systems it might be useful to familiarize yourself with basic [Unix commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html).
 
 ## Operating System Installation
-Follow these instructions [from the Raspberry Pi Foundation](https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/getting-started/install.adoc) to install the Raspberry Pi OS on your SD card.
+
+### Step 1: Follow these instructions [from the Raspberry Pi Foundation](https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/getting-started/install.adoc) to install the Raspberry Pi OS on your SD card.
 
 ## Setting up the Pi for the Mimic project
+
+### Step 2:
 
 The setup commands are all done from a terminal. Once you have powered on the pi and it is at the desktop screen, open a terminal window by selecting the terminal shortcut (Menu -> Accessories -> Terminal) or Ctrl-Alt-T.
 
@@ -32,9 +35,11 @@ The setup commands are all done from a terminal. Once you have powered on the pi
 
 **To use the setup script, first clone the repo, then enter the Mimic directory and simply run the setup.py script. If the setup fails, you can try re-running the script or manually running the command that failed**
 
+### Step 3:
+
 ```bash
     git clone --depth 1 https://github.com/ISS-Mimic/Mimic.git/ 
-    cd ~/Mimic
+    cd Mimic
     python setup.py
 ```
  
