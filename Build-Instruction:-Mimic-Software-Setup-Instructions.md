@@ -21,7 +21,7 @@ If you are new to Unix-like operating systems it might be useful to familiarize 
 
 ## Operating System Installation
 
-### Step 1: Follow these instructions [from the Raspberry Pi Foundation](https://github.com/raspberrypi/documentation/blob/develop/documentation/asciidoc/computers/getting-started/install.adoc) to install the Raspberry Pi OS on your SD card.
+### Step 1: Follow these instructions [from the Raspberry Pi Foundation](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system) to install the Raspberry Pi OS on your SD card.
 
 ## Setting up the Pi for the Mimic project
 
